@@ -1,4 +1,4 @@
-# SoloRadar 接单雷达 · v0.9.1
+# <img src="docs/intro/logo.svg" width="38" height="38" align="absmiddle" alt=""> SoloRadar 接单雷达 · v0.9.1
 
 **[在线体验](https://hamsind.github.io/solo-radar/)** · [English](README.en.md) · [下载 v0.9.1](https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1) · [离线主页包](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-site.zip) · [60 秒演示](docs/intro/tour.mp4) · [图文上手](docs/tour.md) · [使用手册](docs/manual.md) · [更新记录](CHANGELOG.md)
 

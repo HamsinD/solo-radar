@@ -1,4 +1,4 @@
-# SoloRadar · v0.9.1
+# <img src="docs/intro/logo.svg" width="38" height="38" align="absmiddle" alt=""> SoloRadar · v0.9.1
 
 **[Try it online](https://hamsind.github.io/solo-radar/en.html)** · [中文](README.md) · [Download v0.9.1](https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1) · [Offline tour](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-site.zip) · [60-second silent tour](docs/intro/tour-en.mp4) · [English guide](docs/manual.en.md) · [Changelog](CHANGELOG.md)
 
