@@ -13,6 +13,12 @@
 | 样例、渠道映射、行业配置与评测 | [examples](../examples)、[固定回归](../tests/business.jsonl)、[英文回归](../tests/english.jsonl)、[英文边界](../tests/english-edges.jsonl)、[独立留出样本](../tests/holdout.jsonl) 和演示生成器 | 均作合成练习，保留故意无效的链接、假联系字段及拒绝测试。不可把客户原文、真实站点响应或用户密钥作为新样例。 |
 | 外部服务 | 公共入口、订阅、推理服务和 Agent 宿主 | 只随包提供适配与说明。任何模型权重、账户、使用额度、平台内容与再发布权均需独立取得。 |
 
+### 开发者资料
+
+官网和 README 中的 `docs/intro/author.png` 来自 [HamsinD 的公开 GitHub 头像](https://github.com/HamsinD)，用于标明作者。图片保存在项目内，打开页面不会请求社交平台。小红书主页仅在点击链接时打开。创建自己的分支站点时，请将作者资料和链接换成自己的。原 v0.9.1 下载包保持不变。
+
+The website and READMEs use a local copy of HamsinD’s public GitHub avatar. The Xiaohongshu link opens only on request. Replace these profile details when creating a site for your own fork.
+
 ## 开发依赖
 
 工作台运行只调用 Python 标准库与浏览器 API。打包清单不收录 `node_modules`、虚拟环境、浏览器、系统库、CI 运行器或渲染依赖。以下元数据来自[本版锁文件](../package-lock.json)，用于检查开发环境，不能据此推定外部软件全部适用 MIT。

@@ -112,4 +112,14 @@ This offline check rebuilds the archives and runs the Python tests and synthetic
 - [Version and upgrade](docs/release-0.9.md) · [Verification results](docs/review-0.9.md) · [Release checklist](docs/release-checklist.md)
 - [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Report a security concern](SECURITY.md)
 
+## About the author
+
+<img src="docs/intro/author.png" width="48" height="48" align="absmiddle" alt=""> **[HamsinD](https://github.com/HamsinD)** · Creator of SoloRadar
+
+A four-hour job can take a full day once you count client calls, revisions and handoff. I built SoloRadar to make those hours visible before you quote.
+
+I write in Chinese about freelance pricing, AI tools and automation on [Xiaohongshu · 点点罗罗的AI创想](https://www.xiaohongshu.com/user/profile/63b4345700000000260077cf).
+
+## License and feedback
+
 [MIT license](LICENSE) · [Materials and dependencies](docs/provenance.md). [Report an issue](https://github.com/HamsinD/solo-radar/issues/new/choose). Report security concerns privately using [SECURITY.md](SECURITY.md).

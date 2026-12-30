@@ -121,4 +121,14 @@ python3 -B tools/verify.py
 - 测试与发布　[复验](docs/ci.md) · [版本复核](docs/review-0.9.md) · [发布检查](docs/release-checklist.md)
 - 协作　[贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全反馈](SECURITY.md)
 
+## 关于作者
+
+<img src="docs/intro/author.png" width="48" height="48" align="absmiddle" alt=""> **[HamsinD](https://github.com/HamsinD)** · SoloRadar 开发者
+
+我做 SoloRadar，是因为一份看起来只要 4 小时的委托，加上确认需求、返工和验收，可能就要花掉一整天。我想让这些时间在报价前就看得见。
+
+我在小红书 **[点点罗罗的AI创想](https://www.xiaohongshu.com/user/profile/63b4345700000000260077cf)** 分享接单复盘、AI 工具和自动化实践。
+
+## 许可与反馈
+
 本项目采用 [MIT 许可](LICENSE)。[素材与依赖](docs/provenance.md)列出分发范围。遇到使用问题可[提交反馈](https://github.com/HamsinD/solo-radar/issues/new/choose)，安全问题请按 [SECURITY.md](SECURITY.md) 私下报告。
