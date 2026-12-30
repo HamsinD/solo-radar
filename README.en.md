@@ -114,7 +114,7 @@ This offline check rebuilds the archives and runs the Python tests and synthetic
 
 ## About the author
 
-<img src="docs/intro/author.png" width="48" height="48" align="absmiddle" alt=""> **[HamsinD](https://github.com/HamsinD)** · Creator of SoloRadar
+<img src="docs/intro/hamsind.png" width="48" height="48" align="absmiddle" alt=""> **[HamsinD](https://github.com/HamsinD)** · Creator of SoloRadar
 
 A four-hour job can take a full day once you count client calls, revisions and handoff. I built SoloRadar to make those hours visible before you quote.
 

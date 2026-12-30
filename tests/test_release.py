@@ -131,7 +131,7 @@ class Release(unittest.TestCase):
                 "docs/apple-touch-icon.png",
                 "docs/intro/intro.js",
                 "docs/intro/intro.css",
-                "docs/intro/author.png",
+                "docs/intro/hamsind.png",
                 "docs/intro/logo.svg",
                 "docs/intro/tour.mp4",
                 "docs/intro/tour-en.mp4",
@@ -174,14 +174,14 @@ class Release(unittest.TestCase):
         tree = pages.content(files)
         author = "https://github.com/HamsinD"
         social = "https://www.xiaohongshu.com/user/profile/63b4345700000000260077cf"
-        self.assertEqual(tree["docs/intro/author.png"], files["docs/intro/author.png"])
+        self.assertEqual(tree["docs/intro/hamsind.png"], files["docs/intro/hamsind.png"])
         for key, lang in (("README.md", "index"), ("README.en.md", "en")):
             readme = files[key].decode()
             page = tree[f"docs/{lang}.html"].decode()
             self.assertIn(f"]({author})", readme)
             self.assertIn(f"]({social})", readme)
             self.assertIn("点点罗罗的AI创想", readme)
-            self.assertIn('src="intro/author.png"', page)
+            self.assertIn('src="intro/hamsind.png"', page)
             for link in (author, social):
                 self.assertIn(f'href="{link}"', page)
             self.assertEqual(page.count("xiaohongshu.com"), 1)

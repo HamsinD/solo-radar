@@ -15,9 +15,9 @@
 
 ### 开发者资料
 
-官网和 README 中的 `docs/intro/author.png` 来自 [HamsinD 的公开 GitHub 头像](https://github.com/HamsinD)，用于标明作者。图片保存在项目内，打开页面不会请求社交平台。小红书主页仅在点击链接时打开。创建自己的分支站点时，请将作者资料和链接换成自己的。原 v0.9.1 下载包保持不变。
+官网和 README 中的 `docs/intro/hamsind.png` 由 [HamsinD](https://github.com/HamsinD) 提供，用于标明作者。图片保存在项目内，打开页面不会请求社交平台。小红书主页仅在点击链接时打开。创建自己的分支站点时，请将作者资料和链接换成自己的。原 v0.9.1 下载包保持不变。
 
-The website and READMEs use a local copy of HamsinD’s public GitHub avatar. The Xiaohongshu link opens only on request. Replace these profile details when creating a site for your own fork.
+The website and READMEs use a local avatar provided by HamsinD. The Xiaohongshu link opens only on request. Replace these profile details when creating a site for your own fork.
 
 ## 开发依赖
 

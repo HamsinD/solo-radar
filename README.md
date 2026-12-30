@@ -123,7 +123,7 @@ python3 -B tools/verify.py
 
 ## 关于作者
 
-<img src="docs/intro/author.png" width="48" height="48" align="absmiddle" alt=""> **[HamsinD](https://github.com/HamsinD)** · SoloRadar 开发者
+<img src="docs/intro/hamsind.png" width="48" height="48" align="absmiddle" alt=""> **[HamsinD](https://github.com/HamsinD)** · SoloRadar 开发者
 
 我做 SoloRadar，是因为一份看起来只要 4 小时的委托，加上确认需求、返工和验收，可能就要花掉一整天。我想让这些时间在报价前就看得见。
 

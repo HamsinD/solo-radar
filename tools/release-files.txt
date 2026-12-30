@@ -45,11 +45,11 @@ docs/favicon-32.png
 docs/guide-0.3.md
 docs/index.html
 docs/integrations-0.5.md
-docs/intro/author.png
 docs/intro/change-en.png
 docs/intro/change.png
 docs/intro/decision-en.png
 docs/intro/decision.png
+docs/intro/hamsind.png
 docs/intro/intro.css
 docs/intro/intro.js
 docs/intro/logo.svg
