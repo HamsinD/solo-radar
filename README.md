@@ -1,15 +1,16 @@
-# <img src="docs/intro/logo.svg" width="38" height="38" align="absmiddle" alt=""> SoloRadar 接单雷达 · v0.9.1
+# <img src="docs/intro/logo.svg" width="38" height="38" align="absmiddle" alt=""> SoloRadar · v0.9.1
 
-**[在线试算](https://hamsind.github.io/solo-radar/)** · [下载工作台源码](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-source.zip) · [使用手册](docs/manual.md) · [English](README.en.md)
+**[在线试算](https://hamsind.github.io/solo-radar/)** · [下载源码](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-source.zip) · [使用手册](docs/manual.md) · [English](README.en.md)
 
-**两千元的委托，值得接吗？** SoloRadar 帮自由职业者在接单前算出报价底线，交付后用真实工时和回款复盘。可在本机离线使用，无需账号或 API Key。
+**两千元的委托，值得接吗？** SoloRadar 接单雷达帮自由职业者在接单前算出报价底线，交付后用真实工时和回款复盘。可在本机离线使用，无需账号或 API Key。
 
-客户要核对 12 份表格，预算 ¥2,000–2,600。按下界 ¥2,000 试报，目标净时薪 ¥200。两种交付范围，哪一种值得接？
+客户要核对 12 份表格，预算 ¥2,000–2,600。按下界 ¥2,000 试报，多预留 1 小时，哪种做法还能达到 ¥200 的目标净时薪？
 
-| 交付范围与制作时间 | 预留后净时薪 | 报价底线 | 时间余缺 |
-| --- | ---: | ---: | ---: |
-| [一次对账 · 4 小时](https://hamsind.github.io/solo-radar/pocket.html#once) | **¥263.70** | ¥1,523 | 余 2 小时 9 分 |
-| [复用模板 · 7 小时](https://hamsind.github.io/solo-radar/pocket.html#template) | **¥182.56** | ¥2,189 | 缺 51 分钟 |
+| [一次对账 · 4 小时](https://hamsind.github.io/solo-radar/pocket.html#once) | [复用模板 · 7 小时](https://hamsind.github.io/solo-radar/pocket.html#template) |
+| --- | --- |
+| 净时薪 **¥263.70** | 净时薪 **¥182.56** |
+| 报价底线 ¥1,523 | 报价底线 ¥2,189 |
+| 余 2 小时 9 分 | 缺 51 分钟 |
 
 **先问一句**　“这次只需要核对这 12 份表，还是需要下周也能复用的模板？” 如果要做 7 小时，守住目标至少要多报 ¥189，或协商减少 51 分钟的工作量。
 
@@ -50,20 +51,21 @@ python3 -m soloradar demo --open
 
 假设客户选择可复用模板，协商到 **¥2,200**，含预留的预计净时薪为 **¥201.03**。接着看这笔合成委托如何结算。
 
-| [客户看到的报价单](docs/intro/quote.png) | [自己看的收益复盘](docs/intro/review.png) |
-| --- | --- |
-| 周五交付模板，逐店核对订单笔数和退款合计，结果与样表一致。含一轮调整，验收后支付 ¥2,200。 | 实收 ¥2,200，扣费和成本后剩 ¥1,960。制作 7.5 小时、返工 1 小时、找单和沟通共 1 小时。实际 9.5 小时，**净时薪 ¥206.32**。 |
+**[客户看到的报价单](docs/intro/quote.png)**　周五交付模板，逐店核对订单笔数和退款合计，结果与样表一致。含一轮调整，验收后支付 ¥2,200。
+
+**[自己看的收益复盘](docs/intro/review.png)**　实收 ¥2,200，扣费和成本后剩 ¥1,960。制作 7.5 小时、返工 1 小时、找单和沟通共 1 小时。实际 9.5 小时，**净时薪 ¥206.32**。
 
 客户稿隐藏内部时薪、成本和个人备忘。复盘图里有 4 笔回款，选中的日期只含这笔对账委托。额外找单时间另计，已分配给项目的时间只记一次。
 
 ## 从委托到结算
 
-| 想解决的问题 | 怎么用 |
-| --- | --- |
-| 哪些项目值得先问？ | 粘贴脱敏文本、导入 [CSV](examples/leads.csv) / [JSON](examples/leads.json)，或[主动收藏网页选区](docs/desktop.md)。对照原文、缺失证据与买方身份，区分单价、整单预算和上限。 |
-| 什么价格能接？ | 比较[工时及报价方案](docs/intro/change.png)。核实样件、授权和验收，预览[客户报价单](docs/intro/quote.png)。复制和打印不登记已发报价。 |
-| 做完赚了多少？ | [分段记工时、登记增项](docs/worklog-0.7.md)，按真实回款结算。通过[收益复盘](docs/intro/review.png)核对返工、估时偏差与[首次发现归因](docs/attribution.md)。 |
-| 能适配我的服务吗？ | 在能力地图管理方向、样件与行业包。可自行添加[公开订阅或 JSON 映射](docs/channels-0.7.md)，用[个人规则](docs/changes-0.5.md)纠正未来的识别。 |
+- **哪些项目值得先问？** 粘贴脱敏文本、导入 [CSV](examples/leads.csv) / [JSON](examples/leads.json)，或[主动收藏网页选区](docs/desktop.md)。对照原文、缺失证据与买方身份，区分单价、整单预算和上限。
+
+- **什么价格能接？** 比较[工时及报价方案](docs/intro/change.png)。核实样件、授权和验收，预览[客户报价单](docs/intro/quote.png)。复制和打印不登记已发报价。
+
+- **做完赚了多少？** [分段记工时、登记增项](docs/worklog-0.7.md)，按真实回款结算。通过[收益复盘](docs/intro/review.png)核对返工、估时偏差与[首次发现归因](docs/attribution.md)。
+
+- **能适配我的服务吗？** 在能力地图管理方向、样件与行业包。可自行添加[公开订阅或 JSON 映射](docs/channels-0.7.md)，用[个人规则](docs/changes-0.5.md)纠正未来的识别。
 
 ## 保存自己的项目
 
@@ -89,11 +91,23 @@ python3 -m soloradar serve --open
 
 从一条合成样例开始。请勿提交真实委托、联系方式、私人订阅或密钥。在源码根目录运行对应的检查。
 
-| 想改什么 | 从哪里开始 | 本地自测 |
-| --- | --- | --- |
-| 补一条识别反例 | [合成样例](tests/business.jsonl) | `python3 -B tools/evaluate.py .` |
-| 增加公开数据源映射 | [JSON 模板](examples/channels/json.json) · [渠道反馈](.github/ISSUE_TEMPLATE/channel.md) | `python3 -B -m unittest discover -s tests -p test_templates.py` |
-| 校对英文文案 | [界面词条](soloradar/web/en-common.js) · [英文手册](docs/manual.en.md) | `python3 -B -m unittest discover -s tests -p test_english.py` |
+**补一条识别反例**　[合成样例](tests/business.jsonl)
+
+```sh
+python3 -B tools/evaluate.py .
+```
+
+**增加公开数据源映射**　[JSON 模板](examples/channels/json.json) · [渠道反馈](.github/ISSUE_TEMPLATE/channel.md)
+
+```sh
+python3 -B -m unittest discover -s tests -p test_templates.py
+```
+
+**校对英文文案**　[界面词条](soloradar/web/en-common.js) · [英文手册](docs/manual.en.md)
+
+```sh
+python3 -B -m unittest discover -s tests -p test_english.py
+```
 
 ### 完整复验
 

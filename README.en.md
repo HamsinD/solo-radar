@@ -1,15 +1,16 @@
 # <img src="docs/intro/logo.svg" width="38" height="38" align="absmiddle" alt=""> SoloRadar · v0.9.1
 
-**[Try the calculator](https://hamsind.github.io/solo-radar/en.html)** · [Download the source](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-source.zip) · [User guide](docs/manual.en.md) · [中文](README.md)
+**[Calculator](https://hamsind.github.io/solo-radar/en.html)** · [Source ZIP](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-source.zip) · [Guide](docs/manual.en.md) · [中文](README.md)
 
 **Is a ¥2,000 job worth your time?** SoloRadar helps freelancers set a minimum price before taking a job, then compare the estimate with hours worked and money received. It runs locally without an account or API key.
 
-A client has 12 spreadsheets and a CNY 2,000–2,600 budget. Compare two estimates at the same ¥2,000 price and a ¥200/h target.
+A client needs 12 spreadsheets reconciled and has a CNY 2,000–2,600 budget. If you quote ¥2,000 and allow an extra hour for surprises, can you still net ¥200/h?
 
-| Scope and production | Net hourly with buffer | Price floor | Time margin |
-| --- | ---: | ---: | ---: |
-| [One report · 4h](https://hamsind.github.io/solo-radar/pocket-en.html#once) | **¥263.70** | ¥1,523 | 2h 9m left |
-| [Template · 7h](https://hamsind.github.io/solo-radar/pocket-en.html#template) | **¥182.56** | ¥2,189 | 51m short |
+| [One report · 4h](https://hamsind.github.io/solo-radar/pocket-en.html#once) | [Template · 7h](https://hamsind.github.io/solo-radar/pocket-en.html#template) |
+| --- | --- |
+| **¥263.70/h** net | **¥182.56/h** net |
+| Price floor ¥1,523 | Price floor ¥2,189 |
+| 2h 9m left | 51m short |
 
 **Ask the client** “Do you need a one-off report or a template you can use again next week?” At seven hours, you would need to raise the price by at least ¥189 or agree on 51 minutes less work to meet your target.
 
@@ -48,9 +49,9 @@ On a phone, [open the calculator](https://hamsind.github.io/solo-radar/pocket-en
 
 Suppose the client chooses the template. At **¥2,200**, the estimate clears your target at **¥201.03/h** including the buffer. Here is how the fictional job ends.
 
-| [Client quote](docs/intro/quote-en.png) | [Your earnings review](docs/intro/review-en.png) |
-| --- | --- |
-| Reusable template by Friday. Check each store’s order count and refund total against the sample. One revision, ¥2,200 payable on acceptance. | ¥2,200 paid, ¥1,960 after fees and costs. Production took 7.5h, revisions 1h, discovery and communication 1h. **¥206.32/h** over 9.5h. |
+**[Client quote](docs/intro/quote-en.png)** Reusable template by Friday. Check each store’s order count and refund total against the sample. One revision, ¥2,200 payable on acceptance.
+
+**[Your earnings review](docs/intro/review-en.png)** ¥2,200 paid, ¥1,960 after fees and costs. Production took 7.5h, revisions 1h, discovery and communication 1h. **¥206.32/h** over 9.5h.
 
 The client copy omits your hourly target, costs and notes. The earnings chart shows four payments. The selected day shows this job alone. Track extra time looking for work separately to avoid double counting.
 
@@ -81,11 +82,23 @@ The desktop UI, CLI and [Agent Skill](.agents/skills/solo-radar/SKILL.md) use th
 
 Start with a fictional case. Keep client briefs, personal details, private feeds and credentials out of issues and patches. Run the relevant check from the repository root.
 
-| Change | Start here | Local check |
-| --- | --- | --- |
-| Add a classification counterexample | [Synthetic cases](tests/business.jsonl) | `python3 -B tools/evaluate.py .` |
-| Map a public feed | [JSON example](examples/channels/json.json) · [Source request](.github/ISSUE_TEMPLATE/channel.md) | `python3 -B -m unittest discover -s tests -p test_templates.py` |
-| Improve English wording | [UI strings](soloradar/web/en-common.js) · [Guide](docs/manual.en.md) | `python3 -B -m unittest discover -s tests -p test_english.py` |
+**Add a classification counterexample** · [Synthetic cases](tests/business.jsonl)
+
+```sh
+python3 -B tools/evaluate.py .
+```
+
+**Map a public feed** · [JSON example](examples/channels/json.json) · [Source request](.github/ISSUE_TEMPLATE/channel.md)
+
+```sh
+python3 -B -m unittest discover -s tests -p test_templates.py
+```
+
+**Improve English wording** · [UI strings](soloradar/web/en-common.js) · [Guide](docs/manual.en.md)
+
+```sh
+python3 -B -m unittest discover -s tests -p test_english.py
+```
 
 ### Full local check
 
