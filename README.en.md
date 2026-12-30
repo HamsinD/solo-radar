@@ -1,10 +1,12 @@
 # SoloRadar · v0.9.1
 
-[中文](README.md) · [Download v0.9.1](https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1) · [Offline tour](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-site.zip) · [60-second silent tour](docs/intro/tour-en.mp4) · [English guide](docs/manual.en.md) · [Changelog](CHANGELOG.md)
+**[Try it online](https://hamsind.github.io/solo-radar/en.html)** · [中文](README.md) · [Download v0.9.1](https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1) · [Offline tour](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-site.zip) · [60-second silent tour](docs/intro/tour-en.mp4) · [English guide](docs/manual.en.md) · [Changelog](CHANGELOG.md)
 
 **Is a ¥2,000 job worth your time?** SoloRadar helps freelancers evaluate an English or Chinese project brief, ask the next question, price the work with a buffer, and compare the estimate with actual hours and payments.
 
 **Chinese is the default.** Use the English command below for 12 fictional projects in English. The core workflow runs offline without an account, API key, Node runtime or cloud database. Amounts use Chinese yuan (CNY) and reporting days follow Beijing time (UTC+8).
+
+**No installation needed for the preview.** In the [interactive demo](https://hamsind.github.io/solo-radar/en.html#try), change production time from four hours to seven. Can you still earn ¥200 per hour? Enter your own price and costs in the [calculator](https://hamsind.github.io/solo-radar/pocket-en.html). Inputs stay in the current tab. Run the local workspace to save and track projects.
 
 ## Try it with fictional data
 

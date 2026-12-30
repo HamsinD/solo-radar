@@ -1,10 +1,12 @@
 # SoloRadar 接单雷达 · v0.9.1
 
-[English](README.en.md) · [下载 v0.9.1](https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1) · [离线主页包](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-site.zip) · [60 秒演示](docs/intro/tour.mp4) · [图文上手](docs/tour.md) · [使用手册](docs/manual.md) · [更新记录](CHANGELOG.md)
+**[在线体验](https://hamsind.github.io/solo-radar/)** · [English](README.en.md) · [下载 v0.9.1](https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1) · [离线主页包](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-site.zip) · [60 秒演示](docs/intro/tour.mp4) · [图文上手](docs/tour.md) · [使用手册](docs/manual.md) · [更新记录](CHANGELOG.md)
 
 **一笔两千元的委托，值得接吗？** SoloRadar 帮自由职业者读懂中英文委托，算出留足返工时间后的报价底线，再用实际回款和工时检验自己的判断。
 
 **默认简体中文，可切英文。** 使用带 SQLite 的 Python 3.11+ 和浏览器在本机运行，无需账号或模型密钥。按人民币计价，统计使用北京时间（UTC+8）。
+
+**无需安装即可试算。** 打开[交互演示](https://hamsind.github.io/solo-radar/#try)，把制作工时从 4 小时调到 7 小时，看看净时薪还能否达到 ¥200。也可以在[随身试算](https://hamsind.github.io/solo-radar/pocket.html)中输入自己的报价和成本。输入只在当前页面计算。要保存和跟进项目，请启动本机工作台。
 
 ## 先试一单
 
