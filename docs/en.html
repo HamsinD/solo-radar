@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en" data-start="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Evaluate freelance leads, estimate your net hourly rate and compare quotes with real earnings in a local bilingual workspace." data-zh="SoloRadar 接单雷达帮助自由职业者判断委托、试算净时薪，核对报价和实际回款。支持本机离线运行。" data-description="Evaluate freelance leads, estimate your net hourly rate and compare quotes with real earnings in a local bilingual workspace."
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'self' file:; script-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title data-en="SoloRadar · A local workspace for freelancers" data-zh="SoloRadar 接单雷达 · 给自由职业者的接单工作台">SoloRadar · A local workspace for freelancers</title>
+    <link rel="canonical" href="https://hamsind.github.io/solo-radar/en.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://hamsind.github.io/solo-radar/" />
+    <link rel="alternate" hreflang="en" href="https://hamsind.github.io/solo-radar/en.html" />
+    <link rel="alternate" hreflang="x-default" href="https://hamsind.github.io/solo-radar/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SoloRadar · A local workspace for freelancers" />
+    <meta property="og:description" content="Evaluate freelance leads, estimate your net hourly rate and compare quotes with real earnings in a local bilingual workspace." />
+    <meta property="og:image" content="https://hamsind.github.io/solo-radar/intro/decision-en.png" />
+    <meta property="og:url" content="https://hamsind.github.io/solo-radar/en.html" />
+    <link rel="icon" href="intro/logo.svg" />
+    <link rel="stylesheet" href="intro/intro.css" />
+    <script src="intro/intro.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#try" data-en="Skip to the calculator" data-zh="跳至工时试算"
+      >Skip to the calculator</a
+    >
+    <header class="wrap">
+      <a class="brand" href="#top" aria-label="SoloRadar"
+        ><img src="intro/logo.svg" width="36" height="36" alt="" />SoloRadar</a
+      >
+      <nav>
+        <a href="#walk" data-en="Tour" data-zh="使用演示">Tour</a
+        ><a href="#install" data-en="Set up" data-zh="本机安装">Set up</a
+        ><a href="#about" data-en="FAQ" data-zh="常见问题">FAQ</a>
+      </nav>
+      <div class="navend">
+        <a class="plain fallback" href="./" lang="zh-CN">中文</a>
+        <button id="lang" lang="zh-CN" class="plain">中文</button
+        ><a class="outline" id="pocket-link" href="pocket-en.html"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="5" y="2" width="14" height="20" rx="3" />
+            <path d="M8 7h8M9 12h1m4 0h1m-6 5h1m4 0h1" /></svg
+          ><span data-en="Calculator" data-zh="随身试算">Calculator</span></a
+        >
+      </div>
+    </header>
+    <main>
+      <section class="wrap lead" aria-labelledby="headline">
+        <div class="pitch">
+          <div class="role">
+            <span aria-hidden="true"></span
+            ><span data-en="A local workspace for freelancers" data-zh="自由职业者的接单工作台"
+              >A local workspace for freelancers</span
+            >
+          </div>
+          <h1 id="headline">
+            <span data-en="A ¥2,000 job." data-zh="两千元的委托，">A ¥2,000 job.</span><br /><span
+              data-en="Worth your time?" data-zh="值得接吗？"
+              >Worth your time?</span
+            >
+          </h1>
+          <p
+            data-en="A client needs 12 spreadsheets reconciled. What will you earn if four hours of work turn into seven?" data-zh="客户要核对 12 份表格。算上找单、沟通和返工，做 4 小时和做 7 小时，差多少？"
+          >A client needs 12 spreadsheets reconciled. What will you earn if four hours of work turn into seven?</p>
+          <div class="actions">
+            <a class="solid" href="#install"
+              ><span data-en="Try it locally" data-zh="在本机体验">Try it locally</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v17m-7-7 7 7 7-7" /></svg></a
+            ><button id="play" class="plain">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5" />
+                <path d="m10 8 6 4-6 4Z" /></svg
+              ><span data-en="Watch 60s tour" data-zh="看 60 秒演示">Watch 60s tour</span>
+            </button>
+          </div>
+          <p
+            class="fine"
+            data-en="MIT license · No account or API key required" data-zh="MIT 许可 · 无需注册 · 无需 API Key"
+          >MIT license · No account or API key required</p>
+        </div>
+        <section class="instrument" id="try" aria-labelledby="trial">
+          <div class="topline">
+            <h2 id="trial" data-en="Try an estimate" data-zh="工时试算">Try an estimate</h2>
+            <span data-en="Example · ¥2,000" data-zh="示例预算 ¥2,000">Example · ¥2,000</span>
+          </div>
+          <div class="dial">
+            <svg aria-hidden="true" viewBox="0 0 460 224">
+              <path
+                class="arc"
+                d="M42 207 A188 188 0 0 1 418 207"
+                pathLength="100"
+              />
+              <path
+                class="arc"
+                id="arc"
+                d="M42 207 A188 188 0 0 1 418 207"
+                pathLength="100"
+                stroke-dasharray="52.74 100"
+              />
+              <g id="ticks"></g>
+              <path class="goal" d="M167.89 15.84 L181.17 56.73" />
+              <circle id="dot" cx="246.16" cy="19.70" r="7.5" />
+            </svg>
+            <div class="rate">
+              <span data-en="Net hourly with buffer" data-zh="预留后净时薪">Net hourly with buffer</span>
+              <strong id="net">¥263.70</strong>
+              <span id="gap" data-en="¥63.70 above target" data-zh="高于目标 ¥63.70"
+                >¥63.70 above target</span
+              >
+            </div>
+          </div>
+          <div class="pairs">
+            <div>
+              <span data-en="Price floor" data-zh="含预留报价底线">Price floor</span
+              ><strong id="floor">¥1,523</strong>
+            </div>
+            <div>
+              <span data-en="Time at ¥200/h" data-zh="目标 ¥200/时">Time at ¥200/h</span
+              ><strong id="balance" data-en="2h 9m left" data-zh="余 2 小时 9 分">2h 9m left</strong>
+            </div>
+          </div>
+          <div class="time">
+            <label for="hours" data-en="Production" data-zh="制作时间">Production</label
+            ><b id="duration" data-en="4h" data-zh="4 小时">4h</b
+            ><button id="swap" data-en="Try 7 hours" data-zh="试试 7 小时">Try 7 hours</button>
+          </div>
+          <input
+            type="range"
+            min="1"
+            max="12"
+            step="0.5"
+            value="4"
+            id="hours"
+            aria-describedby="basis"
+          />
+          <div class="scale">
+            <span data-en="1 hour" data-zh="1 小时">1 hour</span
+            ><span data-en="12 hours" data-zh="12 小时">12 hours</span>
+          </div>
+          <span id="status" class="sr" role="status"></span>
+        </section>
+      </section>
+      <section class="wrap basis" id="basis">
+        <details>
+          <summary data-en="How the example works" data-zh="这笔账怎么算？">How the example works</summary>
+          <p
+            data-en="We use the ¥2,000 lower bound. After a 10% fee and ¥20 cost, ¥1,780 remains. Add 30 minutes each for discovery and communication, 45 minutes of rework and 1 hour of buffer. The target is ¥200/hour. Change the assumptions in the calculator." data-zh="按预算下界 ¥2,000，扣费 10%、工具成本 ¥20 后剩 ¥1,780。制作以外计入找单和沟通各 30 分、返工 45 分、预留 1 小时。目标为 ¥200/小时，按目标可用 8 小时 54 分。均为可调假设，可在随身试算中改动。"
+          >We use the ¥2,000 lower bound. After a 10% fee and ¥20 cost, ¥1,780 remains. Add 30 minutes each for discovery and communication, 45 minutes of rework and 1 hour of buffer. The target is ¥200/hour. Change the assumptions in the calculator.</p>
+          <p
+            data-en="Net hourly rate divides the remainder by total time including the buffer. Price floor rounds (target × total hours + cost) ÷ (1 − fee rate) up to whole yuan. These are estimates. No offer, payment or buyer confirmation is recorded." data-zh="净时薪用扣费和成本后的余额除以含预留总时长。报价底线按（目标时薪 × 含预留总时长 ＋ 成本）÷（1 − 扣费率）向上取整到元。试算不代表实收或买方确认。"
+          >Net hourly rate divides the remainder by total time including the buffer. Price floor rounds (target × total hours + cost) ÷ (1 − fee rate) up to whole yuan. These are estimates. No offer, payment or buyer confirmation is recorded.</p>
+        </details>
+        <p
+          id="verdict"
+          data-en="First confirm whether the client needs a report or a reusable template." data-zh="还有余量。先问清交付一次对账结果，还是可复用的模板。"
+        >First confirm whether the client needs a report or a reusable template.</p>
+      </section>
+      <section id="walk" class="tour">
+        <div class="wrap">
+          <h2 data-en="From the first question to payment" data-zh="从问询到回款，跟着做一次">From the first question to payment</h2>
+          <p
+            class="desc"
+            data-en="Explore the English workspace with sample projects. All amounts use CNY and dates follow Beijing time (UTC+8)." data-zh="点选步骤查看合成项目实屏。金额用人民币，日期按北京时间（UTC+8）统计。"
+          >Explore the English workspace with sample projects. All amounts use CNY and dates follow Beijing time (UTC+8).</p>
+          <div class="steps">
+            <div class="rail" role="group" aria-label="Workflow">
+              <button aria-pressed="true" data-step="decision">
+                <b data-en="Read the brief" data-zh="读需求，准备问询">Read the brief</b
+                ><span
+                  data-en="Paste a brief, import CSV or JSON, or save a selected passage. Check the buyer’s own words first." data-zh="粘贴委托、导入表格或收藏网页选区。对照高亮原文，复制问询前可以改写。"
+                  >Paste a brief, import CSV or JSON, or save a selected passage. Check the buyer’s own words first.</span
+                >
+              </button>
+              <button aria-pressed="false" data-step="reply">
+                <b data-en="Check what changed" data-zh="核实客户回复">Check what changed</b
+                ><span
+                  data-en="Select just the affected terms. Save verified facts before leaving the tab." data-zh="只选本次谈到的范围、预算或交期。暂存留在当前标签页，核实后再保存。"
+                  >Select just the affected terms. Save verified facts before leaving the tab.</span
+                >
+              </button>
+              <button aria-pressed="false" data-step="change">
+                <b data-en="Find a viable price" data-zh="调整范围和报价">Find a viable price</b
+                ><span
+                  data-en="Seven production hours leave a 51-minute shortfall. A smaller scope or a higher price may help." data-zh="改成 7 小时后，按预算下界还差 51 分钟。比较缩小范围和提高报价两种方案。"
+                  >Seven production hours leave a 51-minute shortfall. A smaller scope or a higher price may help.</span
+                >
+              </button>
+              <button aria-pressed="false" data-step="quote">
+                <b data-en="Preview the client quote" data-zh="预览客户报价单">Preview the client quote</b
+                ><span
+                  data-en="This separate monthly report example shows delivery terms. Costs and target rates stay private." data-zh="换到已核实的月报项目，补齐条款后预览。只导出客户需要的内容，实际发送由你决定。"
+                  >This separate monthly report example shows delivery terms. Costs and target rates stay private.</span
+                >
+              </button>
+              <button aria-pressed="false" data-step="review">
+                <b data-en="Compare estimates with actuals" data-zh="用结算校准估时">Compare estimates with actuals</b
+                ><span
+                  data-en="Track time and payments. Compare at least three similar settled jobs before applying a correction." data-zh="成交后记工时和实收。积累至少 3 笔可比结算后，再对照估时偏差和渠道收益。"
+                  >Track time and payments. Compare at least three similar settled jobs before applying a correction.</span
+                >
+              </button>
+            </div>
+            <button id="zoom" class="stage" aria-label="Enlarge the screenshot">
+              <img
+                src="intro/decision-en.png"
+                alt="Lead decision and first question"
+                id="screen"
+                width="1360"
+                height="850"
+              /><span data-en="Enlarge" data-zh="放大实屏">Enlarge</span>
+            </button>
+          </div>
+          <div class="fallback">
+            <p
+              data-en="Enable JavaScript for interactive estimates. With seven production hours the example drops to ¥182.56/h, with a minimum price of ¥2,189." data-zh="启用 JavaScript 可交互试算。制作增至 7 小时后，示例净时薪降至 ¥182.56，报价底线升至 ¥2,189。"
+            >Enable JavaScript for interactive estimates. With seven production hours the example drops to ¥182.56/h, with a minimum price of ¥2,189.</p>
+            <a href="intro/tour-en.mp4" data-en="60s tour" data-zh="60 秒演示">60s tour</a>
+            <a href="intro/decision-en.png" data-en="Brief" data-zh="读需求">Brief</a>
+            <a href="intro/reply-en.png" data-en="Reply" data-zh="核实回复">Reply</a>
+            <a href="intro/change-en.png" data-en="Time estimate" data-zh="工时变化">Time estimate</a>
+            <a href="intro/quote-en.png" data-en="Client quote" data-zh="客户稿">Client quote</a>
+            <a href="intro/review-en.png" data-en="Earnings" data-zh="收益复盘">Earnings</a>
+          </div>
+        </div>
+      </section>
+      <section class="wrap setup" id="install">
+        <div>
+          <h2 data-en="Run the local demo" data-zh="在本机试一单">Run the local demo</h2>
+          <p
+            data-en="This page and the calculator do not save projects. For the full workspace, extract the source and open the folder containing README.md and soloradar/. You need Python 3.11+ with SQLite and a browser." data-zh="当前主页和随身试算不保存项目。体验完整工作台，请解压源码，进入同时有 README.md 和 soloradar/ 的目录。需要带 SQLite 的 Python 3.11 或更新版本，以及浏览器。"
+          >This page and the calculator do not save projects. For the full workspace, extract the source and open the folder containing README.md and soloradar/. You need Python 3.11+ with SQLite and a browser.</p>
+          <div class="downloads">
+<a class="solid" href="https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-source.zip" data-en="Download source" data-zh="下载源码">Download source</a>
+<a href="https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-extension.zip" data-en="Chrome extension" data-zh="浏览器扩展">Chrome extension</a>
+</div>
+<p class="fine" data-en="Downloads come from GitHub Releases. Extract the source and open the solo-radar folder. The extension is optional." data-zh="文件来自 GitHub Releases。解压源码后进入 solo-radar 文件夹。扩展可按需安装。">Downloads come from GitHub Releases. Extract the source and open the solo-radar folder. The extension is optional.</p>
+<a class="project-link" href="https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1" data-zh="版本说明与离线主页包" data-en="Release notes and offline tour">Release notes and offline tour</a>
+<details class="hashes">
+<summary data-en="Check the files with SHA-256" data-zh="核对 SHA-256 校验值">Check the files with SHA-256</summary>
+<p class="fine" data-en="Compare each file with this list and a trusted source. These checksums are unsigned." data-zh="请与可信来源及下载文件逐项核对。校验清单未经签名。">Compare each file with this list and a trusted source. These checksums are unsigned.</p>
+<code>solo-radar-source.zip</code><samp>2478b29f0663b1c6087c4faef1d860222c4c1c36b8104ecadb0dee9939228b67</samp>
+<code>solo-radar-extension.zip</code><samp>4871e378c4398c8a19a69014e6a843adc66803e51202e681e6bb7f9603126486</samp>
+</details>
+          <p
+            class="fine"
+            data-en="Version 0.9.1 · Chinese by default · English available" data-zh="v0.9.1 · 默认简体中文，支持英文"
+          >Version 0.9.1 · Chinese by default · English available</p>
+        </div>
+        <div id="instructions">
+          <div class="oses" role="group" aria-label="Operating system">
+            <button aria-pressed="true" data-os="macOS">macOS</button
+            ><button aria-pressed="false" data-os="Windows">Windows</button
+            ><button aria-pressed="false" data-os="Linux">Linux</button>
+          </div>
+          <p
+            id="launcher"
+            data-en="Open demo-en.command (macOS), demo-en.cmd (Windows) or run sh demo-en.sh (Linux). For the command below, use py -3 instead of python3 on Windows." data-zh="macOS 打开 demo.command，Windows 打开 demo.cmd，Linux 运行 sh demo.sh。也可在源码根目录运行下方命令，Windows 请将 python3 换成 py -3。"
+          >Open demo-en.command (macOS), demo-en.cmd (Windows) or run sh demo-en.sh (Linux). For the command below, use py -3 instead of python3 on Windows.</p>
+          <div class="command">
+            <code id="cmd" data-en="python3 -m soloradar demo --lang en --open" data-zh="python3 -m soloradar demo --open"
+              >python3 -m soloradar demo --lang en --open</code
+            ><button id="copy" data-en="Copy" data-zh="复制">Copy</button>
+          </div>
+          <p id="copied" class="fine" role="status"></p>
+          <p
+            data-en="Try one of 12 fictional projects. In “Chain store order reconciliation”, change production time from 4 to 7 hours. Keep the terminal open. Ctrl+C ends the session and discards the demo data." data-zh="演示含 12 个合成项目。选「连锁门店订单对账」，把制作时间从 4 改为 7 小时。保持终端开启，按 Ctrl+C 停止服务。演示数据退出后丢弃。"
+          >Try one of 12 fictional projects. In “Chain store order reconciliation”, change production time from 4 to 7 hours. Keep the terminal open. Ctrl+C ends the session and discards the demo data.</p>
+          <details>
+            <summary data-en="How do I keep my own projects?" data-zh="如何保存自己的项目？">How do I keep my own projects?</summary>
+            <p
+              id="personal"
+              data-en="Use start-en.command, start-en.cmd or sh start-en.sh for a personal workspace. The default .local/solo.sqlite3 file is unencrypted." data-zh="运行 start.command、start.cmd 或 start.sh，个人库默认未加密，存放在 .local/solo.sqlite3。"
+            >Use start-en.command, start-en.cmd or sh start-en.sh for a personal workspace. The default .local/solo.sqlite3 file is unencrypted.</p>
+          </details>
+          <details>
+            <summary data-en="Can’t open the workspace?" data-zh="启动后没有打开工作台？">Can’t open the workspace?</summary>
+            <p
+              data-en="Use the full local address in the terminal. If Python cannot find soloradar, check the folder and extract the full source. Add --port 0 to the demo command if the port is busy. See docs/desktop.md in the source for help." data-zh="复制终端打印的完整本机地址。若找不到 soloradar 模块，请检查解压位置和当前目录。若端口占用，在演示命令末尾加 --port 0。更多帮助见源码中的 docs/desktop.md。"
+            >Use the full local address in the terminal. If Python cannot find soloradar, check the folder and extract the full source. Add --port 0 to the demo command if the port is busy. See docs/desktop.md in the source for help.</p>
+          </details>
+        </div>
+      </section>
+      <section class="wrap faq" id="about">
+        <h2 data-en="Before you start" data-zh="使用前常见问题">Before you start</h2>
+        <div>
+          <details>
+            <summary data-en="How do I change language or currency?" data-zh="能切换语言、币种和时区吗？">How do I change language or currency?</summary>
+            <p
+              data-en="The default entry opens in Chinese. Choose English in the header for English demo instructions. The extension has its own language setting. Switching languages preserves briefs and amounts. Calculations use CNY only and reporting days use UTC+8. There is no currency conversion." data-zh="普通入口默认简体中文。点本页右上角 English 可查看英文启动方式。工作台切换语言会保留委托原文和金额，浏览器扩展单独设置语言。暂只按人民币计价，统计按北京时间（UTC+8），不自动换汇。"
+            >The default entry opens in Chinese. Choose English in the header for English demo instructions. The extension has its own language setting. Switching languages preserves briefs and amounts. Calculations use CNY only and reporting days use UTC+8. There is no currency conversion.</p>
+          </details>
+          <details>
+            <summary data-en="Will my brief leave this computer?" data-zh="客户的需求会被发出去吗？">Will my brief leave this computer?</summary>
+            <p
+              data-en="Local rules work offline. Public sources require an explicit action. Optional AI requests show a redacted preview for approval each time. Check it yourself. The personal SQLite database is unencrypted." data-zh="本地规则可离线完成分析、试算和结算。主动读取公开来源才访问对应站点。可选模型按次预览脱敏内容并确认，仍需人工检查。个人库未加密，请保护设备和备份。"
+            >Local rules work offline. Public sources require an explicit action. Optional AI requests show a redacted preview for approval each time. Check it yourself. The personal SQLite database is unencrypted.</p>
+          </details>
+          <details>
+            <summary data-en="Where can I find work?" data-zh="有哪些商机入口？">Where can I find work?</summary>
+            <p
+              data-en="Paste a brief or try examples/leads-en.csv from the source. The extension saves a selection on request. Add optional RSS, Atom or JSON feeds. Live coverage of the four built-in adapters remains unverified. No automatic outreach." data-zh="可粘贴委托、导入源码中的 examples/leads.csv 练习，或主动收藏网页选区。可选配公开 RSS、Atom 或 JSON。V2EX、电鸭、猪八戒和 GitHub 的实时覆盖仍待验证。遇登录、验证或限流即停。"
+            >Paste a brief or try examples/leads-en.csv from the source. The extension saves a selection on request. Add optional RSS, Atom or JSON feeds. Live coverage of the four built-in adapters remains unverified. No automatic outreach.</p>
+          </details>
+          <details>
+            <summary data-en="What if there is only a maximum or unit price?" data-zh="只有预算上限或单价怎么办？">What if there is only a maximum or unit price?</summary>
+            <p
+              data-en="A cap sets a maximum workload. A unit price needs quantity and scope. Verify authorization, trial results and acceptance criteria before quoting." data-zh="上限只用于估算最多能投入多少工时。单价先确认数量、版本和总价。发送报价前，请核实授权、试做和验收。工具不会代发消息、投标或收款。"
+            >A cap sets a maximum workload. A unit price needs quantity and scope. Verify authorization, trial results and acceptance criteria before quoting.</p>
+          </details>
+          <details>
+            <summary data-en="Can I use it on a phone?" data-zh="能在手机上使用吗？">Can I use it on a phone?</summary>
+            <p
+              data-en="Open Calculator on your phone. The figures stay in this tab. The desktop workspace runs on your computer and does not sync to the calculator." data-zh="手机打开本页，点击「随身试算」即可调整价格和工时。计算只在当前页面进行，随身试算不读取或同步电脑上的个人库。"
+            >Open Calculator on your phone. The figures stay in this tab. The desktop workspace runs on your computer and does not sync to the calculator.</p>
+            <a
+              id="phone-link"
+              href="intro/phone-en.png"
+              data-en="See narrow screen" data-zh="查看窄屏实图"
+              >See narrow screen</a
+            >
+          </details>
+          <details>
+            <summary data-en="How do I contribute?" data-zh="怎样扩展或参与开发？">How do I contribute?</summary>
+            <p
+              data-en="In the source, start with README.en.md and CONTRIBUTING.md. The CLI, Agent Skill and workspace share one engine. See docs/plugins.md for adapters and SECURITY.md for private reporting. Contribute only synthetic examples." data-zh="源码内的 CONTRIBUTING.md 列出了适合入手的改动。工作台、命令行和 Agent Skill 共用判断规则。渠道开发见 docs/plugins.md，安全问题按 SECURITY.md 私下报告，贡献材料只用合成数据。"
+            >In the source, start with README.en.md and CONTRIBUTING.md. The CLI, Agent Skill and workspace share one engine. See docs/plugins.md for adapters and SECURITY.md for private reporting. Contribute only synthetic examples.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="https://github.com/HamsinD/solo-radar"
+        ><img src="intro/logo.svg" width="29" height="29" alt="" />GitHub</a
+      ><span data-en="Local by default · MIT license" data-zh="默认在本机运行 · MIT 许可"
+        >Local by default · MIT license</span
+      ><a href="#top" data-en="Back to top" data-zh="回到顶部 ↑">Back to top</a>
+    </footer>
+    <dialog id="viewer" aria-labelledby="viewer-label">
+      <div class="bar">
+        <strong id="viewer-label" data-en="Product tour" data-zh="操作演示">Product tour</strong
+        ><button id="close" data-en="Close" data-zh="关闭">Close</button>
+      </div>
+      <video
+        muted
+        hidden
+        controls
+        playsinline
+        preload="none"
+        src="intro/tour-en.mp4"
+        aria-label="Silent product tour in English"
+      ></video>
+      <p
+        hidden
+        id="unsupported"
+        role="alert"
+        data-en="Unable to play this file. Close this window to follow the illustrated steps below." data-zh="当前浏览器未能播放此视频。关闭后可按下方图文步骤操作。"
+      >Unable to play this file. Close this window to follow the illustrated steps below.</p>
+      <div
+        id="pan"
+        tabindex="0"
+        role="region"
+        aria-labelledby="viewer-label"
+        hidden
+      >
+        <img id="large" alt="" />
+      </div>
+    </dialog>
+  </body>
+</html>
