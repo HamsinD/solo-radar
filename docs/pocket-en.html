@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-start="en">
+<html data-hosted="true" lang="en" data-start="en">
   <head>
     <meta charset="utf-8" />
     <meta
@@ -13,11 +13,15 @@
     <meta name="referrer" content="no-referrer" />
     <meta name="color-scheme" content="light" />
     <title>SoloRadar · Quick estimate</title>
-    <meta name="description" content="Try a quote, hours and costs in your browser. See your price floor and estimated hourly rate including a time buffer." />
     <link rel="canonical" href="https://hamsind.github.io/solo-radar/pocket-en.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://hamsind.github.io/solo-radar/pocket.html" />
+    <link rel="alternate" hreflang="en" href="https://hamsind.github.io/solo-radar/pocket-en.html" />
+    <link rel="alternate" hreflang="x-default" href="https://hamsind.github.io/solo-radar/pocket.html" />
+    <meta name="description" content="Enter your price, hours and costs to check your minimum price and net hourly rate. Inputs stay in this tab." />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SoloRadar" />
     <meta property="og:title" content="SoloRadar · Quick estimate" />
-    <meta property="og:description" content="Try a quote, hours and costs in your browser. See your price floor and estimated hourly rate including a time buffer." />
+    <meta property="og:description" content="Enter your price, hours and costs to check your minimum price and net hourly rate. Inputs stay in this tab." />
     <meta property="og:url" content="https://hamsind.github.io/solo-radar/pocket-en.html" />
     <meta property="og:image" content="https://hamsind.github.io/solo-radar/intro/share-en.png" />
     <meta property="og:image:type" content="image/png" />
@@ -496,7 +500,18 @@
       #reset-assumptions {
         width: 100%;
         background: var(--soft);
-        margin-top: 12px;
+        display: grid;
+        gap: 3px;
+        text-align: left;
+        justify-content: start;
+        padding: 12px 14px;
+        margin-bottom: 16px;
+      }
+      #reset-assumptions small {
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 1.5;
+        color: var(--sub);
       }
       #editor .footnote {
         font-size: 13px;
@@ -767,7 +782,6 @@
           font-size: 12px;
         }
       }
-      #back-home { color: var(--blue); display: inline-flex; align-items: center; min-height: 44px; }
     </style>
   </head>
   <body data-opening>
@@ -776,8 +790,8 @@
       <div lang="en">
         <h1>Quick estimate</h1>
         <p>
-          Open this page in a browser with JavaScript and BigInt enabled
-          to edit amounts and hours.
+          Use a browser with JavaScript and BigInt to pick an example or edit
+          your quote. Below is a fixed seven-hour example.
         </p>
         <p>
           Example in CNY · A ¥2,000 project leaves ¥1,780 after a 10% fee and
@@ -788,8 +802,8 @@
       <div lang="zh-CN">
         <h1>随身报价</h1>
         <p>
-          请在启用 JavaScript 并支持 BigInt
-          的浏览器中打开此页面，即可修改金额和工时。
+          选择示例或填写自己的金额和工时需要 JavaScript 与 BigInt。下方为制作 7
+          小时的静态示例。
         </p>
         <p>
           人民币示例 · 报价 ¥2,000，扣费 10%，直接成本 ¥20，预计净额
@@ -915,6 +929,10 @@
         spellcheck="false"
         novalidate
       >
+        <button id="reset-assumptions" type="button" hidden>
+          <span>用常用假设补齐空项</span>
+          <small>目标 ¥200/小时、扣费 10%、预留 1 小时等。已填内容不变。</small>
+        </button>
         <fieldset>
           <legend>整单预算 <small>人民币</small></legend>
           <div class="seg" role="group" aria-label="买方预算类型">
@@ -1013,12 +1031,9 @@
               ><input id="cost" type="text" inputmode="decimal" maxlength="18"
             /></label>
           </div>
-          <button id="reset-assumptions" type="button" hidden>
-            填入常用假设
-          </button>
         </fieldset>
         <p class="footnote">
-          仅在当前页面试算，输入不会上传或保存。所有金额均为试算，不代表报价已发出或已收款。
+          输入仅用于本页计算，不上传、不保存。试算不会登记发出报价或收到回款。
         </p>
       </form>
       <section
@@ -1057,7 +1072,7 @@
         </details>
       </section>
     </main>
-    <footer><a id="back-home" href="en.html">Product home</a> · SoloRadar · 不连接个人工作台</footer>
+    <footer>SoloRadar · 离线单文件 · 不连接工作台</footer>
     <script>
       "use strict";
       let english =
@@ -1105,9 +1120,11 @@
         扣费率: "Fee",
         直接成本: "Direct costs",
         元: "CNY",
-        填入常用假设: "Use common assumptions",
-        "仅在当前页面试算，输入不会上传或保存。所有金额均为试算，不代表报价已发出或已收款。":
-          "Your inputs stay in this tab and are never saved or sent. Values are estimates. No quote is sent or payment recorded.",
+        用常用假设补齐空项: "Fill empty fields with defaults",
+        "目标 ¥200/小时、扣费 10%、预留 1 小时等。已填内容不变。":
+          "Includes a ¥200/h target, a 10% fee and a 1h buffer. Keeps your entries.",
+        "输入仅用于本页计算，不上传、不保存。试算不会登记发出报价或收到回款。":
+          "This page calculates locally without sending or saving inputs. Estimates never record a quote or payment.",
         价格对照: "Price options",
         "含预留 · 元 / 小时": "Incl. buffer · CNY/h",
         "点击价格行查看测算，不会改写拟价。":
@@ -1122,8 +1139,8 @@
           "The minimum covers your target, buffer and costs. It rounds up to whole yuan, or to cents when a whole yuan would exceed the cap and cents can still meet your target.",
         "整百参考从底线与预算下界中较高的一项向上取整至百元，仅在买方区间可行时展示。只有上限时，只模拟最多能投入的时间。":
           "The rounded option takes the higher of the minimum and the budget floor up to the next hundred, if feasible. A cap alone shows available time. Confirm the price with your client.",
-        "SoloRadar · 不连接个人工作台":
-          "SoloRadar · Separate from your workspace",
+        "SoloRadar · 离线单文件 · 不连接工作台":
+          "SoloRadar · Standalone offline file · No connection to your workspace",
         预留后时薪与目标之比: "Buffered rate as a share of target",
         买方预算类型: "Budget type",
         填写后优先按拟价试算: "Used first when entered",
@@ -1157,9 +1174,6 @@
         }
       }
       function applyLanguage() {
-        const home = document.getElementById("back-home");
-        home.href = word("./", "en.html");
-        home.textContent = word("产品主页", "Product home");
         document.documentElement.lang = word("zh-CN", "en");
         document.title = word(
           "SoloRadar · 随身报价",
@@ -1668,7 +1682,26 @@
         for (const [k, v] of Object.entries(data))
           if (force || !get(k).value) get(k).value = String(v);
       }
-      function reset(sample) {
+      // Keep the original seven-hour demo for direct links. Only named
+      // public examples may override it. Ignore arbitrary URL parameters.
+      const samples =
+        "a b c d e f once h i j k l template n o p q r s t u v w".split(" ");
+      const initial = location.hash.slice(1);
+      let preset =
+        initial === "blank" || samples.includes(initial) ? initial : "";
+      function syncEntry() {
+        try {
+          const entry = document.documentElement.hasAttribute("data-hosted")
+            ? word("pocket.html", "pocket-en.html")
+            : english
+              ? "?lang=en"
+              : "?lang=zh";
+          history.replaceState(null, "", entry + (preset ? "#" + preset : ""));
+        } catch {
+          // Local HTML may disallow history changes.
+        }
+      }
+      function reset(sample, production = example.production) {
         for (const key of Object.keys(fields)) get(key).value = "";
         get("strict").checked = false;
         focusKey = "";
@@ -1676,7 +1709,7 @@
         exampleValues = sample;
         get("reset-assumptions").hidden = sample;
         toggle(sample ? "range" : "unknown");
-        if (sample) fill(example, true);
+        if (sample) fill({ ...example, production }, true);
         render();
       }
       get("editor").addEventListener("submit", (e) => e.preventDefault());
@@ -1694,7 +1727,11 @@
           toggle(b.dataset.mode);
           render();
         });
-      get("clear").addEventListener("click", () => reset(false));
+      get("clear").addEventListener("click", () => {
+        preset = "blank";
+        reset(false);
+        syncEntry();
+      });
       get("demo").addEventListener("click", () => {
         if (
           !exampleMode &&
@@ -1707,10 +1744,18 @@
           )
         )
           return;
+        preset = "template";
         reset(true);
+        syncEntry();
       });
-      get("reset-assumptions").addEventListener("click", () => {
+      get("reset-assumptions").addEventListener("click", (event) => {
         fill(assumptions, false);
+        if (event.detail === 0) {
+          const next = [get("production"), get("quote")].find(
+            (input) => !input.value,
+          );
+          (next || get("production")).focus();
+        }
         get("reset-assumptions").hidden = true;
         focusKey = "";
         render();
@@ -1721,13 +1766,11 @@
         fields = fieldSpec();
         toggle(mode);
         render();
-        // File URLs may not allow history updates. The calculator remains usable.
-        try {
-          history.replaceState(null, "", word("pocket.html", "pocket-en.html"));
-        } catch {}
+        syncEntry();
       });
       applyLanguage();
-      reset(true);
+      const slot = samples.indexOf(preset);
+      reset(preset !== "blank", slot < 0 ? example.production : 1 + slot / 2);
       get("before-input").remove();
       delete document.body.dataset.opening;
       if ("IntersectionObserver" in window)

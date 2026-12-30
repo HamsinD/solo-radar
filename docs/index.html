@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html data-hosted="true" lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -11,7 +11,7 @@
     <meta name="referrer" content="no-referrer" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'self' file:; script-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+      content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"
     />
     <title data-en="SoloRadar · A local workspace for freelancers">
       SoloRadar 接单雷达 · 给自由职业者的接单工作台
@@ -21,8 +21,10 @@
     <link rel="alternate" hreflang="en" href="https://hamsind.github.io/solo-radar/en.html" />
     <link rel="alternate" hreflang="x-default" href="https://hamsind.github.io/solo-radar/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="SoloRadar 接单雷达 · 给自由职业者的接单工作台" />
-    <meta property="og:description" content="SoloRadar 接单雷达帮助自由职业者判断委托、试算净时薪，核对报价和实际回款。支持本机离线运行。" />
+    <meta property="og:site_name" content="SoloRadar" />
+    <meta property="og:title" content="SoloRadar 接单雷达 · 两千元的委托，值得接吗？" />
+    <meta property="og:description" content="用同一笔对账委托比较两种交付范围。调整工时，查看报价底线、时间余缺和预留后净时薪。" />
+    <meta property="og:url" content="https://hamsind.github.io/solo-radar/" />
     <meta property="og:image" content="https://hamsind.github.io/solo-radar/intro/share-zh.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1280" />
@@ -31,46 +33,35 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://hamsind.github.io/solo-radar/intro/share-zh.png" />
     <meta name="twitter:image:alt" content="SoloRadar 示例，报价 2,000 元，计入预留时间后预计净时薪 263.70 元。" />
-    <meta property="og:url" content="https://hamsind.github.io/solo-radar/" />
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="icon" href="intro/logo.svg" sizes="any" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
-    <link rel="stylesheet" href="intro/intro.css" />
-    <script src="intro/intro.js" defer></script>
+    <link rel="stylesheet" href="intro/intro.css?v=7751e1c88f64" />
+    <script src="intro/intro.js?v=d89a159440c6" defer></script>
   </head>
   <body id="top">
     <a class="skip" href="#try" data-en="Skip to the calculator"
       >跳至工时试算</a
     >
-    <header class="wrap">
-      <a class="brand" href="#top" aria-label="SoloRadar"
-        ><img src="intro/logo.svg" width="36" height="36" alt="" />SoloRadar</a
+    <header class="wrap product">
+      <a class="brand" href="#top"
+        ><img width="33" height="33" src="intro/logo.svg" alt="" />SoloRadar</a
+      >
+      <span class="audience" data-en="A local workspace for freelancers"
+        >自由职业者的本机接单工作台</span
       >
       <nav>
-        <a href="#walk" data-en="Tour">使用演示</a
-        ><a href="#install" data-en="Set up">本机安装</a
-        ><a href="#about" data-en="FAQ">常见问题</a>
-      </nav>
-      <div class="navend">
-        <a class="plain fallback" href="en.html" lang="en">English</a>
-        <button id="lang" lang="en" class="plain">English</button
-        ><a class="outline" id="pocket-link" href="pocket.html"
-          ><svg viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="5" y="2" width="14" height="20" rx="3" />
-            <path d="M8 7h8M9 12h1m4 0h1m-6 5h1m4 0h1" /></svg
-          ><span data-en="Calculator">随身试算</span></a
+        <a class="desktop" href="#install" data-en="Run locally">本机启动</a>
+        <a class="outside" href="https://github.com/HamsinD/solo-radar"
+          >GitHub <span aria-hidden="true">↗</span></a
         >
-      </div>
+        <button id="play" class="use" data-en="60s tour">60 秒演示</button>
+        <button id="lang" lang="en">English</button>
+      </nav>
     </header>
     <main>
       <section class="wrap lead" aria-labelledby="headline">
-        <div class="pitch">
-          <div class="role">
-            <span aria-hidden="true"></span
-            ><span data-en="A local workspace for freelancers"
-              >自由职业者的接单工作台</span
-            >
-          </div>
+        <div class="intro">
           <h1 id="headline">
             <span data-en="A ¥2,000 job.">两千元的委托，</span><br /><span
               data-en="Worth your time?"
@@ -78,118 +69,163 @@
             >
           </h1>
           <p
-            data-en="A client needs 12 spreadsheets reconciled. What will you earn if four hours of work turn into seven?"
+            data-en="Can you net ¥200/h on 12 spreadsheets? Compare a single report with a reusable template."
           >
-            客户要核对 12 份表格。算上找单、沟通和返工，做 4 小时和做 7
-            小时，差多少？
+            客户要核对 12 份表格。做一次对账，或做成模板，哪种能达到 ¥200
+            的净时薪？
           </p>
-          <div class="actions">
-            <a class="solid" href="#install"
-              ><span data-en="Try it locally">在本机体验</span
-              ><svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 3v17m-7-7 7 7 7-7" /></svg></a
-            ><button id="play" class="plain">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="12" r="9.5" />
-                <path d="m10 8 6 4-6 4Z" /></svg
-              ><span data-en="Watch 60s tour">看 60 秒演示</span>
+          <div class="options" role="group" aria-labelledby="options-label">
+            <span
+              class="sr"
+              id="options-label"
+              data-en="Compare two production estimates"
+              >比较两种制作工时假设</span
+            >
+            <button data-hours="4" aria-pressed="true">
+              <span data-en="One report">一次对账</span
+              ><b data-en="4 hours">4 小时</b>
+            </button>
+            <button data-hours="7" aria-pressed="false">
+              <span data-en="Template">可复用模板</span
+              ><b data-en="7 hours">7 小时</b>
             </button>
           </div>
-          <p
-            class="fine"
-            data-en="MIT license · No account or API key required"
-          >
-            MIT 许可　·　无需注册　·　无需 API Key
-          </p>
         </div>
-        <section class="instrument" id="try" aria-labelledby="trial">
-          <div class="topline">
-            <h2 id="trial" data-en="Try an estimate">工时试算</h2>
-            <span data-en="Example · ¥2,000">示例预算 ¥2,000</span>
-          </div>
-          <div class="dial">
-            <svg aria-hidden="true" viewBox="0 0 460 224">
-              <path
-                class="arc"
-                d="M42 207 A188 188 0 0 1 418 207"
-                pathLength="100"
-              />
-              <path
-                class="arc"
-                id="arc"
-                d="M42 207 A188 188 0 0 1 418 207"
-                pathLength="100"
-                stroke-dasharray="52.74 100"
-              />
-              <g id="ticks"></g>
-              <path class="goal" d="M167.89 15.84 L181.17 56.73" />
-              <circle id="dot" cx="246.16" cy="19.70" r="7.5" />
-            </svg>
-            <div class="rate">
-              <span data-en="Net hourly with buffer">预留后净时薪</span>
-              <strong id="net">¥263.70</strong>
-              <span id="gap" data-en="¥63.70 above target"
-                >高于目标 ¥63.70</span
+        <section
+          class="instrument"
+          id="try"
+          tabindex="-1"
+          aria-labelledby="trial"
+        >
+          <h2 id="trial" class="sr" data-en="Hourly rate calculator">
+            净时薪试算
+          </h2>
+          <div class="trial">
+            <div class="row">
+              <span data-en="Sample quote">假设报价</span><strong>¥2,000</strong
+              ><span class="goal-label" data-en="Target ¥200/h"
+                >目标 ¥200/小时</span
               >
             </div>
-          </div>
-          <div class="pairs">
-            <div>
-              <span data-en="Price floor">含预留报价底线</span
-              ><strong id="floor">¥1,523</strong>
+            <div class="arc">
+              <svg viewBox="0 0 432 210" aria-hidden="true">
+                <path
+                  class="track"
+                  d="M26 196A190 190 0 0 1 406 196"
+                  pathLength="100"
+                />
+                <path
+                  id="arc"
+                  stroke-dasharray="52.74 100"
+                  d="M26 196A190 190 0 0 1 406 196"
+                  pathLength="100"
+                />
+                <g id="ticks"></g>
+                <path class="goal"></path>
+                <circle id="dot" cx="232.34" cy="6.7" r="8"></circle>
+              </svg>
+              <div class="value">
+                <span data-en="Net hourly with buffer">预留后净时薪</span
+                ><strong id="net">¥263.70</strong
+                ><span id="gap" data-en="¥63.70 above target"
+                  >高于目标 ¥63.70</span
+                >
+              </div>
             </div>
-            <div>
-              <span data-en="Time at ¥200/h">目标 ¥200/时</span
-              ><strong id="balance" data-en="2h 9m left">余 2 小时 9 分</strong>
+            <dl class="results pairs">
+              <div>
+                <dt data-en="Price floor">含预留报价底线</dt>
+                <dd id="floor">¥1,523</dd>
+              </div>
+              <div>
+                <dt data-en="Time at target">可用时间余缺</dt>
+                <dd id="balance" data-en="2h 9m left">余 2 小时 9 分</dd>
+              </div>
+            </dl>
+            <div class="control">
+              <label for="hours" data-en="Production">制作工时</label
+              ><output
+                for="hours"
+                id="duration"
+                aria-live="off"
+                data-en="4 hours"
+                >4 小时</output
+              ><input
+                type="range"
+                min="1"
+                max="12"
+                step="0.5"
+                value="4"
+                id="hours"
+                autocomplete="off"
+                aria-describedby="formula"
+              />
             </div>
           </div>
-          <div class="time">
-            <label for="hours" data-en="Production">制作时间</label
-            ><b id="duration" data-en="4h">4 小时</b
-            ><button id="swap" data-en="Try 7 hours">试试 7 小时</button>
+          <div id="verdict" class="action">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9.5" />
+              <path id="sign" d="M7.5 12l3 3 6-6" />
+            </svg>
+            <div>
+              <b id="decision" data-en="On target. Check the scope first."
+                >时薪达标，先确认交付范围</b
+              >
+              <p
+                id="next"
+                data-en="“Do you need a single report or a template you can reuse next week?”"
+              >
+                “您只需要这次的对账结果，还是希望下周也能用这份模板？”
+              </p>
+            </div>
           </div>
-          <input
-            type="range"
-            min="1"
-            max="12"
-            step="0.5"
-            value="4"
-            id="hours"
-            aria-describedby="basis"
-          />
-          <div class="scale">
-            <span data-en="1 hour">1 小时</span
-            ><span data-en="12 hours">12 小时</span>
-          </div>
-          <span id="status" class="sr" role="status"></span>
+          <p class="sr" role="status" id="status"></p>
         </section>
-      </section>
-      <section class="wrap basis" id="basis">
-        <details>
-          <summary data-en="How the example works">这笔账怎么算？</summary>
-          <p
-            data-en="We use the ¥2,000 lower bound. After a 10% fee and ¥20 cost, ¥1,780 remains. Add 30 minutes each for discovery and communication, 45 minutes of rework and 1 hour of buffer. The target is ¥200/hour. Change the assumptions in the calculator."
+        <div class="below">
+          <a
+            class="solid"
+            id="pocket-link"
+            href="pocket.html#blank"
+            data-en="Use my own numbers"
+            >用自己的数字试算</a
           >
-            按预算下界 ¥2,000，扣费 10%、工具成本 ¥20 后剩
-            ¥1,780。制作以外计入找单和沟通各 30 分、返工 45 分、预留 1
-            小时。目标为 ¥200/小时，按目标可用 8 小时 54
-            分。均为可调假设，可在随身试算中改动。
+          <a id="continue" href="pocket.html#once" data-en="Use this example"
+            >沿用此示例</a
+          >
+          <p data-en="MIT license. No account, API key or saved inputs.">
+            MIT 开源，无需注册或 API Key。本页不保存输入。
+          </p>
+        </div>
+      </section>
+      <div class="wrap basis" id="basis">
+        <details class="math">
+          <summary data-en="How the math works">这笔账怎么算？</summary>
+          <p
+            id="formula"
+            data-en="Start at the low end of a fictional ¥2,000–2,600 budget. A 10% fee and ¥20 in costs leave ¥1,780. At ¥200/h you can spend 8h 54m in total. Allow 30m each for finding the job and talking to the client, 45m for revisions and a 1h buffer."
+          >
+            示例预算为 ¥2,000–2,600。按下界试报，扣费 10%、工具成本 ¥20，净额为
+            ¥1,780。按目标 ¥200/小时，最多可用 8 小时 54
+            分。除了制作，还计入找单和沟通各 30 分钟、返工 45 分钟和 1
+            小时预留。
           </p>
           <p
-            data-en="Net hourly rate divides the remainder by total time including the buffer. Price floor rounds (target × total hours + cost) ÷ (1 − fee rate) up to whole yuan. These are estimates. No offer, payment or buyer confirmation is recorded."
+            id="math"
+            data-en="¥1,780 ÷ 6h 45m ≈ ¥263.70/h including the buffer."
           >
-            净时薪用扣费和成本后的余额除以含预留总时长。报价底线按（目标时薪 ×
-            含预留总时长 ＋ 成本）÷（1 −
-            扣费率）向上取整到元。试算不代表实收或买方确认。
+            ¥1,780 ÷ 6 小时 45 分 ≈ ¥263.70/小时，已含预留。
+          </p>
+          <p
+            data-en="For the price floor, multiply total hours by ¥200, add ¥20, divide by 90% and round up to a whole yuan. These are estimates. You still need to confirm the scope, sample and terms."
+          >
+            报价底线按（含预留总工时 × 目标时薪 ＋ 成本）÷（1 −
+            扣费率）向上取整到元。两种制作时间均为假设，报价前仍要确认范围、样件和验收条件。
           </p>
         </details>
-        <p
-          id="verdict"
-          data-en="First confirm whether the client needs a report or a reusable template."
+        <a class="setup-jump" href="#install" data-en="Run locally ↓"
+          >本机启动 ↓</a
         >
-          还有余量。先问清交付一次对账结果，还是可复用的模板。
-        </p>
-      </section>
+      </div>
       <section id="walk" class="tour">
         <div class="wrap">
           <h2 data-en="From the first question to payment">
@@ -197,24 +233,25 @@
           </h2>
           <p
             class="desc"
-            data-en="Explore the English workspace with sample projects. All amounts use CNY and dates follow Beijing time (UTC+8)."
+            data-en="Follow the same fictional order from a sample brief to a recorded payment. Amounts are in CNY. Dates use UTC+8."
           >
-            点选步骤查看合成项目实屏。金额用人民币，日期按北京时间（UTC+8）统计。
+            点选步骤，跟着同一笔合成委托走一遍。金额用人民币，日期按北京时间（UTC+8）统计。
           </p>
           <div class="steps">
             <div class="rail" role="group" aria-label="操作步骤">
               <button aria-pressed="true" data-step="decision">
                 <b data-en="Read the brief">读需求，准备问询</b
                 ><span
-                  data-en="Paste a brief, import CSV or JSON, or save a selected passage. Check the buyer’s own words first."
-                  >粘贴委托、导入表格或收藏网页选区。对照高亮原文，复制问询前可以改写。</span
+                  data-en="Start with the original request. Ask whether the client needs one report or a template."
+                  >对照 12
+                  份表格的委托原文，先问清楚只交一次结果，还是要做成模板。</span
                 >
               </button>
               <button aria-pressed="false" data-step="reply">
                 <b data-en="Check what changed">核实客户回复</b
                 ><span
-                  data-en="Select just the affected terms. Save verified facts before leaving the tab."
-                  >只选本次谈到的范围、预算或交期。暂存留在当前标签页，核实后再保存。</span
+                  data-en="The client wants a weekly template by Friday. Check the new terms before saving them."
+                  >客户要周五交付可复用模板。只选本次新增的范围和交期，核实后再保存。</span
                 >
               </button>
               <button aria-pressed="false" data-step="change">
@@ -228,16 +265,17 @@
               <button aria-pressed="false" data-step="quote">
                 <b data-en="Preview the client quote">预览客户报价单</b
                 ><span
-                  data-en="This separate monthly report example shows delivery terms. Costs and target rates stay private."
-                  >换到已核实的月报项目，补齐条款后预览。只导出客户需要的内容，实际发送由你决定。</span
+                  data-en="With the scope checked, preview a ¥2,200 quote. You decide when to send it and record it."
+                  >核实样件、授权和验收，试报
+                  ¥2,200。预览不会登记报价，发送和登记都由你决定。</span
                 >
               </button>
               <button aria-pressed="false" data-step="review">
                 <b data-en="Compare estimates with actuals">用结算校准估时</b
                 ><span
-                  data-en="Track time and payments. Compare at least three similar settled jobs before applying a correction."
-                  >成交后记工时和实收。积累至少 3
-                  笔可比结算后，再对照估时偏差和渠道收益。</span
+                  data-en="Record the payment and hours worked. Compare with other settled jobs before adjusting future estimates."
+                  >登记实收与实际工时。复盘展示全库结果，至少要有 3
+                  笔可比结算才校准估时。</span
                 >
               </button>
             </div>
@@ -250,6 +288,44 @@
                 height="850"
               /><span data-en="Enlarge">放大实屏</span>
             </button>
+          </div>
+          <div class="outcome">
+            <section>
+              <h3 data-en="What the client sees">客户看到的报价单</h3>
+              <strong data-en="¥2,200 for the template">模板报价 ¥2,200</strong>
+              <p
+                data-en="A reusable workbook for 12 spreadsheets, due Friday. One revision. Verify each store’s orders and refunds against the sample. Payment on acceptance."
+              >
+                合并 12
+                份表格，周五交付可复用的对账模板，含一轮调整。逐店核对订单笔数和退款合计，结果与样表一致，验收后付款。
+              </p>
+              <p
+                class="note"
+                data-en="The client copy leaves out costs, your target hourly rate and private notes."
+              >
+                客户稿隐藏内部成本、目标时薪和个人备忘。
+              </p>
+            </section>
+            <section>
+              <h3 data-en="What you earned in this example">
+                自己看的单笔复盘
+              </h3>
+              <strong data-en="¥206.32/h after costs"
+                >实收净时薪 ¥206.32</strong
+              >
+              <p
+                data-en="A ¥2,200 payment leaves ¥1,960 after a 10% fee and ¥20 in costs. That covers 7.5h of production, 1h of revisions and 1h of discovery and communication."
+              >
+                假设实收 ¥2,200，扣费 10%、成本 ¥20，净收入 ¥1,960。制作 7.5
+                小时，返工 1 小时，找单和沟通各半小时，共 9.5 小时。
+              </p>
+              <p
+                class="note"
+                data-en="The portfolio rate also counts extra time spent looking for work. Record that time only once."
+              >
+                全库的「含额外找单」时薪还计入其他找单时间，已记在项目里的工时不重复加。
+              </p>
+            </section>
           </div>
           <div class="fallback">
             <p
@@ -267,6 +343,43 @@
           </div>
         </div>
       </section>
+      <section class="wrap paths" id="start">
+        <h2 data-en="How would you like to start?">你想用它做什么？</h2>
+        <div class="usecase">
+          <h3 data-en="Check one price">只算这一单</h3>
+          <p
+            data-en="Change your quote, hours, fees and costs right here in the browser. No installation or Python required. Inputs stay in this tab."
+          >
+            在浏览器里修改拟价、工时、扣费和成本，无需安装
+            Python。输入只留在当前页面。
+          </p>
+          <a data-pocket href="pocket.html#blank" data-en="Open calculator →"
+            >空白试算 →</a
+          >
+        </div>
+        <div class="usecase">
+          <h3 data-en="Try a full project">体验完整流程</h3>
+          <p
+            data-en="Start a temporary demo with 12 fictional projects. Requires Python 3.11+ with SQLite. Ctrl+C stops the demo and discards its data."
+          >
+            用 12 个合成项目体验问询、报价和结算。需要带 SQLite 的 Python
+            3.11+。回到终端按 Ctrl+C 结束演示并清除临时记录。
+          </p>
+          <a href="#install" data-en="Set up the demo ↓">本机启动 ↓</a>
+        </div>
+        <div class="usecase">
+          <h3 data-en="Track my work">长期跟进</h3>
+          <p
+            data-en="Use the personal workspace on your computer with the same Python setup. Back up the unencrypted SQLite file. Prices use CNY and dates use UTC+8."
+          >
+            在相同的 Python 环境里启动个人工作台。请备份未加密的本机 SQLite
+            数据库。金额按人民币、日期按北京时间统计。
+          </p>
+          <a href="#personal-guide" id="keep" data-en="Personal setup ↓"
+            >保存项目 ↓</a
+          >
+        </div>
+      </section>
       <section class="wrap setup" id="install">
         <div>
           <h2 data-en="Run the local demo">在本机试一单</h2>
@@ -281,11 +394,11 @@
 <a class="solid" href="https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-source.zip" data-en="Download source">下载源码</a>
 <a href="https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-extension.zip" data-en="Chrome extension">浏览器扩展</a>
 </div>
-<p class="fine" data-en="Downloads come from GitHub Releases. Extract the source and open the solo-radar folder. The extension is optional.">文件来自 GitHub Releases。解压源码后进入 solo-radar 文件夹。扩展可按需安装。</p>
-<a class="project-link" href="https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1" data-zh="版本说明与离线主页包" data-en="Release notes and offline tour">版本说明与离线主页包</a>
+<p class="fine" data-en="Downloads come from GitHub Releases. The extension is optional. Archives contain the original tour from this release.">文件来自 GitHub Releases。浏览器扩展可按需安装。下载包保留发版时的演示。</p>
+<a class="project-link" href="https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1" data-en="Release notes and offline tour">版本说明与离线主页包</a>
 <details class="hashes">
-<summary data-en="Check the files with SHA-256">核对 SHA-256 校验值</summary>
-<p class="fine" data-en="Compare each file with this list and a trusted source. These checksums are unsigned.">请与可信来源及下载文件逐项核对。校验清单未经签名。</p>
+<summary data-en="Check files with SHA-256">核对 SHA-256 校验值</summary>
+<p class="fine" data-en="Compare each file with this list and a trusted source. The checksums are unsigned.">请与可信来源及下载文件逐项核对。校验清单未经签名。</p>
 <code>solo-radar-source.zip</code><samp>2478b29f0663b1c6087c4faef1d860222c4c1c36b8104ecadb0dee9939228b67</samp>
 <code>solo-radar-extension.zip</code><samp>4871e378c4398c8a19a69014e6a843adc66803e51202e681e6bb7f9603126486</samp>
 </details>
@@ -322,7 +435,7 @@
             演示含 12 个合成项目。选「连锁门店订单对账」，把制作时间从 4 改为 7
             小时。保持终端开启，按 Ctrl+C 停止服务。演示数据退出后丢弃。
           </p>
-          <details>
+          <details id="personal-guide">
             <summary data-en="How do I keep my own projects?">
               如何保存自己的项目？
             </summary>
@@ -367,10 +480,22 @@
               客户的需求会被发出去吗？
             </summary>
             <p
+              data-en="The calculator keeps your entries in this tab. On the public site, GitHub Pages logs visitor IP addresses for security. For offline use, open the calculator from the extracted bundle."
+            >
+              试算输入只在当前页面处理。访问在线版时，GitHub Pages
+              会为安全目的记录访客
+              IP。需要离线使用时，可以在解压后的文件夹里打开随身试算。
+            </p>
+            <p
               data-en="Local rules work offline. Public sources require an explicit action. Optional AI requests show a redacted preview for approval each time. Check it yourself. The personal SQLite database is unencrypted."
             >
               本地规则可离线完成分析、试算和结算。主动读取公开来源才访问对应站点。可选模型按次预览脱敏内容并确认，仍需人工检查。个人库未加密，请保护设备和备份。
             </p>
+            <a
+              href="https://github.com/HamsinD/solo-radar/blob/main/PRIVACY.md"
+              data-en="Data and privacy"
+              >了解数据与隐私</a
+            >
           </details>
           <details>
             <summary data-en="Where can I find work?">有哪些商机入口？</summary>
@@ -398,10 +523,15 @@
               能在手机上使用吗？
             </summary>
             <p
-              data-en="Open Calculator on your phone. The figures stay in this tab. The desktop workspace runs on your computer and does not sync to the calculator."
+              data-en="Transfer the offline calculator to your device. The desktop workspace binds to loopback only. The calculator has no access to that database."
             >
-              手机打开本页，点击「随身试算」即可调整价格和工时。计算只在当前页面进行，随身试算不读取或同步电脑上的个人库。
+              可以把随身试算 HTML 单文件传到手机，用支持本地 HTML
+              的浏览器打开。工作台只监听本机回环地址，随身试算不读取或同步个人库。
             </p>
+            <a data-pocket href="pocket.html" data-en="See the 7h example"
+              >查看 7 小时示例</a
+            >
+            ·
             <a
               id="phone-link"
               href="intro/phone.png"
@@ -420,15 +550,46 @@
               Agent Skill 共用判断规则。渠道开发见 docs/plugins.md，安全问题按
               SECURITY.md 私下报告，贡献材料只用合成数据。
             </p>
+            <ul class="tasks">
+              <li>
+                <a
+                  href="https://github.com/HamsinD/solo-radar/blob/main/tests/business.jsonl"
+                  data-en="Add a synthetic rule example"
+                  >补一条合成识别反例</a
+                ><code>python3 -B tools/evaluate.py .</code>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/HamsinD/solo-radar/blob/main/examples/channels/json.json"
+                  data-en="Map a public feed"
+                  >补一个公开数据源映射</a
+                ><code
+                  >python3 -B -m unittest discover -s tests -p
+                  test_templates.py</code
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/HamsinD/solo-radar/blob/main/soloradar/web/en-common.js"
+                  data-en="Review English wording"
+                  >校对英文文案</a
+                ><code
+                  >python3 -B -m unittest discover -s tests -p
+                  test_english.py</code
+                >
+              </li>
+            </ul>
           </details>
         </div>
       </section>
     </main>
     <footer class="wrap">
-      <a class="brand" href="https://github.com/HamsinD/solo-radar"
-        ><img src="intro/logo.svg" width="29" height="29" alt="" />GitHub</a
+      <a class="brand" href="#top"
+        ><img src="intro/logo.svg" width="29" height="29" alt="" />SoloRadar</a
       ><span data-en="Local by default · MIT license"
         >默认在本机运行　·　MIT 许可</span
+      ><a class="project-link" href="https://github.com/HamsinD/solo-radar"
+        >GitHub ↗</a
       ><a href="#top" data-en="Back to top">回到顶部 ↑</a>
     </footer>
     <dialog id="viewer" aria-labelledby="viewer-label">
