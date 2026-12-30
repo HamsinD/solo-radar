@@ -1,0 +1,75 @@
+{"id":"NEW1","group":"buyer","text":"求人把物流表和退款表核到一起，费用1800元","label":"意向"}
+{"id":"NEW2","group":"buyer","text":"需外包一套球馆预约小程序，预算两万元","label":"意向"}
+{"id":"NEW3","group":"buyer","text":"有没有人能接三条短视频的精剪？我给粗剪","label":"意向"}
+{"id":"NEW4","group":"buyer","text":"找人把执照 PDF 拆成字段，样本可脱敏","label":"意向"}
+{"id":"NEW5","group":"buyer","text":"我们想委托做一份门店月报，报价发我","label":"意向"}
+{"id":"NEW6","group":"buyer","text":"求购一套订单导出脚本，原始数据我来备","label":"意向"}
+{"id":"NEW7","group":"buyer","text":"想找人录一段怎么导出明细的操作教程","label":"意向"}
+{"id":"NEW8","group":"buyer","text":"需要有人代做商品主图，请带案例","label":"意向"}
+{"id":"NEW9","group":"buyer","text":"采购中英字幕校对服务，原字幕由我们提供","label":"意向"}
+{"id":"NEW10","group":"buyer","text":"请帮忙把内部培训材料整理成手册，预算3500元","label":"意向"}
+{"id":"NEW11","group":"buyer","text":"求一个能把 CSV 自动合并的工具，有偿","label":"意向"}
+{"id":"NEW12","group":"buyer","text":"需要设计周报看板，工期两周，费用可聊","label":"意向"}
+{"id":"NEW13","group":"ads","text":"专业承接短视频代剪，欢迎咨询档期","label":"排除"}
+{"id":"NEW14","group":"ads","text":"我接单做海报和主图，长期有空","label":"排除"}
+{"id":"NEW15","group":"ads","text":"本工作室提供小程序开发服务，私信报价","label":"排除"}
+{"id":"NEW16","group":"ads","text":"剪辑师接单中，今天还有一个名额","label":"排除"}
+{"id":"NEW17","group":"ads","text":"出售现成的 Excel 模板，按套收费","label":"排除"}
+{"id":"NEW18","group":"ads","text":"本人承接自动化报表，做过银行项目","label":"排除"}
+{"id":"NEW19","group":"jobs","text":"招聘全职剪辑师，五险一金","label":"排除"}
+{"id":"NEW20","group":"jobs","text":"急招运营专员，北京坐班，薪资面议","label":"排除"}
+{"id":"NEW21","group":"jobs","text":"诚聘小程序开发工程师，简历请投邮箱","label":"排除"}
+{"id":"NEW22","group":"jobs","text":"招长期兼职客服，日结，按排班到岗","label":"排除"}
+{"id":"NEW23","group":"jobs","text":"招实习生做视频剪辑，每周至少四天","label":"排除"}
+{"id":"NEW24","group":"context","text":"有做数据分析的吗","label":"待核"}
+{"id":"NEW25","group":"context","text":"Excel 和 Python 哪个适合做周报？","label":"待核"}
+{"id":"NEW26","group":"context","text":"不招全职，找人做一次视频粗剪，有偿","label":"意向"}
+{"id":"NEW27","group":"context","text":"无需到岗，我们提供素材，求制作宣传短片","label":"意向"}
+{"id":"NEW28","group":"context","text":"找人做小程序，不用试做，不接受驻场","label":"意向"}
+{"id":"NEW29","group":"context","text":"已经找到合适的人了，谢谢大家","label":"排除"}
+{"id":"NEW30","group":"context","text":"找人排版，已结单，请勿再联系","label":"排除"}
+{"id":"NEW31","group":"context","text":"预算可谈，但必须无限修改","label":"排除"}
+{"id":"NEW32","group":"context","text":"近期在研究门店小程序如何对账","label":"待核"}
+{"id":"NEW33","group":"money","text":"项目总价 8,600 元","label":"定额"}
+{"id":"NEW34","group":"money","text":"整单预算1.25万元","label":"定额"}
+{"id":"NEW35","group":"money","text":"预算在2500到3300元之间","label":"区间"}
+{"id":"NEW36","group":"money","text":"项目费用 1.2万-1.8万元","label":"区间"}
+{"id":"NEW37","group":"money","text":"全部费用不能高于3800元","label":"上限"}
+{"id":"NEW38","group":"money","text":"预算不超八千元","label":"上限"}
+{"id":"NEW39","group":"money","text":"预算封顶3100元","label":"上限"}
+{"id":"NEW40","group":"money","text":"全包最多给4600元","label":"上限"}
+{"id":"NEW41","group":"money","text":"预算 7900 元以下","label":"上限"}
+{"id":"NEW42","group":"money","text":"预算至少 2700 元","label":"下限"}
+{"id":"NEW43","group":"money","text":"费用不低于9600元","label":"下限"}
+{"id":"NEW44","group":"money","text":"一集配音给200元","label":"单价"}
+{"id":"NEW45","group":"money","text":"每条成片付600元","label":"单价"}
+{"id":"NEW46","group":"money","text":"校对报价每千字120元","label":"单价"}
+{"id":"NEW47","group":"money","text":"80元/张，数量还没统计","label":"单价"}
+{"id":"NEW48","group":"money","text":"每周费用2600元","label":"周期价"}
+{"id":"NEW49","group":"money","text":"3000元一个月","label":"周期价"}
+{"id":"NEW50","group":"money","text":"预算约4500元","label":"近似"}
+{"id":"NEW51","group":"money","text":"整单预算2万元上下","label":"近似"}
+{"id":"NEW52","group":"money","text":"有样稿，请报价","label":"请报价"}
+{"id":"NEW53","group":"money","text":"照片600张，后天要，费用面议","label":"未知"}
+{"id":"NEW54","group":"money","text":"报表包括1200元的退款记录，无明确预算","label":"未知"}
+{"id":"NEW55","group":"money","text":"预算3000元，另写总价5700元","label":"冲突"}
+{"id":"NEW56","group":"service","text":"帮我做 Excel 自动对账，教程我已经有了","label":"sheets"}
+{"id":"NEW57","group":"service","text":"已经有字幕文件，现在委托开发预约小程序","label":"mini"}
+{"id":"NEW58","group":"service","text":"播客后期，主要去口水音，已有逐字稿","label":"podcast"}
+{"id":"NEW59","group":"service","text":"给定几百页 PDF，需要提取为结构化数据","label":"document"}
+{"id":"NEW60","group":"service","text":"求批量抠图，原始商品图可以提供","label":"image"}
+{"id":"NEW61","group":"service","text":"需要视频剪辑，封面无需另做","label":"video"}
+{"id":"NEW62","group":"service","text":"现有成片只需校对字幕","label":"subtitle"}
+{"id":"NEW63","group":"service","text":"给现有小程序录一个操作教程","label":"tutorial"}
+{"id":"NEW64","group":"service","text":"门店业绩周报，已有原始表格","label":"report"}
+{"id":"NEW65","group":"service","text":"需要制作客服培训材料，截图由我方提供","label":"training"}
+{"id":"NEW66","group":"privacy","text":"找人做微信小程序订座功能，预算一万","hide":[],"keep":["微信小程序","订座","一万"]}
+{"id":"NEW67","group":"privacy","text":"对接微信公众号和微信支付，工期两周","hide":[],"keep":["公众号","微信支付","工期"]}
+{"id":"NEW68","group":"privacy","text":"我是贺兰秋，想定做自动化看板","hide":["贺兰秋"],"keep":["看板"]}
+{"id":"NEW69","group":"privacy","text":"寄到梧桐街道白鸥路71号，需处理商品图片","hide":["白鸥路","71号"],"keep":["商品图片"]}
+{"id":"NEW70","group":"privacy","text":"联系邮箱 bright.pond@example.org，预算4800元","hide":["bright.pond","example.org"],"keep":["预算4800元"]}
+{"id":"NEW71","group":"privacy","text":"联系人：赵小初，电话 138 0000 6271，需求是图像去底","hide":["赵小初","6271"],"keep":["图像去底"]}
+{"id":"NEW72","group":"privacy","text":"微信号 desk_wind7，想要制作月报","hide":["desk_wind7"],"keep":["月报"]}
+{"id":"NEW73","group":"privacy","text":"我叫纪楠，住在青禾路85号，需要字幕翻译","hide":["纪楠","青禾路"],"keep":["字幕翻译"]}
+{"id":"NEW74","group":"privacy","text":"表格下载 https://example.net/raw?id=abcdef ，总价3500元","hide":["example.net","abcdef"],"keep":["3500"]}
+{"id":"NEW75","group":"privacy","text":"栖霞流光科技有限公司委托制作 Excel 工具","hide":["栖霞流光"],"keep":["Excel"]}

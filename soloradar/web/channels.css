@@ -1,0 +1,417 @@
+.channel-trail {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-1);
+  margin-block: var(--space-4);
+}
+.channel-trail button {
+  background: var(--surface);
+  border-color: transparent;
+  color: var(--sub);
+  font-size: var(--fs-label);
+  padding: var(--space-2) var(--space-1);
+  gap: var(--space-2);
+  min-height: 44px;
+}
+.channel-trail button span {
+  font-size: var(--fs-sm);
+  line-height: 20px;
+  min-width: 20px;
+  border-radius: 50%;
+  background: var(--line);
+  color: var(--ink);
+}
+.channel-trail button[aria-current],
+.channel-trail button:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--tint);
+}
+.channel-trail button[aria-current] span {
+  background: var(--accent);
+  color: var(--paper);
+}
+.channel-confirm {
+  background: var(--tint);
+  color: var(--ink);
+  border-radius: var(--r-md);
+  padding: var(--space-4);
+  margin-top: var(--space-4);
+  font-size: var(--fs-label);
+}
+.channel-confirm h3 {
+  margin-bottom: var(--space-2);
+  color: var(--accent);
+}
+.channel-confirm:focus-visible,
+.feed-path:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+#channel-edit .editor-foot .primary {
+  transition: none;
+}
+#channel-edit .editor-foot .primary:disabled {
+  background: var(--muted);
+  border-color: var(--line);
+  color: var(--sub);
+  opacity: 1;
+}
+.sources .source-row .source > span {
+  min-width: 0;
+}
+.channel-pulse {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  color: var(--sub);
+  flex-wrap: wrap;
+}
+.sources .source .channel-pulse small,
+.sources .source .channel-pulse .tag {
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+.channel-attempt {
+  font-size: var(--fs-sm);
+  border-top: 1px solid var(--line);
+  padding: var(--space-3) 0 0;
+  margin-top: var(--space-3);
+}
+.channel-attempt small {
+  display: block;
+  font-size: var(--fs-sm);
+  margin-top: var(--space-1);
+}
+.channel-attempt dl {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr) minmax(108px, 1.8fr);
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--surface);
+  border-radius: var(--r-sm);
+  margin-block: var(--space-2);
+}
+.channel-attempt dt {
+  color: var(--sub);
+}
+.channel-attempt dd {
+  font-weight: 600;
+  font-size: var(--fs-section);
+}
+#channel-edit summary {
+  min-height: 44px;
+  padding-block: var(--space-3);
+}
+@media (max-width: 590px) {
+  .channel-attempt dl {
+    grid-template-columns: 1fr 1fr minmax(92px, 1.4fr);
+    padding: var(--space-2);
+  }
+}
+@media (max-width: 440px) {
+  .channel-trail button {
+    gap: var(--space-1);
+    padding-inline: 0;
+    font-size: var(--fs-sm);
+  }
+  #channel-edit .editor-foot button {
+    font-size: var(--fs-label);
+  }
+}
+
+.channel-tools,
+.template-file {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+}
+.channel-tools button,
+.channel-shelf button,
+.channel-shelf summary,
+.channel-report summary {
+  min-height: 44px;
+}
+.channel-shelf summary,
+.channel-report summary {
+  display: flex;
+  align-items: center;
+  color: var(--accent);
+}
+.channel-shelf summary::before,
+.channel-report summary::before {
+  content: "›";
+  margin-right: var(--space-2);
+}
+.channel-shelf [open] summary::before,
+.channel-report [open] summary::before {
+  transform: rotate(90deg);
+}
+.channel-shelf,
+.channel-report {
+  font-size: var(--fs-label);
+  overflow-wrap: anywhere;
+}
+.channel-shelf p,
+.channel-report p {
+  margin-block: var(--space-2);
+}
+.channel-catalog,
+.template-map,
+.channel-score dl {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 146px), 1fr));
+  margin-block: var(--space-3);
+}
+.channel-catalog {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 360px) {
+  .channel-catalog {
+    grid-template-columns: 1fr;
+  }
+}
+#channel-file {
+  padding: 0;
+  border-style: dashed;
+  background: var(--surface);
+  color: var(--sub);
+  font-size: var(--fs-sm);
+  line-height: 44px;
+}
+#channel-file::file-selector-button {
+  font: inherit;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--tint);
+  padding: 0 var(--space-3);
+  margin-right: var(--space-2);
+  border: 0;
+  cursor: pointer;
+}
+.channel-catalog button {
+  display: grid;
+  text-align: left;
+  justify-content: stretch;
+  padding: var(--space-3);
+}
+.channel-catalog button b,
+.template-read strong {
+  color: var(--accent);
+}
+.channel-shelf pre {
+  font-size: var(--fs-sm);
+  white-space: pre-wrap;
+  margin: 0;
+}
+.channel-shelf h3 {
+  margin-top: var(--space-5);
+}
+.template-file {
+  align-items: end;
+  padding-top: var(--space-2);
+  margin-block: var(--space-2);
+}
+.template-file label {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+.template-file input {
+  max-width: 100%;
+}
+.template-read,
+.channel-score dl {
+  padding: var(--space-3);
+  border-radius: var(--r-md);
+  background: var(--surface);
+}
+.channel-score {
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+.channel-score dl {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 96px), 1fr));
+}
+.channel-score dt,
+.template-map dt {
+  color: var(--sub);
+  font-size: var(--fs-sm);
+}
+.channel-score dd,
+.template-map dd {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.channel-tip {
+  color: var(--sub);
+}
+@media (max-width: 440px) {
+  .template-file button {
+    width: 100%;
+  }
+  .channel-catalog button {
+    grid-template-columns: 88px 1fr;
+  }
+  .channel-catalog button small {
+    grid-column: 2;
+  }
+}
+
+.channel-history-note {
+  background: var(--surface);
+  padding: var(--space-3);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: var(--r-sm);
+  font-size: var(--fs-sm);
+}
+
+/* A compact coverage statement anchors the actual receipts. Settings,
+   manual collection and history stay separate from the active pull. */
+.channels-page .paper {
+  border: none;
+  border-radius: var(--r-md);
+  margin: 0;
+  padding: var(--space-6);
+}
+.channels-page :is(h1, h2, b, strong) {
+  font-weight: 600;
+}
+.channels-page .paper h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.channels-page .channel-coverage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: var(--action-paper);
+  border-radius: var(--r-action);
+  gap: var(--space-2);
+}
+.channels-page .channel-coverage > div {
+  flex: 1 1 540px;
+}
+.channels-page .channel-coverage .link {
+  margin: 0;
+  background: var(--paper);
+  border-color: var(--selected-edge);
+}
+.channels-page .channel-coverage .link:hover {
+  border-color: var(--accent);
+}
+.channel-coverage .coverage-alert {
+  display: grid;
+  color: var(--warn);
+  gap: var(--space-1);
+}
+.channels-page .channel-grid {
+  margin-block: var(--space-4);
+  gap: var(--space-4);
+  align-items: stretch;
+}
+.channels-page .paper .row {
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.channels-page .sources .row {
+  margin: 0;
+}
+.channels-page .channel-options {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--paper);
+  border-radius: var(--r-md);
+}
+.channels-page .channel-options .paper + .paper {
+  border-top: 1px solid var(--line);
+  border-start-start-radius: 0;
+  border-start-end-radius: 0;
+}
+.channels-page .channel-tools {
+  margin-top: var(--space-3);
+}
+.channels-page .discover-control {
+  padding: var(--space-3) 0 0;
+}
+.channels-page .rule-tags {
+  gap: var(--space-2);
+  font-size: var(--fs-label);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.channels-page .rule-tags span + span::before {
+  content: "·";
+  margin-right: var(--space-2);
+  color: var(--sub);
+}
+.channels-page .source-row {
+  overflow-wrap: anywhere;
+}
+.channels-page .source-row .source {
+  padding-block: var(--space-3);
+}
+.channel-status {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+.channel-status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.channel-status.good {
+  color: var(--good);
+}
+.channel-status.warn,
+.channel-status.danger {
+  color: var(--warn);
+}
+.channels-page .sources .quiet {
+  min-width: 44px;
+  min-height: 44px;
+}
+.channels-page .logs h2 {
+  margin-bottom: var(--space-3);
+}
+.channels-page .logs details {
+  border-top: 1px solid var(--line);
+}
+.channels-page summary {
+  font-size: var(--fs-label);
+  font-weight: 500;
+  padding-block: var(--space-3);
+}
+.channels-page .logs .receipt {
+  background: var(--surface);
+  border: 0;
+}
+@media (max-width: 800px) {
+  .channels-page .paper {
+    padding: var(--space-4);
+  }
+  .channels-page .channel-coverage > button {
+    width: 100%;
+  }
+  .channels-page .strategy-choice select {
+    width: 100%;
+    min-width: 0;
+  }
+}
+@media (max-width: 800px), (pointer: coarse) {
+  .channels-page :is(button, summary) {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+}

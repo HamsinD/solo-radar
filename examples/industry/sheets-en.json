@@ -1,0 +1,40 @@
+{
+  "kind": "solo-radar",
+  "version": 1,
+  "services": [
+    {
+      "name": "Spreadsheet automation requests",
+      "words": [
+        "reconciliation",
+        "Excel",
+        "data cleanup"
+      ],
+      "support": [
+        "merge",
+        "orders"
+      ],
+      "production": 5,
+      "rework": 1,
+      "cost": 20,
+      "priority": 8
+    }
+  ],
+  "plans": [
+    {
+      "name": "Spreadsheet automation briefs",
+      "include": [
+        "reconciliation",
+        "Excel",
+        "data cleanup"
+      ],
+      "exclude": [
+        "job",
+        "employment",
+        "closed"
+      ],
+      "hours": 72,
+      "mode": "any",
+      "language": "en"
+    }
+  ]
+}

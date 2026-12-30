@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SoloRadar v0.6.0 · 界面实录</title>
+    <link rel="stylesheet" href="../../soloradar/web/ui.css" />
+    <style>
+      #album {
+        max-width: 1180px;
+        width: 96%;
+        margin: 0 auto;
+        padding: clamp(12px, 3vw, 36px);
+      }
+      #album h1 {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+      #album h2 {
+        margin: 32px 0 12px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 305px), 1fr));
+        gap: 16px;
+      }
+      .grid a {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+        gap: 12px;
+        background: var(--paper);
+        border-radius: 12px;
+        min-width: 0;
+        color: var(--ink);
+      }
+      .grid a:hover {
+        color: var(--accent);
+      }
+      .grid img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 6px;
+      }
+      #album .phones {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 184px), 1fr));
+      }
+      .grid span {
+        font-weight: 600;
+        font-size: 14px;
+      }
+      #album p {
+        color: var(--sub);
+      }
+      #album small {
+        margin-right: 8px;
+        font-variant-numeric: tabular-nums;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="album">
+      <h1>
+        <img
+          src="../../soloradar/web/logo.svg"
+          width="42"
+          height="42"
+          alt=""
+        />SoloRadar · 0.6.0
+      </h1>
+      <p>22 张界面原图　·　桌面 1440 × 900　·　手机视口 390 × 844</p>
+      <p>
+        仅用合成数据和模拟接口。点击图片或按 Enter
+        查看原尺寸，浏览器后退回到图册。<a href="../components.html"
+          >离线组件目录</a
+        >
+      </p>
+      <h2>判断与操作</h2>
+      <section aria-label="判断与操作" class="grid">
+        <a href="01-radar.png"
+          ><span><small>01</small>今日雷达和接单判断</span
+          ><img alt="今日雷达和接单判断界面" src="01-radar.png" /></a
+        ><a href="13-compact.png"
+          ><span><small>13</small>紧凑清单</span
+          ><img alt="紧凑清单界面" src="13-compact.png" /></a
+        ><a href="14-command.png"
+          ><span><small>14</small>全库查找与操作</span
+          ><img alt="全库查找与操作界面" src="14-command.png" /></a
+        ><a href="02-quote.png"
+          ><span><small>02</small>报价试算 · 缺 51 分钟</span
+          ><img alt="报价试算 · 缺 51 分钟界面" src="02-quote.png" /></a
+        ><a href="19-comparison.png"
+          ><span><small>19</small>四个价格对照</span
+          ><img alt="四个价格对照界面" src="19-comparison.png" /></a
+        ><a href="03-income.png"
+          ><span><small>03</small>30 天实际收益</span
+          ><img alt="30 天实际收益界面" src="03-income.png" /></a
+        ><a href="22-weekly.png"
+          ><span><small>22</small>90 天按周 · 仅回款周</span
+          ><img alt="90 天按周 · 仅回款周界面" src="22-weekly.png"
+        /></a>
+      </section>
+      <h2>配置与辅助</h2>
+      <section aria-label="配置与辅助" class="grid">
+        <a href="06-first.png"
+          ><span><small>06</small>首次使用</span
+          ><img alt="首次使用界面" src="06-first.png" /></a
+        ><a href="04-pack.png"
+          ><span><small>04</small>行业包差异</span
+          ><img alt="行业包差异界面" src="04-pack.png" /></a
+        ><a href="05-feedback.png"
+          ><span><small>05</small>个人规则回放</span
+          ><img alt="个人规则回放界面" src="05-feedback.png" /></a
+        ><a href="07-assist.png"
+          ><span><small>07</small>本地提取候选</span
+          ><img alt="本地提取候选界面" src="07-assist.png" /></a
+        ><a href="17-candidate.png"
+          ><span><small>17</small>模型候选 · 隔离模拟</span
+          ><img alt="模型候选 · 隔离模拟界面" src="17-candidate.png" /></a
+        ><a href="08-channels.png"
+          ><span><small>08</small>渠道与策略</span
+          ><img alt="渠道与策略界面" src="08-channels.png" /></a
+        ><a href="21-health.png"
+          ><span><small>21</small>渠道健康 · 隔离模拟</span
+          ><img alt="渠道健康 · 隔离模拟界面" src="21-health.png"
+        /></a>
+      </section>
+      <h2>手机操作</h2>
+      <section aria-label="手机操作" class="grid phones">
+        <a href="09-list.png"
+          ><span><small>09</small>商机清单</span
+          ><img alt="商机清单界面" src="09-list.png" /></a
+        ><a href="10-project.png"
+          ><span><small>10</small>接单判断与快捷操作</span
+          ><img alt="接单判断与快捷操作界面" src="10-project.png" /></a
+        ><a href="11-hours.png"
+          ><span><small>11</small>滑杆与试算摘要</span
+          ><img alt="滑杆与试算摘要界面" src="11-hours.png" /></a
+        ><a href="18-later.png"
+          ><span><small>18</small>安排跟进</span
+          ><img alt="安排跟进界面" src="18-later.png" /></a
+        ><a href="12-trend.png"
+          ><span><small>12</small>回款趋势</span
+          ><img alt="回款趋势界面" src="12-trend.png"
+        /></a>
+      </section>
+      <h2>边界状态</h2>
+      <section aria-label="边界状态" class="grid">
+        <a href="15-empty.png"
+          ><span><small>15</small>无匹配结果</span
+          ><img alt="无匹配结果界面" src="15-empty.png" /></a
+        ><a href="16-input.png"
+          ><span><small>16</small>输入待修正</span
+          ><img alt="输入待修正界面" src="16-input.png" /></a
+        ><a href="20-partial.png"
+          ><span><small>20</small>部分覆盖 · 隔离模拟</span
+          ><img alt="部分覆盖 · 隔离模拟界面" src="20-partial.png"
+        /></a>
+      </section>
+    </main>
+  </body>
+</html>

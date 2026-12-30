@@ -1,0 +1,203 @@
+.extract-source,
+.extract-title,
+.extract-actions,
+.extract-commit {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.extract-title,
+.extract-commit {
+  justify-content: space-between;
+}
+.extract-source {
+  margin-block: var(--space-2);
+}
+.extract [aria-pressed="true"]:not(.link) {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--tint);
+}
+.extract-results {
+  margin-top: var(--space-4);
+}
+.extract-budget {
+  padding: var(--space-3) var(--space-4);
+  margin-block: var(--space-3);
+  background: var(--ground);
+  border-radius: var(--r-sm);
+  font-size: var(--fs-label);
+  color: var(--sub);
+}
+.extract-budget b {
+  color: var(--ink);
+}
+.extract-card {
+  border-top: 1px solid var(--line);
+  padding-block: var(--space-4);
+  overflow-wrap: anywhere;
+}
+.extract-card h3 {
+  margin: 0;
+  font-size: var(--fs-section);
+}
+.extract-card .candidate-source {
+  color: var(--candidate, var(--accent));
+  background: color-mix(
+    in srgb,
+    var(--candidate, var(--accent)) 8%,
+    var(--surface, var(--paper))
+  );
+}
+.extract-current,
+.extract-proof {
+  font-size: var(--fs-label);
+  color: var(--sub);
+  margin-top: var(--space-2);
+}
+.extract-current span {
+  display: block;
+}
+.extract-current b,
+.extract-proof b {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  margin-right: var(--space-1);
+}
+.extract-current ins {
+  color: var(--candidate, var(--accent));
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+.extract-current del {
+  text-decoration-color: var(--sub);
+}
+.extract-proof q {
+  display: block;
+  color: var(--ink);
+  padding-left: var(--space-3);
+  border-left: 3px solid var(--line);
+  margin-top: var(--space-1);
+}
+.extract-question {
+  color: var(--warn);
+  font-size: var(--fs-label);
+  margin-block: var(--space-2);
+}
+.extract-edit {
+  margin-top: var(--space-2);
+  font-size: var(--fs-label);
+}
+.extract-card textarea {
+  display: block;
+  min-height: 64px;
+  width: 100%;
+  resize: vertical;
+  margin-top: var(--space-1);
+  color: var(--ink);
+  font-weight: 400;
+  line-height: 1.5;
+}
+.extract-difference {
+  font-weight: 400;
+  color: var(--sub);
+  margin-left: var(--space-1);
+}
+.extract-actions {
+  justify-content: flex-end;
+  margin-top: var(--space-2);
+}
+.extract-card[data-choice="accept"] textarea {
+  background: var(--tint);
+  border-color: var(--accent);
+}
+.extract-card[data-choice="skip"]
+  :is(.extract-question, .extract-proof, .extract-current) {
+  display: none;
+}
+.extract-commit {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background: var(--surface, var(--paper));
+  padding-block: var(--space-3);
+}
+.extract-progress {
+  display: grid;
+  gap: var(--space-1);
+}
+.extract-progress progress {
+  width: 100%;
+  height: var(--space-1, 4px);
+  accent-color: var(--accent);
+  border: none;
+  border-radius: var(--r-sm);
+  background: var(--line);
+  overflow: hidden;
+}
+.extract-progress progress::-webkit-progress-bar {
+  background: var(--line);
+}
+.extract-progress progress::-webkit-progress-value {
+  background: var(--accent);
+}
+.extract-progress [role="status"] {
+  color: var(--sub);
+  font-size: var(--fs-label);
+  font-weight: 600;
+}
+.extract-card :is(button, textarea) {
+  scroll-margin-top: 92px;
+}
+.extract .transfer {
+  margin-top: var(--space-4);
+}
+@media (max-width: 800px) {
+  .extract button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .extract-source button {
+    flex: 1;
+  }
+  .extract-card textarea {
+    font-size: var(--fs-section);
+  }
+  .extract-commit {
+    padding-block: var(--space-2);
+  }
+  .extract-progress [role="status"] {
+    font-size: var(--fs-sm);
+  }
+  .extract-commit .primary {
+    padding-inline: var(--space-2);
+    font-size: var(--fs-label);
+  }
+}
+@media (max-width: 360px), (max-height: 480px) {
+  .extract-commit {
+    position: static;
+  }
+  .extract-commit button,
+  .extract-progress {
+    flex-grow: 1;
+  }
+}
+.extract-proof mark {
+  color: var(--candidate, var(--accent));
+  background: var(--candidate-bg, var(--tint));
+  border-radius: var(--space-1, 4px);
+  padding-inline: var(--space-1);
+  box-decoration-break: clone;
+}
+#facts .candidate-hint {
+  display: block;
+  color: var(--candidate, var(--accent));
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  margin-top: var(--space-1);
+}
+#facts input[data-candidate] {
+  border-color: var(--candidate, var(--accent));
+}

@@ -1,0 +1,95 @@
+{"id":"edge-001","group":"buyer","label":"意向","text":"Could someone build an Excel add-in for me? I can provide the sheet and anonymized orders."}
+{"id":"edge-002","group":"buyer","label":"意向","text":"Seeking a contractor for two demo videos. No full-time job and no on-site work."}
+{"id":"edge-003","group":"buyer","label":"意向","text":"Please automate the weekly update for our sales workbook. Fixed fee of CNY 4,000."}
+{"id":"edge-004","group":"buyer","label":"意向","text":"Would you be able to turn these PDFs into a searchable spreadsheet?"}
+{"id":"edge-005","group":"buyer","label":"意向","text":"We'd like to commission a Mandarin version of our onboarding course."}
+{"id":"edge-006","group":"buyer","label":"意向","text":"Can anyone clean up this audio? This is paid, I can send a sample."}
+{"id":"edge-007","group":"buyer","label":"意向","text":"Anyone here able to build a small WeChat booking app? Paid gig."}
+{"id":"edge-008","group":"buyer","label":"意向","text":"Need a freelancer to edit three clips. One revision, no unpaid tests."}
+{"id":"edge-009","group":"buyer","label":"意向","text":"I have an urgent request for a quote for 12 product images on white."}
+{"id":"edge-010","group":"buyer","label":"意向","text":"Please proofread a batch of SRT captions. We already have a video editor."}
+{"id":"edge-011","group":"buyer","label":"意向","text":"Looking to hire someone for this dashboard, no permanent role or internship."}
+{"id":"edge-012","group":"buyer","label":"意向","text":"Can you help me build a cost calculator? I will provide our price table."}
+{"id":"edge-013","group":"ads","label":"排除","text":"Available for commissions. I make professional Excel dashboards. Message me for pricing."}
+{"id":"edge-014","group":"ads","label":"排除","text":"I build chatbots for small shops. Hire me for your next project."}
+{"id":"edge-015","group":"ads","label":"排除","text":"I’m a freelance video editor taking on new clients. My portfolio is below."}
+{"id":"edge-016","group":"ads","label":"排除","text":"Looking for clients who need a product photographer. My rates start at CNY 400."}
+{"id":"edge-017","group":"ads","label":"排除","text":"Let me automate your weekly reporting. DM for a quote."}
+{"id":"edge-018","group":"ads","label":"排除","text":"Offering spreadsheet cleanup services. CNY 180 per file. Contact me for rates."}
+{"id":"edge-019","group":"ads","label":"排除","text":"Book me for your next training video. Slots available next month."}
+{"id":"edge-020","group":"ads","label":"排除","text":"I can edit your product photos. Open for commissions."}
+{"id":"edge-021","group":"jobs","label":"排除","text":"We are hiring a full time analyst to join our team, annual salary and benefits."}
+{"id":"edge-022","group":"jobs","label":"排除","text":"Looking for a part-time employee. Send your CV and availability."}
+{"id":"edge-023","group":"jobs","label":"排除","text":"Paid summer internship. Help the design team with weekly video production."}
+{"id":"edge-024","group":"jobs","label":"排除","text":"Seeking an in-house designer for a permanent position, Monday to Friday."}
+{"id":"edge-025","group":"jobs","label":"排除","text":"Seeking a full-time remote video editor. Apply with resume."}
+{"id":"edge-026","group":"context","label":"排除","text":"Please edit the product video. Update: the job has been filled."}
+{"id":"edge-027","group":"context","label":"排除","text":"We need a dashboard. This commission is now closed."}
+{"id":"edge-028","group":"context","label":"排除","text":"[Closed] Looking for a PDF extraction expert."}
+{"id":"edge-029","group":"context","label":"排除","text":"Need someone to automate fake reviews in my store."}
+{"id":"edge-030","group":"context","label":"排除","text":"Project cancelled. Do not send quotes."}
+{"id":"edge-031","group":"context","label":"待核","text":"I offer Excel services and need an editor for my own channel."}
+{"id":"edge-032","group":"context","label":"待核","text":"How does a reconciliation workbook work?"}
+{"id":"edge-033","group":"context","label":"待核","text":"Tool comparison for OCR and forms, just taking notes."}
+{"id":"edge-034","group":"service","label":"document","text":"Extract invoice numbers and tax fields from 180 scanned PDFs."}
+{"id":"edge-035","group":"service","label":"report","text":"We have the spreadsheets and need a Power BI dashboard."}
+{"id":"edge-036","group":"service","label":"subtitle","text":"Sync the English captions to an existing promotional video."}
+{"id":"edge-037","group":"service","label":"image","text":"Remove backgrounds from 90 catalog photos and crop them to squares."}
+{"id":"edge-038","group":"service","label":"sheets","text":"Write a VBA macro to clean imported customer rows."}
+{"id":"edge-039","group":"service","label":"training","text":"Build a help center from our existing product demo recordings."}
+{"id":"edge-040","group":"service","label":"tutorial","text":"Record a software walkthrough of our client onboarding tool."}
+{"id":"edge-041","group":"service","label":"mini","text":"Build a WeChat mini program. We already have an admin manual."}
+{"id":"edge-042","group":"service","label":"video","text":"Edit a product launch reel using the supplied script and captions."}
+{"id":"edge-043","group":"service","label":"ai","text":"Create a customer service chatbot trained on our support documentation."}
+{"id":"edge-044","group":"privacy","text":"Need an Excel fix. Contact: Avery Example, avery@example.test.","hide":["Avery Example","avery@example.test"],"keep":["Excel"]}
+{"id":"edge-045","group":"privacy","text":"Power BI project, CNY 2300. My name is Casey Example.","hide":["Casey Example"],"keep":["CNY 2300","Power BI"]}
+{"id":"edge-046","group":"privacy","text":"Please merge these CSV files. Call me at +1 (202) 555-0199.","hide":["555-0199"],"keep":["CSV"]}
+{"id":"edge-047","group":"privacy","text":"Address: 18 Fictional Road, Westtown. Please convert these PDF files.","hide":["Fictional Road","Westtown"],"keep":["PDF"]}
+{"id":"edge-048","group":"privacy","text":"Need help with WordPress. Telegram: @casey_12345","hide":["casey_12345"],"keep":["WordPress"]}
+{"id":"edge-049","group":"privacy","text":"Contact person: Robin Example. Budget CNY 2k.","hide":["Robin Example"],"keep":["CNY 2k"]}
+{"id":"edge-050","group":"privacy","text":"Need WeChat Pay integration for a mini program.","hide":[],"keep":["WeChat Pay","mini program"]}
+{"id":"edge-051","group":"privacy","text":"One email template and a contact form for a demo.","hide":[],"keep":["email template","contact form"]}
+{"id":"edge-052","group":"privacy","text":"Process 12,000 records. Budget CNY 3,000.","hide":[],"keep":["12,000","3,000"]}
+{"id":"edge-053","group":"privacy","text":"Parse shipping address and billing address from a sample invoice.","hide":[],"keep":["shipping address","billing address"]}
+{"id":"edge-054","group":"money","label":"定额","text":"I have CNY 2,800 total for merging 6 workbooks.","expect":{"low":2800,"high":2800}}
+{"id":"edge-055","group":"money","label":"区间","text":"The agreed project range is RMB 1.5k–2.5k.","expect":{"low":1500,"high":2500}}
+{"id":"edge-056","group":"money","label":"区间","text":"The budget is between CNY 2,000 and 3,200.","expect":{"low":2000,"high":3200}}
+{"id":"edge-057","group":"money","label":"定额","text":"Fixed project. Pay 1,200.00 yuan after acceptance.","expect":{"low":1200,"high":1200}}
+{"id":"edge-058","group":"money","label":"上限","text":"The budget is capped at 2,400 RMB.","expect":{"low":null,"high":2400}}
+{"id":"edge-059","group":"money","label":"上限","text":"We cannot go above CNY 2,000.","expect":{"low":null,"high":2000}}
+{"id":"edge-060","group":"money","label":"上限","text":"I can pay at most 1.9k yuan.","expect":{"low":null,"high":1900}}
+{"id":"edge-061","group":"money","label":"上限","text":"Budget ceiling: CNY 1500.","expect":{"low":null,"high":1500}}
+{"id":"edge-062","group":"money","label":"上限","text":"Please keep the project under RMB 2100.","expect":{"low":null,"high":2100}}
+{"id":"edge-063","group":"money","label":"上限","text":"Spend no more than CNY 3,000 in total.","expect":{"low":null,"high":3000}}
+{"id":"edge-064","group":"money","label":"下限","text":"At least 2,400 yuan guaranteed for this assignment.","expect":{"low":2400,"high":null}}
+{"id":"edge-065","group":"money","label":"下限","text":"RMB 1,400 and up, depending on complexity.","expect":{"low":1400,"high":null}}
+{"id":"edge-066","group":"money","label":"单价","text":"I can offer 150 yuan for each audio file.","expect":{"low":null,"high":null}}
+{"id":"edge-067","group":"money","label":"单价","text":"The client pays RMB 850/episode.","expect":{"low":null,"high":null}}
+{"id":"edge-068","group":"money","label":"单价","text":"CNY 500 per finished minute of animation.","expect":{"low":null,"high":null}}
+{"id":"edge-069","group":"money","label":"周期价","text":"We pay CNY 900 a week.","expect":{"low":null,"high":null}}
+{"id":"edge-070","group":"money","label":"周期价","text":"Hourly fee of CNY 260.","expect":{"low":null,"high":null}}
+{"id":"edge-071","group":"money","label":"周期价","text":"CNY 300/hr plus expenses.","expect":{"low":null,"high":null}}
+{"id":"edge-072","group":"money","label":"周期价","text":"RMB 2400 per month for ongoing design.","expect":{"low":null,"high":null}}
+{"id":"edge-073","group":"money","label":"周期价","text":"Retainer: CNY 3000 every two weeks.","expect":{"low":null,"high":null}}
+{"id":"edge-074","group":"money","label":"未知","text":"Price is USD 900. Can you invoice in CNY?","expect":{"low":null,"high":null}}
+{"id":"edge-075","group":"money","label":"未知","text":"Budget 4000, currency to be confirmed.","expect":{"low":null,"high":null}}
+{"id":"edge-076","group":"money","label":"未知","text":"The sales ledger totals CNY 25,000. How long would it take?","expect":{"low":null,"high":null}}
+{"id":"edge-077","group":"money","label":"未知","text":"This order has a refundable deposit of RMB 3,200.","expect":{"low":null,"high":null}}
+{"id":"edge-078","group":"money","label":"未知","text":"We already paid CNY 2000 to a previous contractor.","expect":{"low":null,"high":null}}
+{"id":"edge-079","group":"money","label":"未知","text":"The customer budget is ¥5000 JPY.","expect":{"low":null,"high":null}}
+{"id":"edge-080","group":"money","label":"未知","text":"No charge for the demo. Previous quote was CNY 5,000.","expect":{"low":null,"high":null}}
+{"id":"edge-081","group":"money","label":"未知","text":"Budget CNY 500, plus USD 150 for hosting.","expect":{"low":null,"high":null}}
+{"id":"edge-082","group":"money","label":"冲突","text":"Two budgets were mentioned: CNY 1,000 or RMB 3,000.","expect":{"low":null,"high":null}}
+{"id":"edge-083","group":"money","label":"近似","text":"Think roughly CNY 2,800 for all of it.","expect":{"low":null,"high":null}}
+{"id":"edge-084","group":"money","label":"近似","text":"We expect to spend around 3k yuan.","expect":{"low":null,"high":null}}
+{"id":"edge-085","group":"money","label":"请报价","text":"Please send us a quote based on these requirements.","expect":{"low":null,"high":null}}
+{"id":"edge-086","group":"money","label":"请报价","text":"What are your fees for reconciling ten files?","expect":{"low":null,"high":null}}
+{"id":"edge-087","group":"money","label":"未知","text":"Rates still under discussion.","expect":{"low":null,"high":null}}
+{"id":"edge-088","group":"money","label":"未知","text":"Budget ¥15,000 in Japanese yen.","expect":{"low":null,"high":null}}
+{"id":"edge-089","group":"money","label":"未知","text":"This job is priced in dollars, 400 per cut.","expect":{"low":null,"high":null}}
+{"id":"edge-090","group":"money","label":"未知","text":"All-in fee of 0.009 RMB.","expect":{"low":null,"high":null}}
+{"id":"edge-091","group":"money","label":"未知","text":"I won't accept CNY 2,000.","expect":{"low":null,"high":null}}
+{"id":"edge-092","group":"money","label":"未知","text":"Payment from last month: CNY 3800.","expect":{"low":null,"high":null}}
+{"id":"edge-093","group":"money","label":"未知","text":"The invoice total is 1750 yuan.","expect":{"low":null,"high":null}}
+{"id":"edge-094","group":"money","label":"未知","text":"Channel revenue: CNY 24,000. Need a data analyst.","expect":{"low":null,"high":null}}
+{"id":"edge-095","group":"money","label":"定额","text":"The monthly report needs a one-off setup. Total fee CNY 2,100.","expect":{"low":2100,"high":2100}}

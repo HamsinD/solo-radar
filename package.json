@@ -1,0 +1,14 @@
+{
+  "name": "soloradar-dev",
+  "private": true,
+  "description": "Browser checks only. SoloRadar runs without Node.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/browser.cjs && node tests/browser.cjs accessibility && node tests/site.cjs",
+    "test:site": "node tests/site.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "playwright": "1.62.1"
+  }
+}

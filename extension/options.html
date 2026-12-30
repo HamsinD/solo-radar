@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>配对本机 SoloRadar</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <button type="button" id="language">English</button>
+      <img src="48.png" width="40" alt="SoloRadar" />
+      <h1>配对本机接单雷达</h1>
+      <p>
+        在工作台的「渠道」页生成配对码。粘贴后，只需选择需求文字，再点击工具栏中的扩展图标。
+      </p>
+      <form>
+        <label for="code">工作台配对码</label>
+        <input
+          id="code"
+          type="password"
+          required
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="端口与本机配对码"
+        />
+        <button>保存配对</button
+        ><button id="clear" type="button">清除本机设置</button>
+      </form>
+      <p id="state" role="status"></p>
+      <small
+        >点击收藏后会先核对工作台身份，验证通过才会发送网页标题、路径和最多
+        4,000
+        字选区。请勿收藏带有隐私或授权凭证的页面。查询参数与片段会去掉。无选区时仅保留标题与链接。没有后台扫描。要让旧配对码失效，请在工作台撤销配对。</small
+      >
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

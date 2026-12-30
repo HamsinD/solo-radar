@@ -1,0 +1,1110 @@
+{
+  "baselineNew": {
+    "version": "0.3.1",
+    "size": 75,
+    "groups": {
+      "buyer": 12,
+      "ads": 6,
+      "jobs": 5,
+      "context": 9,
+      "money": 23,
+      "service": 10,
+      "privacy": 10
+    },
+    "scores": {
+      "role": [
+        27,
+        32
+      ],
+      "binary": [
+        31,
+        32
+      ],
+      "precision": [
+        14,
+        14
+      ],
+      "recall": [
+        14,
+        15
+      ],
+      "excluded": [
+        0,
+        15
+      ],
+      "ads": [
+        5,
+        6
+      ],
+      "jobs": [
+        3,
+        5
+      ],
+      "context": [
+        8,
+        9
+      ],
+      "budget": [
+        21,
+        23
+      ],
+      "missFloor": [
+        0,
+        6
+      ],
+      "falseFloor": [
+        2,
+        17
+      ],
+      "service": [
+        9,
+        10
+      ],
+      "over": [
+        0,
+        10
+      ],
+      "leak": [
+        0,
+        8
+      ]
+    },
+    "errors": [
+      [
+        "NEW9",
+        "意向",
+        "待核"
+      ],
+      [
+        "NEW17",
+        "排除",
+        "待核"
+      ],
+      [
+        "NEW21",
+        "排除",
+        "待核"
+      ],
+      [
+        "NEW22",
+        "排除",
+        "待核"
+      ],
+      [
+        "NEW29",
+        "排除",
+        "待核"
+      ],
+      [
+        "NEW37",
+        "上限",
+        "定额"
+      ],
+      [
+        "NEW44",
+        "单价",
+        "定额"
+      ],
+      [
+        "NEW63",
+        "tutorial",
+        "未识别"
+      ]
+    ]
+  },
+  "firstNew": {
+    "version": "0.5.0",
+    "size": 75,
+    "groups": {
+      "buyer": 12,
+      "ads": 6,
+      "jobs": 5,
+      "context": 9,
+      "money": 23,
+      "service": 10,
+      "privacy": 10
+    },
+    "scores": {
+      "role": [
+        27,
+        32
+      ],
+      "binary": [
+        31,
+        32
+      ],
+      "precision": [
+        14,
+        14
+      ],
+      "recall": [
+        14,
+        15
+      ],
+      "excluded": [
+        0,
+        15
+      ],
+      "ads": [
+        5,
+        6
+      ],
+      "jobs": [
+        3,
+        5
+      ],
+      "context": [
+        8,
+        9
+      ],
+      "budget": [
+        21,
+        23
+      ],
+      "missFloor": [
+        0,
+        6
+      ],
+      "falseFloor": [
+        2,
+        17
+      ],
+      "service": [
+        9,
+        10
+      ],
+      "over": [
+        0,
+        10
+      ],
+      "leak": [
+        0,
+        8
+      ]
+    },
+    "errors": [
+      [
+        "NEW9",
+        "意向",
+        "待核"
+      ],
+      [
+        "NEW17",
+        "排除",
+        "待核"
+      ],
+      [
+        "NEW21",
+        "排除",
+        "待核"
+      ],
+      [
+        "NEW22",
+        "排除",
+        "待核"
+      ],
+      [
+        "NEW29",
+        "排除",
+        "待核"
+      ],
+      [
+        "NEW37",
+        "上限",
+        "定额"
+      ],
+      [
+        "NEW44",
+        "单价",
+        "定额"
+      ],
+      [
+        "NEW63",
+        "tutorial",
+        "未识别"
+      ]
+    ]
+  },
+  "regression": {
+    "version": "0.5.0",
+    "size": 610,
+    "groups": {
+      "buyer": 120,
+      "ads": 90,
+      "jobs": 70,
+      "money": 140,
+      "service": 70,
+      "context": 60,
+      "privacy": 60
+    },
+    "scores": {
+      "role": [
+        340,
+        340
+      ],
+      "binary": [
+        340,
+        340
+      ],
+      "precision": [
+        145,
+        145
+      ],
+      "recall": [
+        145,
+        145
+      ],
+      "excluded": [
+        0,
+        145
+      ],
+      "ads": [
+        90,
+        90
+      ],
+      "jobs": [
+        70,
+        70
+      ],
+      "budget": [
+        140,
+        140
+      ],
+      "missFloor": [
+        0,
+        41
+      ],
+      "falseFloor": [
+        0,
+        99
+      ],
+      "service": [
+        70,
+        70
+      ],
+      "context": [
+        60,
+        60
+      ],
+      "over": [
+        0,
+        60
+      ],
+      "leak": [
+        0,
+        43
+      ]
+    },
+    "errors": []
+  },
+  "retestNew": {
+    "version": "0.5.0",
+    "size": 75,
+    "groups": {
+      "buyer": 12,
+      "ads": 6,
+      "jobs": 5,
+      "context": 9,
+      "money": 23,
+      "service": 10,
+      "privacy": 10
+    },
+    "scores": {
+      "role": [
+        32,
+        32
+      ],
+      "binary": [
+        32,
+        32
+      ],
+      "precision": [
+        15,
+        15
+      ],
+      "recall": [
+        15,
+        15
+      ],
+      "excluded": [
+        0,
+        15
+      ],
+      "ads": [
+        6,
+        6
+      ],
+      "jobs": [
+        5,
+        5
+      ],
+      "context": [
+        9,
+        9
+      ],
+      "budget": [
+        23,
+        23
+      ],
+      "missFloor": [
+        0,
+        6
+      ],
+      "falseFloor": [
+        0,
+        17
+      ],
+      "service": [
+        10,
+        10
+      ],
+      "over": [
+        0,
+        10
+      ],
+      "leak": [
+        0,
+        8
+      ]
+    },
+    "errors": []
+  },
+  "attribution": {
+    "events": 30000,
+    "unique": 10000,
+    "paid": 2500,
+    "net": 3950000,
+    "runsMs": [
+      36.59,
+      36.19,
+      36.64,
+      37.31,
+      35.27
+    ],
+    "medianMs": 36.59
+  },
+  "browser": [
+    {
+      "version": "0.3.1",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 139,
+      "bytes": [
+        356470,
+        30624
+      ],
+      "firstDetail": 5214,
+      "cards": 40,
+      "search": 26,
+      "filter": 62,
+      "detail": 83,
+      "save": 78,
+      "savedBytes": [
+        17446,
+        17446
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 420,
+      "bytes": [
+        1735154,
+        129470
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 28,
+      "filter": 61,
+      "detail": 99,
+      "save": 120,
+      "savedBytes": [
+        17461,
+        17461
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 748,
+      "bytes": [
+        3458492,
+        253394
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 27,
+      "filter": 61,
+      "detail": 82,
+      "save": 126,
+      "savedBytes": [
+        17468,
+        17468
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 164,
+      "bytes": [
+        358580,
+        31014
+      ],
+      "firstDetail": 6504,
+      "cards": 40,
+      "search": 43,
+      "filter": 60,
+      "detail": 99,
+      "save": 76,
+      "savedBytes": [
+        20845,
+        20845
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 464,
+      "bytes": [
+        1737264,
+        129996
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 28,
+      "filter": 62,
+      "detail": 80,
+      "save": 128,
+      "savedBytes": [
+        20860,
+        20860
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 843,
+      "bytes": [
+        3460611,
+        253939
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 28,
+      "filter": 62,
+      "detail": 81,
+      "save": 126,
+      "savedBytes": [
+        20876,
+        20876
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 156,
+      "bytes": [
+        358580,
+        31008
+      ],
+      "firstDetail": 6504,
+      "cards": 40,
+      "search": 26,
+      "filter": 63,
+      "detail": 80,
+      "save": 77,
+      "savedBytes": [
+        20845,
+        20845
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 463,
+      "bytes": [
+        1737264,
+        129999
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 28,
+      "filter": 61,
+      "detail": 82,
+      "save": 126,
+      "savedBytes": [
+        20860,
+        20860
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 834,
+      "bytes": [
+        3460611,
+        253944
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 27,
+      "filter": 63,
+      "detail": 80,
+      "save": 126,
+      "savedBytes": [
+        20876,
+        20876
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 144,
+      "bytes": [
+        356470,
+        30627
+      ],
+      "firstDetail": 5214,
+      "cards": 40,
+      "search": 26,
+      "filter": 62,
+      "detail": 82,
+      "save": 77,
+      "savedBytes": [
+        17446,
+        17446
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 420,
+      "bytes": [
+        1735154,
+        129478
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 27,
+      "filter": 62,
+      "detail": 99,
+      "save": 126,
+      "savedBytes": [
+        17461,
+        17461
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 753,
+      "bytes": [
+        3458492,
+        253797
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 27,
+      "filter": 59,
+      "detail": 82,
+      "save": 126,
+      "savedBytes": [
+        17468,
+        17468
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 163,
+      "bytes": [
+        356470,
+        30622
+      ],
+      "firstDetail": 5214,
+      "cards": 40,
+      "search": 27,
+      "filter": 61,
+      "detail": 82,
+      "save": 78,
+      "savedBytes": [
+        17446,
+        17446
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 418,
+      "bytes": [
+        1735154,
+        129473
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 29,
+      "filter": 59,
+      "detail": 98,
+      "save": 126,
+      "savedBytes": [
+        17461,
+        17461
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 755,
+      "bytes": [
+        3458492,
+        253724
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 29,
+      "filter": 58,
+      "detail": 98,
+      "save": 121,
+      "savedBytes": [
+        17468,
+        17468
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 160,
+      "bytes": [
+        358580,
+        31015
+      ],
+      "firstDetail": 6504,
+      "cards": 40,
+      "search": 38,
+      "filter": 61,
+      "detail": 81,
+      "save": 128,
+      "savedBytes": [
+        20845,
+        20845
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 458,
+      "bytes": [
+        1737264,
+        129996
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 29,
+      "filter": 61,
+      "detail": 82,
+      "save": 127,
+      "savedBytes": [
+        20860,
+        20860
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 834,
+      "bytes": [
+        3460611,
+        253936
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 30,
+      "filter": 54,
+      "detail": 98,
+      "save": 120,
+      "savedBytes": [
+        20876,
+        20876
+      ]
+    }
+  ],
+  "originalBackoffPolling": [
+    {
+      "version": "0.3.1",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 208,
+      "bytes": [
+        356470,
+        30617
+      ],
+      "firstDetail": 5214,
+      "cards": 40,
+      "search": 32,
+      "filter": 58,
+      "detail": 82,
+      "save": 73,
+      "savedBytes": [
+        17446,
+        17446
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 805,
+      "bytes": [
+        1735154,
+        129479
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 49,
+      "filter": 58,
+      "detail": 82,
+      "save": 124,
+      "savedBytes": [
+        17461,
+        17461
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 824,
+      "bytes": [
+        3458492,
+        253397
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 32,
+      "filter": 58,
+      "detail": 83,
+      "save": 127,
+      "savedBytes": [
+        17468,
+        17468
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 222,
+      "bytes": [
+        358580,
+        31015
+      ],
+      "firstDetail": 6504,
+      "cards": 40,
+      "search": 32,
+      "filter": 58,
+      "detail": 83,
+      "save": 77,
+      "savedBytes": [
+        20845,
+        20845
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 806,
+      "bytes": [
+        1737264,
+        130360
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 48,
+      "filter": 60,
+      "detail": 80,
+      "save": 127,
+      "savedBytes": [
+        20860,
+        20860
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 1311,
+      "bytes": [
+        3460611,
+        254306
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 50,
+      "filter": 59,
+      "detail": 100,
+      "save": 127,
+      "savedBytes": [
+        20876,
+        20876
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 210,
+      "bytes": [
+        358580,
+        31012
+      ],
+      "firstDetail": 6504,
+      "cards": 40,
+      "search": 32,
+      "filter": 58,
+      "detail": 82,
+      "save": 74,
+      "savedBytes": [
+        20845,
+        20845
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 814,
+      "bytes": [
+        1737264,
+        129994
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 49,
+      "filter": 58,
+      "detail": 82,
+      "save": 128,
+      "savedBytes": [
+        20860,
+        20860
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 1310,
+      "bytes": [
+        3460611,
+        253937
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 48,
+      "filter": 57,
+      "detail": 80,
+      "save": 127,
+      "savedBytes": [
+        20876,
+        20876
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 205,
+      "bytes": [
+        356470,
+        30619
+      ],
+      "firstDetail": 5214,
+      "cards": 40,
+      "search": 31,
+      "filter": 56,
+      "detail": 78,
+      "save": 74,
+      "savedBytes": [
+        17446,
+        17446
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 805,
+      "bytes": [
+        1735154,
+        129476
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 49,
+      "filter": 58,
+      "detail": 82,
+      "save": 127,
+      "savedBytes": [
+        17461,
+        17461
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 816,
+      "bytes": [
+        3458492,
+        253394
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 32,
+      "filter": 57,
+      "detail": 83,
+      "save": 125,
+      "savedBytes": [
+        17468,
+        17468
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 218,
+      "bytes": [
+        356470,
+        30623
+      ],
+      "firstDetail": 5214,
+      "cards": 40,
+      "search": 32,
+      "filter": 60,
+      "detail": 82,
+      "save": 77,
+      "savedBytes": [
+        17446,
+        17446
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 811,
+      "bytes": [
+        1735154,
+        129803
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 47,
+      "filter": 61,
+      "detail": 79,
+      "save": 125,
+      "savedBytes": [
+        17461,
+        17461
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 804,
+      "bytes": [
+        3458492,
+        253704
+      ],
+      "firstDetail": 5215,
+      "cards": 40,
+      "search": 33,
+      "filter": 58,
+      "detail": 82,
+      "save": 123,
+      "savedBytes": [
+        17468,
+        17468
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 215,
+      "bytes": [
+        358580,
+        31020
+      ],
+      "firstDetail": 6504,
+      "cards": 40,
+      "search": 33,
+      "filter": 61,
+      "detail": 82,
+      "save": 72,
+      "savedBytes": [
+        20845,
+        20845
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 823,
+      "bytes": [
+        1737264,
+        129994
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 62,
+      "filter": 58,
+      "detail": 81,
+      "save": 123,
+      "savedBytes": [
+        20860,
+        20860
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 827,
+      "bytes": [
+        3460611,
+        253933
+      ],
+      "firstDetail": 6505,
+      "cards": 40,
+      "search": 49,
+      "filter": 60,
+      "detail": 82,
+      "save": 123,
+      "savedBytes": [
+        20876,
+        20876
+      ]
+    }
+  ]
+}

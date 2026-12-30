@@ -1,0 +1,442 @@
+.editor-conflict {
+  margin-block: var(--space-3);
+  overflow-wrap: anywhere;
+}
+.editor-conflict .comparison {
+  overflow: auto;
+  max-height: 28dvh;
+  margin-block: var(--space-3);
+}
+.document-tools {
+  margin: var(--space-4) 0;
+}
+.document-tools:empty {
+  display: none;
+}
+.document-tools .row details {
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+.variance-row small {
+  font-variant-numeric: tabular-nums;
+}
+@media (min-width: 610px) {
+  #client-editor .extra-fields {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+#client-editor .extra-price {
+  align-items: end;
+}
+#outgoing {
+  padding-top: var(--space-2);
+}
+.document-tools details {
+  margin: var(--space-2) 0;
+}
+#client-editor h3,
+#outgoing h3,
+.extra-accept {
+  margin: var(--space-5) 0 var(--space-3);
+}
+#client-editor .prior-scope,
+.variance-row {
+  padding: var(--space-4);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  margin-bottom: var(--space-3);
+}
+.variance-row p {
+  margin-top: var(--space-2);
+  font-size: var(--fs-label);
+}
+.variance-row small {
+  display: block;
+  margin-top: var(--space-1);
+}
+.variance-row strong {
+  font-size: var(--fs-module);
+  font-variant-numeric: tabular-nums;
+}
+#variance .row {
+  margin: var(--space-3) 0;
+}
+#variance [aria-pressed="true"] {
+  background: var(--tint);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.offer-option {
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: var(--space-2);
+}
+.option-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px;
+  gap: var(--space-4);
+  margin-top: var(--space-2);
+}
+#delta-estimate {
+  background: var(--surface);
+  padding: var(--space-3);
+  border-radius: var(--r-md);
+  margin-bottom: var(--space-2);
+}
+#delta-estimate dd {
+  font-size: var(--fs-section);
+}
+#outgoing {
+  scroll-margin-top: 0;
+}
+:is(#quote-sheet, #offer-outline) {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--r-sm);
+  padding: var(--space-6);
+  margin-bottom: var(--space-4);
+  overflow-wrap: anywhere;
+}
+:is(#quote-sheet, #offer-outline) > .bar {
+  color: var(--accent);
+  font-size: var(--fs-label);
+  font-weight: 600;
+}
+:is(#quote-sheet, #offer-outline) h2 {
+  font-size: var(--fs-title);
+  margin-block: var(--space-5);
+}
+:is(#quote-sheet, #offer-outline) strong {
+  font-size: var(--fs-module);
+  font-variant-numeric: tabular-nums;
+}
+.quote-row {
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  gap: var(--space-4);
+  justify-content: space-between;
+  align-items: baseline;
+}
+.quote-row strong {
+  white-space: nowrap;
+}
+:is(#quote-sheet, #offer-outline) dl {
+  margin-block: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+:is(#quote-sheet, #offer-outline) dl div {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+:is(#quote-sheet, #offer-outline) dt,
+:is(#quote-sheet, #offer-outline) footer {
+  color: var(--sub);
+  font-size: var(--fs-label);
+}
+:is(#quote-sheet, #offer-outline) footer {
+  margin-top: var(--space-6);
+  border-top: 1px solid var(--line);
+  padding-top: var(--space-4);
+}
+.extra-accept .toggle {
+  margin-block: var(--space-3);
+}
+@media (max-width: 550px) {
+  #client-editor .option-line {
+    grid-template-columns: 1fr;
+    gap: var(--space-2);
+  }
+  :is(#quote-sheet, #offer-outline) {
+    padding: var(--space-4);
+  }
+  .quote-row {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  :is(#quote-sheet, #offer-outline) dl div {
+    grid-template-columns: 64px 1fr;
+  }
+  #delta-estimate .metrics {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  @page {
+    margin: 16mm;
+    size: A4;
+  }
+  body:has(#client-editor):not(:has(#quote-sheet)) > * {
+    display: none !important;
+  }
+  body:has(#client-editor):not(:has(#quote-sheet))::before {
+    content: "请先预览客户版，再打印。";
+  }
+  html[lang="en"] body:has(#client-editor):not(:has(#quote-sheet))::before {
+    content: "Preview the client quote before printing.";
+  }
+  body:has(#quote-sheet) {
+    background: white !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+  body:has(#quote-sheet) > :not(#modal),
+  #modal:has(#quote-sheet) > :not(#outgoing),
+  #outgoing > :not(#quote-sheet) {
+    display: none !important;
+  }
+  #modal:has(#quote-sheet) {
+    position: static !important;
+    display: block;
+    width: 100%;
+    max-width: none;
+    max-height: none;
+    height: auto;
+    box-shadow: none;
+    padding: 0;
+    overflow: visible;
+    animation: none !important;
+    border: 0;
+  }
+  #modal::backdrop {
+    display: none;
+  }
+  #quote-sheet {
+    margin: 0;
+    border: 0;
+    border-top: 4px solid var(--accent);
+    padding: 5mm 0;
+    font-size: 11pt;
+  }
+  #quote-sheet .quote-row,
+  #quote-sheet dl div {
+    break-inside: avoid;
+  }
+}
+/* Timeline and recoverable forms share the active detail column. */
+.track-sheet {
+  max-width: 850px;
+  container: track / inline-size;
+}
+.track-sheet :is(#stage, #memo) {
+  margin-block: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+.track-sheet #stage-fields > :first-child {
+  margin-top: var(--space-3);
+}
+.track-log > .bar h3,
+.paid-facts h3,
+.payment-entry h3,
+.track-sheet #memo h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+.track-log {
+  margin: 0 0 var(--space-3);
+}
+.track-log .bar {
+  justify-content: space-between;
+}
+.track-log ol {
+  padding: 0;
+  margin: 0 0 0 var(--space-2);
+  list-style: none;
+}
+.track-log li {
+  position: relative;
+  padding: var(--space-2) 0 var(--space-3) var(--space-5);
+  border-inline-start: 2px solid var(--line);
+}
+.track-log li:last-child {
+  padding-bottom: var(--space-1);
+}
+.track-log li::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 15px;
+  width: 8px;
+  height: 8px;
+  background: var(--paper);
+  border: 1px solid var(--edge);
+  border-radius: 50%;
+}
+.track-log > ol > li:first-child::before {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.track-log li > div,
+.quote-recap,
+.client-steps {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-4);
+  flex-wrap: wrap;
+}
+.track-log li p,
+.track-log time,
+.paid-facts small,
+.quote-recap span,
+.client-steps small,
+.sent-review small {
+  color: var(--sub);
+  font-size: var(--fs-sm);
+}
+.track-log li p {
+  margin-top: var(--space-1);
+  line-height: 1.65;
+  font-size: var(--fs-label);
+}
+.track-log details {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.track-log summary,
+.track-sheet details > summary {
+  font-size: var(--fs-label);
+}
+.quote-recap,
+.sent-review,
+.client-steps,
+#lost-reason,
+.client-register {
+  padding: var(--space-4);
+  margin: 0 0 var(--space-4);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  font-variant-numeric: tabular-nums;
+}
+.quote-recap,
+.sent-review,
+.client-steps {
+  background: var(--tint);
+}
+.quote-recap p,
+.client-steps p {
+  width: 100%;
+}
+.sent-review p,
+.quote-recap p,
+.client-register p,
+.paid-facts p {
+  margin-top: var(--space-2);
+}
+.paid-facts b,
+#settled-amount,
+.receipt-summary strong {
+  font-size: var(--fs-module);
+  font-weight: 600;
+}
+.paid-facts :is(.bar, .metrics) {
+  justify-content: space-between;
+}
+#payment-edit,
+#memo-edit {
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding-inline: 0;
+  border-radius: 0;
+}
+#payment-edit > summary,
+#memo-edit > summary {
+  color: var(--accent);
+}
+.document-tools .row {
+  align-items: baseline;
+}
+.document-tools button.link {
+  padding-inline: 0;
+}
+.client-steps b {
+  font-size: var(--fs-section);
+}
+.client-steps span {
+  font-size: var(--fs-label);
+}
+.client-steps p {
+  font-size: var(--fs-label);
+  line-height: 1.6;
+}
+.client-register {
+  margin-top: var(--space-5);
+}
+.client-register button {
+  margin-top: var(--space-3);
+}
+#outgoing .client-register h3,
+#outgoing .preview-title h3 {
+  margin-top: 0;
+}
+#outgoing .preview-title {
+  justify-content: space-between;
+  align-items: baseline;
+}
+#outgoing:focus {
+  outline: 0;
+}
+#outgoing:focus-visible .preview-title h3 {
+  text-decoration: underline;
+  text-underline-offset: var(--space-1);
+  text-decoration-color: var(--accent);
+}
+@media (max-width: 800px), (pointer: coarse) {
+  .track-sheet :is(button, input, select, summary),
+  #client-editor :is(button, input, select),
+  #outgoing button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  #client-editor input[type="checkbox"],
+  #outgoing input[type="checkbox"] {
+    min-height: auto;
+    min-width: auto;
+  }
+  #client-editor :is(button, input, select),
+  #outgoing button,
+  .track-sheet button {
+    white-space: normal;
+  }
+}
+@container track (max-width:480px) {
+  .track-log li {
+    padding-left: var(--space-4);
+  }
+  .track-log time {
+    width: 100%;
+  }
+  .track-log li p {
+    margin: 0;
+  }
+  .paid-facts .bar {
+    align-items: baseline;
+    gap: var(--space-1);
+  }
+  .paid-facts #settled-amount {
+    font-size: var(--fs-section);
+  }
+}
+
+#offer-outline:focus {
+  outline: none;
+}
+#client-editor #offer-outline h3 {
+  font-size: var(--fs-module);
+  margin: var(--space-3) 0;
+}
+#client-editor:has(#offer-outline) .client-steps {
+  display: none;
+}
+#offer-outline .row {
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "solo-radar",
+  "version": 1,
+  "services": [
+    {
+      "name": "电商图片专项",
+      "words": [
+        "批量抠图",
+        "商品主图",
+        "白底图"
+      ],
+      "support": [
+        "调色",
+        "商品图片"
+      ],
+      "production": 4,
+      "rework": 1,
+      "cost": 35,
+      "priority": 8
+    }
+  ],
+  "plans": [
+    {
+      "name": "电商图片委托",
+      "include": [
+        "批量抠图",
+        "商品主图",
+        "白底图"
+      ],
+      "exclude": [
+        "求职",
+        "全职",
+        "已结单"
+      ],
+      "hours": 72,
+      "mode": "any",
+      "language": "zh"
+    }
+  ]
+}

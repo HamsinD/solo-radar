@@ -1,0 +1,13 @@
+{
+  "v": 0,
+  "provider": "ollama",
+  "base": "http://127.0.0.1:11434/v1",
+  "model": "qwen3:8b",
+  "features": [
+    "buyer",
+    "deliverables",
+    "questions",
+    "risk"
+  ],
+  "storage": "none"
+}

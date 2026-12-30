@@ -1,0 +1,133 @@
+{"id": "en-001", "group": "buyer", "label": "意向", "text": "I need a script to consolidate 12 Excel files by Friday."}
+{"id": "en-002", "group": "buyer", "label": "意向", "text": "Please build a WeChat mini program for restaurant bookings. We'll provide the source assets."}
+{"id": "en-003", "group": "buyer", "label": "意向", "text": "Looking for help with a 2-minute screencast. Can pay in RMB."}
+{"id": "en-004", "group": "buyer", "label": "意向", "text": "Our agency needs a short training manual for new editors."}
+{"id": "en-005", "group": "buyer", "label": "意向", "text": "We need invoices extracted from PDFs. No full-time position involved."}
+{"id": "en-006", "group": "buyer", "label": "意向", "text": "Can you turn 15 spreadsheet tabs into a single weekly dashboard?"}
+{"id": "en-007", "group": "buyer", "label": "意向", "text": "Add English subtitles to this interview. I'll provide the SRT timings."}
+{"id": "en-008", "group": "buyer", "label": "意向", "text": "Seeking an editor for four vertical clips. Existing titles can be reused."}
+{"id": "en-009", "group": "buyer", "label": "意向", "text": "I provide all original photos. Would you remove the backgrounds?"}
+{"id": "en-010", "group": "buyer", "label": "意向", "text": "Need a chatbot for our help centre, not a full-time developer."}
+{"id": "en-011", "group": "buyer", "label": "意向", "text": "Could someone build a Make workflow for my shop?"}
+{"id": "en-012", "group": "buyer", "label": "意向", "text": "Freelancer needed to process a pilot batch of images."}
+{"id": "en-013", "group": "buyer", "label": "意向", "text": "I would like to hire a freelancer for a dashboard."}
+{"id": "en-014", "group": "buyer", "label": "意向", "text": "Please quote for a product tutorial and two rounds of edits."}
+{"id": "en-015", "group": "buyer", "label": "意向", "text": "Request for proposal: automate our weekly report."}
+{"id": "en-016", "group": "ads", "label": "排除", "text": "Available for hire. I edit reels and add subtitles."}
+{"id": "en-017", "group": "ads", "label": "排除", "text": "My portfolio includes PDF parsers and WeChat mini programs."}
+{"id": "en-018", "group": "ads", "label": "排除", "text": "I offer Excel automation services starting at CNY 500."}
+{"id": "en-019", "group": "ads", "label": "排除", "text": "I will edit your TikTok videos. DM me for pricing."}
+{"id": "en-020", "group": "ads", "label": "排除", "text": "Hire me for your next chatbot project."}
+{"id": "en-021", "group": "ads", "label": "排除", "text": "I'm looking for clients who need dashboard design."}
+{"id": "en-022", "group": "ads", "label": "排除", "text": "We specialize in product retouching."}
+{"id": "en-023", "group": "ads", "label": "排除", "text": "Open for commissions. Fast delivery, low prices."}
+{"id": "en-024", "group": "ads", "label": "排除", "text": "I can build a custom spreadsheet automation script."}
+{"id": "en-025", "group": "ads", "label": "排除", "text": "We offer weekly reports for small businesses."}
+{"id": "en-026", "group": "jobs", "label": "排除", "text": "We're looking for a full-time Excel trainer in Shanghai."}
+{"id": "en-027", "group": "jobs", "label": "排除", "text": "Permanent position for a PDF automation engineer."}
+{"id": "en-028", "group": "jobs", "label": "排除", "text": "Apply with your CV for a video editing internship."}
+{"id": "en-029", "group": "jobs", "label": "排除", "text": "Need an editor to join our team. Employee benefits included."}
+{"id": "en-030", "group": "jobs", "label": "排除", "text": "Hiring for a part-time job in sales. Training provided."}
+{"id": "en-031", "group": "jobs", "label": "排除", "text": "Video production job opening. Annual salary CNY 120,000."}
+{"id": "en-032", "group": "context", "label": "排除", "text": "This project is already closed. Thanks for the proposals."}
+{"id": "en-033", "group": "context", "label": "排除", "text": "I need video edits. Unlimited free revisions are required."}
+{"id": "en-034", "group": "context", "label": "排除", "text": "Please pay a deposit to apply for the job."}
+{"id": "en-035", "group": "context", "label": "排除", "text": "[Closed] Mobile tool for reconciling payments."}
+{"id": "en-036", "group": "context", "label": "排除", "text": "Already hired an editor. No longer looking for help."}
+{"id": "en-037", "group": "context", "label": "排除", "text": "We need someone to post fake reviews for our product."}
+{"id": "en-038", "group": "context", "label": "排除", "text": "Paid project, but an unpaid trial is mandatory."}
+{"id": "en-039", "group": "context", "label": "意向", "text": "I need one Excel macro, no on-site work or full-time employment."}
+{"id": "en-040", "group": "context", "label": "意向", "text": "We need a 30-second video edit without unlimited revisions."}
+{"id": "en-041", "group": "context", "label": "意向", "text": "Please create product images. Unlimited revisions are not required."}
+{"id": "en-042", "group": "context", "label": "意向", "text": "Need a one-off PDF parser. We don't require full-time staff."}
+{"id": "en-043", "group": "context", "label": "待核", "text": "I build WordPress sites and offer Excel services. I also need a designer."}
+{"id": "en-044", "group": "context", "label": "待核", "text": "Referral notes from a conference on spreadsheet automation."}
+{"id": "en-045", "group": "context", "label": "待核", "text": "A thought about weekly reporting and cash flow."}
+{"id": "en-046", "group": "context", "label": "待核", "text": "I can edit reels but need someone to translate the captions."}
+{"id": "en-047", "group": "service", "label": "sheets", "text": "Reconcile monthly orders in Excel."}
+{"id": "en-048", "group": "service", "label": "sheets", "text": "I need a Google Sheets script to merge product lists."}
+{"id": "en-049", "group": "service", "label": "sheets", "text": "Please combine CSV files into one workbook."}
+{"id": "en-050", "group": "service", "label": "image", "text": "Remove backgrounds from photos of our winter collection."}
+{"id": "en-051", "group": "service", "label": "image", "text": "Batch resize 200 product images."}
+{"id": "en-052", "group": "service", "label": "document", "text": "Please extract fields from 30 scanned PDFs."}
+{"id": "en-053", "group": "service", "label": "document", "text": "Build an invoice parsing tool using OCR."}
+{"id": "en-054", "group": "service", "label": "video", "text": "Edit two clips. Subtitles are already available."}
+{"id": "en-055", "group": "service", "label": "video", "text": "I need a short-form video editor for my sales page."}
+{"id": "en-056", "group": "service", "label": "subtitle", "text": "Translate the captions and provide SRT files."}
+{"id": "en-057", "group": "service", "label": "subtitle", "text": "Add subtitles to a five-minute lecture."}
+{"id": "en-058", "group": "service", "label": "tutorial", "text": "Record a product walkthrough."}
+{"id": "en-059", "group": "service", "label": "tutorial", "text": "Create a screen recording of our billing software."}
+{"id": "en-060", "group": "service", "label": "training", "text": "Write a user guide for our new phone."}
+{"id": "en-061", "group": "service", "label": "training", "text": "We need a training deck for the launch."}
+{"id": "en-062", "group": "service", "label": "training", "text": "Draft five knowledge base articles for support staff."}
+{"id": "en-063", "group": "service", "label": "report", "text": "Build a dashboard from Excel exports."}
+{"id": "en-064", "group": "service", "label": "report", "text": "We have spreadsheets. Please automate our weekly sales report."}
+{"id": "en-065", "group": "service", "label": "ai", "text": "Build an AI chatbot for our help center."}
+{"id": "en-066", "group": "service", "label": "ai", "text": "I need an AI agent that can search the FAQ."}
+{"id": "en-067", "group": "service", "label": "mini", "text": "Please build a WeChat mini program. I have a software tutorial for reference."}
+{"id": "en-068", "group": "service", "label": "mini", "text": "Looking for a mini-app for booking lunch."}
+{"id": "en-069", "group": "money", "label": "定额", "text": "Project budget CNY 2,000 for all files.", "expect": {"low": 2000.0, "high": 2000.0}}
+{"id": "en-070", "group": "money", "label": "定额", "text": "RMB 1.5k total. All data supplied.", "expect": {"low": 1500.0, "high": 1500.0}}
+{"id": "en-071", "group": "money", "label": "定额", "text": "The total is 4,700.50 yuan", "expect": {"low": 4700.5, "high": 4700.5}}
+{"id": "en-072", "group": "money", "label": "定额", "text": "I can pay CN¥2,100 and 3 rounds of changes are included.", "expect": {"low": 2100.0, "high": 2100.0}}
+{"id": "en-073", "group": "money", "label": "定额", "text": "Fixed price of 2.1k RMB.", "expect": {"low": 2100.0, "high": 2100.0}}
+{"id": "en-074", "group": "money", "label": "定额", "text": "¥4,000 for 20 retouched images", "expect": {"low": 4000.0, "high": 4000.0}}
+{"id": "en-075", "group": "money", "label": "区间", "text": "Budget CNY 2000-2600", "expect": {"low": 2000.0, "high": 2600.0}}
+{"id": "en-076", "group": "money", "label": "区间", "text": "between 1,500 and 2,400 RMB", "expect": {"low": 1500.0, "high": 2400.0}}
+{"id": "en-077", "group": "money", "label": "区间", "text": "From CNY 1.2k to RMB 1.8k", "expect": {"low": 1200.0, "high": 1800.0}}
+{"id": "en-078", "group": "money", "label": "区间", "text": "Project total 2–3k CNY.", "expect": {"low": 2000.0, "high": 3000.0}}
+{"id": "en-079", "group": "money", "label": "区间", "text": "¥1200 through ¥1550", "expect": {"low": 1200.0, "high": 1550.0}}
+{"id": "en-080", "group": "money", "label": "上限", "text": "Not more than CNY 2,000.", "expect": {"low": null, "high": 2000.0}}
+{"id": "en-081", "group": "money", "label": "上限", "text": "Budget: up to 1.5k RMB.", "expect": {"low": null, "high": 1500.0}}
+{"id": "en-082", "group": "money", "label": "上限", "text": "The maximum project budget is CNY 2,700.", "expect": {"low": null, "high": 2700.0}}
+{"id": "en-083", "group": "money", "label": "上限", "text": "Keep this under RMB 2200.", "expect": {"low": null, "high": 2200.0}}
+{"id": "en-084", "group": "money", "label": "上限", "text": "Cap of 3300 yuan and 2 revisions.", "expect": {"low": null, "high": 3300.0}}
+{"id": "en-085", "group": "money", "label": "上限", "text": "The full project must be 1,500 yuan or less.", "expect": {"low": null, "high": 1500.0}}
+{"id": "en-086", "group": "money", "label": "下限", "text": "At least RMB 3000 for the whole job.", "expect": {"low": 3000.0, "high": null}}
+{"id": "en-087", "group": "money", "label": "下限", "text": "CNY 5k+", "expect": {"low": 5000.0, "high": null}}
+{"id": "en-088", "group": "money", "label": "下限", "text": "Over 1200 yuan.", "expect": {"low": 1200.01, "high": null}}
+{"id": "en-089", "group": "money", "label": "下限", "text": "Minimum fee of CNY 2900", "expect": {"low": 2900.0, "high": null}}
+{"id": "en-090", "group": "money", "label": "周期价", "text": "Hourly rate of RMB 400", "expect": {"low": null, "high": null}}
+{"id": "en-091", "group": "money", "label": "周期价", "text": "2000 CNY p/h", "expect": {"low": null, "high": null}}
+{"id": "en-092", "group": "money", "label": "周期价", "text": "CNY 1500 per week", "expect": {"low": null, "high": null}}
+{"id": "en-093", "group": "money", "label": "周期价", "text": "Budget: 3k yuan a month", "expect": {"low": null, "high": null}}
+{"id": "en-094", "group": "money", "label": "周期价", "text": "Monthly retainer: 4,000 RMB", "expect": {"low": null, "high": null}}
+{"id": "en-095", "group": "money", "label": "单价", "text": "CNY 200 per 1,000 words", "expect": {"low": null, "high": null}}
+{"id": "en-096", "group": "money", "label": "单价", "text": "Video editing for 1,100 RMB each", "expect": {"low": null, "high": null}}
+{"id": "en-097", "group": "money", "label": "单价", "text": "Price per photo: 40 yuan", "expect": {"low": null, "high": null}}
+{"id": "en-098", "group": "money", "label": "单价", "text": "2000 RMB / clip", "expect": {"low": null, "high": null}}
+{"id": "en-099", "group": "money", "label": "单价", "text": "Reconcile receipts. Unit price of 15 CNY", "expect": {"low": null, "high": null}}
+{"id": "en-100", "group": "money", "label": "近似", "text": "Estimated at CNY 900", "expect": {"low": null, "high": null}}
+{"id": "en-101", "group": "money", "label": "近似", "text": "Our budget is approximately 2,500 RMB", "expect": {"low": null, "high": null}}
+{"id": "en-102", "group": "money", "label": "近似", "text": "CNY 3.5k (approx)", "expect": {"low": null, "high": null}}
+{"id": "en-103", "group": "money", "label": "冲突", "text": "CNY 2,000 or 3,500", "expect": {"low": null, "high": null}}
+{"id": "en-104", "group": "money", "label": "冲突", "text": "Budget CNY 2500. Other possible amount RMB 3000.", "expect": {"low": null, "high": null}}
+{"id": "en-105", "group": "money", "label": "未知", "text": "2,500 USD for the project", "expect": {"low": null, "high": null}}
+{"id": "en-106", "group": "money", "label": "未知", "text": "I need 3 dashboards. Budget 2,200.", "expect": {"low": null, "high": null}}
+{"id": "en-107", "group": "money", "label": "未知", "text": "Deposit of CNY 1200", "expect": {"low": null, "high": null}}
+{"id": "en-108", "group": "money", "label": "未知", "text": "We have 200 receipts. Sales revenue CNY 120,000.", "expect": {"low": null, "high": null}}
+{"id": "en-109", "group": "money", "label": "未知", "text": "Previous budget was RMB 5,000.", "expect": {"low": null, "high": null}}
+{"id": "en-110", "group": "money", "label": "未知", "text": "Budget in EUR 100-200, no local currency price.", "expect": {"low": null, "high": null}}
+{"id": "en-111", "group": "money", "label": "未知", "text": "JPY 15,000 (¥15000)", "expect": {"low": null, "high": null}}
+{"id": "en-112", "group": "money", "label": "未知", "text": "2.2 million RMB project", "expect": {"low": null, "high": null}}
+{"id": "en-113", "group": "money", "label": "未知", "text": "Estimated pay $1000 or CNY 7000", "expect": {"low": null, "high": null}}
+{"id": "en-114", "group": "money", "label": "未知", "text": "CNY 2000 - 1200", "expect": {"low": null, "high": null}}
+{"id": "en-115", "group": "money", "label": "请报价", "text": "Can you send me a quote for our help guide?", "expect": {"low": null, "high": null}}
+{"id": "en-116", "group": "money", "label": "请报价", "text": "Please quote for the complete set of 45 photos.", "expect": {"low": null, "high": null}}
+{"id": "en-117", "group": "money", "label": "请报价", "text": "What are your rates?", "expect": {"low": null, "high": null}}
+{"id": "en-118", "group": "privacy", "label": null, "text": "Contact: Sam Reed, sam@example.test. We need an Excel macro.", "hide": ["Sam Reed", "sam@"], "keep": ["Excel macro"]}
+{"id": "en-119", "group": "privacy", "label": null, "text": "Call Mia West at +1 (202) 555-0184 for a PDF example.", "hide": ["Mia", "0184"], "keep": ["PDF example"]}
+{"id": "en-120", "group": "privacy", "label": null, "text": "My name is Rui Lee. We need an AI assistant.", "hide": ["Rui Lee"], "keep": ["AI assistant"]}
+{"id": "en-121", "group": "privacy", "label": null, "text": "Company: Demo Ventures, Product image batch.", "hide": ["Demo Ventures"], "keep": ["Product image"]}
+{"id": "en-122", "group": "privacy", "label": null, "text": "I am Alex Lane from Orbit Example Ltd. Please edit a video.", "hide": ["Alex", "Orbit"], "keep": ["edit a video"]}
+{"id": "en-123", "group": "privacy", "label": null, "text": "I live at 42 Example Road, Suite 408. Budget CNY 2,000.", "hide": ["42 Example", "408"], "keep": ["CNY 2,000"]}
+{"id": "en-124", "group": "privacy", "label": null, "text": "Discord: @democase. Send an estimate for a user guide.", "hide": ["democase"], "keep": ["user guide"]}
+{"id": "en-125", "group": "privacy", "label": null, "text": "WeChat: demo_user_0001. Add WeChat Pay.", "hide": ["demo_user"], "keep": ["WeChat Pay"]}
+{"id": "en-126", "group": "privacy", "label": null, "text": "Phone: +44 20 7946 0000. Product tutorial.", "hide": ["7946"], "keep": ["Product tutorial"]}
+{"id": "en-127", "group": "privacy", "label": null, "text": "Contact me by email at orders@example.test. I have 8 files.", "hide": ["orders@"], "keep": ["8 files"]}
+{"id": "en-128", "group": "privacy", "label": null, "text": "Build a WeChat mini program. It must support WeChat Login.", "hide": [], "keep": ["WeChat mini program", "WeChat Login"]}
+{"id": "en-129", "group": "privacy", "label": null, "text": "The WeChat Official Account API is ready.", "hide": [], "keep": ["WeChat Official Account API"]}
+{"id": "en-130", "group": "privacy", "label": null, "text": "Dashboard for an email automation platform.", "hide": [], "keep": ["email automation"]}
+{"id": "en-131", "group": "privacy", "label": null, "text": "This is a training deck about the Contact Name field.", "hide": [], "keep": ["Contact Name field"]}
+{"id": "en-132", "group": "privacy", "label": null, "text": "We need a weekly sales report in Google Sheets.", "hide": [], "keep": ["Google Sheets", "weekly sales report"]}
+{"id": "en-133", "group": "privacy", "label": null, "text": "Starting budget CNY 2,000 to CNY 2,600. One edit.", "hide": [], "keep": ["CNY 2,000", "CNY 2,600"]}

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SoloRadar · 离线组件目录</title>
+    <link rel="stylesheet" href="../soloradar/web/tokens.css" />
+    <link rel="stylesheet" href="../soloradar/web/ui.css" />
+    <link rel="stylesheet" href="../soloradar/web/layout.css" />
+    <link rel="stylesheet" href="../soloradar/web/radar.css" />
+    <link rel="stylesheet" href="../soloradar/web/pulse.css" />
+    <link rel="stylesheet" href="../soloradar/web/decision.css" />
+    <style>
+      #book {
+        max-width: 980px;
+        padding: var(--space-4);
+        margin: auto;
+        display: grid;
+        gap: var(--space-4);
+      }
+      #book section {
+        padding: var(--space-5);
+        display: grid;
+        gap: var(--space-3);
+        align-content: start;
+      }
+      #book .paper > h2 {
+        margin: 0;
+      }
+      #book .runway {
+        padding: var(--space-4);
+        margin: 0;
+      }
+      #book .figure {
+        font-size: var(--fs-number);
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+      #book .narrow {
+        width: 100%;
+        max-width: 340px;
+      }
+      #book .twins {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+        gap: var(--space-4);
+      }
+      @media (max-width: 710px) {
+        #book .twins {
+          grid-template-columns: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main id="book">
+      <div class="row">
+        <img src="../soloradar/web/logo.svg" alt="" width="40" height="40" />
+        <h1>SoloRadar · 组件目录</h1>
+        <span class="tag mode">离线样例</span>
+      </div>
+      <section class="paper">
+        <h2>01　判断与依据</h2>
+        <div class="row">
+          <span class="tag good">保守达标</span
+          ><span class="tag warn">预算待核</span
+          ><span class="tag danger">超出上限</span
+          ><span class="tag candidate">AI 候选</span
+          ><span class="tag mode">未覆盖</span>
+        </div>
+        <div id="detail">
+          <div class="content">
+            <div class="letter">
+              <div class="letter-top"><h3>先确认首期交付范围</h3></div>
+              <p class="draft">
+                您好，周五需要一次对账结果，还是以后每周都能用的模板？
+              </p>
+              <div class="ask-actions">
+                <span class="meta">仅供体验，不会写入剪贴板</span>
+                <button
+                  class="primary"
+                  onclick="
+                    document.querySelector('details').open = true;
+                    document.querySelector('summary').focus();
+                  "
+                >
+                  查看依据
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <details>
+          <summary>原文与待核条件</summary>
+          <blockquote>想做门店对账，整单预算 2000 元。</blockquote>
+          核对范围、资料授权与验收标准。
+        </details>
+      </section>
+      <div class="twins">
+        <section class="paper">
+          <h2>02　试算与超限</h2>
+          <div class="runway">
+            <small>含预留净时薪 · 拟价 ¥2,000</small>
+            <div class="figure">¥182.56 <small>/ 小时</small></div>
+            <svg
+              class="ruler"
+              role="img"
+              aria-label="计划 8 小时 45 分，预留 1 小时，缺 51 分"
+            >
+              <rect class="planned" width="89.74%" y="7" height="16" rx="3" />
+              <rect class="buffer" x="89.74%" width="1.54%" y="7" height="16" />
+              <rect
+                class="excess"
+                x="91.28%"
+                width="8.72%"
+                y="7"
+                height="16"
+                rx="3"
+              />
+              <line class="pin" x1="91.28%" x2="91.28%" y1="2" y2="28" /></svg
+            ><span class="tag danger">缺 51 分钟</span>　底线 ¥2,189
+          </div>
+          <div class="row">
+            <button
+              aria-pressed="true"
+              onclick="
+                this.setAttribute(
+                  'aria-pressed',
+                  this.getAttribute('aria-pressed') !== 'true',
+                );
+                this.textContent =
+                  this.getAttribute('aria-pressed') === 'true'
+                    ? '已选择'
+                    : '选择此项';
+              "
+            >
+              已选择</button
+            ><button disabled>尚未核实</button
+            ><button aria-busy="true" disabled>读取中</button>
+          </div>
+        </section>
+        <section class="paper narrow">
+          <h2>03　窄屏输入</h2>
+          <label>约定日期<input type="date" /></label
+          ><label
+            >预计工时<input
+              type="number"
+              min="0"
+              aria-invalid="true"
+              aria-describedby="invalid"
+              value="-1"
+              oninput="
+                this.setAttribute('aria-invalid', !this.validity.valid);
+                document.querySelector('#invalid').hidden = this.validity.valid;
+              " /></label
+          ><small id="invalid">工时不能为负，请修改。</small
+          ><small>用 Tab 查看焦点。样例不保存。</small>
+        </section>
+      </div>
+      <section class="paper">
+        <h2>04　数据边界</h2>
+        <p>整单上限 ¥2,000　·　下界待核　·　不能判定达标</p>
+        <p>¥300 / 条　·　先核数量与总价</p>
+        <p>近 7 天暂无回款　·　尚无可计算的实收时薪</p>
+        <p>部分完成　·　2 个来源有结果，1 个未覆盖。请检查该来源再试。</p>
+      </section>
+      <section class="paper">
+        <h2>05　状态与长文</h2>
+        <p class="note good">试算已保存。尚未登记已发报价。</p>
+        <p class="note warning">
+          项目已有更新。保留了本次填写内容，请先对照两个版本。
+        </p>
+        <p class="note danger">
+          无法读取当前版本，请重试。上次有效结果仅供参考。
+        </p>
+        <div class="task-banner">
+          <h3>有一条客户回复待核对</h3>
+          <p>
+            客户同意先交付一个可重复使用的门店对账模板，首期还要包含订单退款的跨月冲抵规则，后续每周由门店自行操作。请核对范围和验收样例。
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

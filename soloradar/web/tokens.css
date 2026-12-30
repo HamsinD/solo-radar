@@ -1,0 +1,96 @@
+/* Shared visual scales, contrast and responsive tokens. */
+:root {
+  --focus: var(--accent);
+  --muted-blue: var(--edge-hover);
+  --font: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --quick: 120ms;
+  --switch: 180ms;
+  --measure: 220ms;
+  --ink: #191d2c;
+  --rail: #f7f8fb;
+  --action-paper: #f2f4ff;
+  --control: 38px;
+  --r-row: 10px;
+  --r-action: 14px;
+  --quiet-ink: #344765;
+  --sub: #565e74;
+  --paper: #fff;
+  --surface: #f7f9fe;
+  --ground: #f4f6fa;
+  --muted: #eef2f7;
+  --line: #dce3ef;
+  --stroke: #ccd6e7;
+  --edge: #7b889e;
+  --edge-hover: #536495;
+  --soft-stroke: #b3c1d6;
+  --accent: #394aca;
+  --pressed: #202f9c;
+  --hover: #2738ad;
+  --tint: #edf0ff;
+  --selection: #dfe6ff;
+  --selected-edge: #b5c1f9;
+  --pulse: #d0ffbc;
+  --good: #096951;
+  --good-bg: #e2f6ed;
+  --good-line: #8bd8bd;
+  --warn: #914708;
+  --warn-bg: #fff2dc;
+  --warn-line: #ffe7b4;
+  --danger: #a23a25;
+  --danger-bg: #fdece8;
+  --candidate: #7046b8;
+  --candidate-bg: #f4efff;
+  --draft: #fcfcf9;
+  --modal-shadow: #1221433a;
+  --scrim: #18244665;
+  --fs-tag: 12px;
+  --fs-sm: 13px;
+  --fs-label: 14px;
+  --fs-body: 15px;
+  --fs-section: 16px;
+  --fs-module: 20px;
+  --fs-title: 24px;
+  --fs-number: 32px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  font: var(--fs-body)/1.6 var(--font);
+  color: var(--ink);
+  background: var(--ground);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 800px) {
+  :root {
+    --touch: 44px;
+    --control: 44px;
+    --tabs-height: 92px;
+  }
+}
+
+@media (max-width: 800px) and (max-height: 610px) {
+  :root {
+    --tabs-height: 0px;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --line: var(--soft-stroke);
+    --sub: var(--quiet-ink);
+  }
+}
+
+@media (max-width: 800px) {
+  :root {
+    scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+}

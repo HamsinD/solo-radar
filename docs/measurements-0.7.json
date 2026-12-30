@@ -1,0 +1,509 @@
+{
+  "samples": [
+    {
+      "version": "0.6.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 176,
+      "bytes": [
+        366279,
+        34901
+      ],
+      "firstDetail": 6531,
+      "cards": 40,
+      "search": 42,
+      "filter": 63,
+      "detail": 96,
+      "save": 73,
+      "savedBytes": [
+        21832,
+        21832
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 558,
+      "bytes": [
+        1771949,
+        151385
+      ],
+      "firstDetail": 6532,
+      "cards": 40,
+      "search": 27,
+      "filter": 62,
+      "detail": 96,
+      "save": 122,
+      "savedBytes": [
+        21847,
+        21847
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 1032,
+      "bytes": [
+        3529030,
+        295596
+      ],
+      "firstDetail": 6532,
+      "cards": 40,
+      "search": 41,
+      "filter": 57,
+      "detail": 99,
+      "save": 122,
+      "savedBytes": [
+        21863,
+        21863
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 178,
+      "bytes": [
+        366355,
+        34933
+      ],
+      "firstDetail": 6550,
+      "cards": 40,
+      "search": 27,
+      "filter": 61,
+      "detail": 97,
+      "save": 73,
+      "savedBytes": [
+        21927,
+        21927
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 520,
+      "bytes": [
+        1772025,
+        151753
+      ],
+      "firstDetail": 6551,
+      "cards": 40,
+      "search": 28,
+      "filter": 65,
+      "detail": 94,
+      "save": 122,
+      "savedBytes": [
+        21942,
+        21942
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 925,
+      "bytes": [
+        3529106,
+        295902
+      ],
+      "firstDetail": 6551,
+      "cards": 40,
+      "search": 61,
+      "filter": 56,
+      "detail": 97,
+      "save": 122,
+      "savedBytes": [
+        21958,
+        21958
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 181,
+      "bytes": [
+        366355,
+        34928
+      ],
+      "firstDetail": 6550,
+      "cards": 40,
+      "search": 26,
+      "filter": 64,
+      "detail": 96,
+      "save": 73,
+      "savedBytes": [
+        21927,
+        21927
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 507,
+      "bytes": [
+        1772025,
+        151412
+      ],
+      "firstDetail": 6551,
+      "cards": 40,
+      "search": 27,
+      "filter": 62,
+      "detail": 80,
+      "save": 121,
+      "savedBytes": [
+        21942,
+        21942
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 1067,
+      "bytes": [
+        3529106,
+        295626
+      ],
+      "firstDetail": 6551,
+      "cards": 40,
+      "search": 42,
+      "filter": 58,
+      "detail": 99,
+      "save": 123,
+      "savedBytes": [
+        21958,
+        21958
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 201,
+      "bytes": [
+        366279,
+        34904
+      ],
+      "firstDetail": 6531,
+      "cards": 40,
+      "search": 42,
+      "filter": 62,
+      "detail": 91,
+      "save": 73,
+      "savedBytes": [
+        21832,
+        21832
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 610,
+      "bytes": [
+        1771949,
+        151387
+      ],
+      "firstDetail": 6532,
+      "cards": 40,
+      "search": 27,
+      "filter": 60,
+      "detail": 98,
+      "save": 122,
+      "savedBytes": [
+        21847,
+        21847
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 961,
+      "bytes": [
+        3529030,
+        295949
+      ],
+      "firstDetail": 6532,
+      "cards": 40,
+      "search": 28,
+      "filter": 54,
+      "detail": 98,
+      "save": 122,
+      "savedBytes": [
+        21863,
+        21863
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 163,
+      "bytes": [
+        366279,
+        34909
+      ],
+      "firstDetail": 6531,
+      "cards": 40,
+      "search": 37,
+      "filter": 63,
+      "detail": 78,
+      "save": 77,
+      "savedBytes": [
+        21832,
+        21832
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 509,
+      "bytes": [
+        1771949,
+        151387
+      ],
+      "firstDetail": 6532,
+      "cards": 40,
+      "search": 29,
+      "filter": 62,
+      "detail": 80,
+      "save": 122,
+      "savedBytes": [
+        21847,
+        21847
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 915,
+      "bytes": [
+        3529030,
+        295605
+      ],
+      "firstDetail": 6532,
+      "cards": 40,
+      "search": 27,
+      "filter": 57,
+      "detail": 93,
+      "save": 121,
+      "savedBytes": [
+        21863,
+        21863
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "n": 1000,
+      "browser": "160.0.8195.19",
+      "cold": 171,
+      "bytes": [
+        366355,
+        34936
+      ],
+      "firstDetail": 6550,
+      "cards": 40,
+      "search": 26,
+      "filter": 63,
+      "detail": 79,
+      "save": 73,
+      "savedBytes": [
+        21927,
+        21927
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "n": 5000,
+      "browser": "160.0.8195.19",
+      "cold": 498,
+      "bytes": [
+        1772025,
+        151411
+      ],
+      "firstDetail": 6551,
+      "cards": 40,
+      "search": 26,
+      "filter": 62,
+      "detail": 98,
+      "save": 121,
+      "savedBytes": [
+        21942,
+        21942
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "n": 10000,
+      "browser": "160.0.8195.19",
+      "cold": 940,
+      "bytes": [
+        3529106,
+        295631
+      ],
+      "firstDetail": 6551,
+      "cards": 40,
+      "search": 27,
+      "filter": 72,
+      "detail": 95,
+      "save": 123,
+      "savedBytes": [
+        21958,
+        21958
+      ]
+    }
+  ],
+  "medians": [
+    {
+      "n": 1000,
+      "version": "0.6.0",
+      "cold": 176,
+      "search": 42,
+      "filter": 63,
+      "detail": 91,
+      "save": 73,
+      "firstDetail": 6531,
+      "initialBytes": 34904,
+      "refreshBytes": 21832
+    },
+    {
+      "n": 1000,
+      "version": "0.7.0",
+      "cold": 178,
+      "search": 26,
+      "filter": 63,
+      "detail": 96,
+      "save": 73,
+      "firstDetail": 6550,
+      "initialBytes": 34933,
+      "refreshBytes": 21927
+    },
+    {
+      "n": 5000,
+      "version": "0.6.0",
+      "cold": 558,
+      "search": 27,
+      "filter": 62,
+      "detail": 96,
+      "save": 122,
+      "firstDetail": 6532,
+      "initialBytes": 151387,
+      "refreshBytes": 21847
+    },
+    {
+      "n": 5000,
+      "version": "0.7.0",
+      "cold": 507,
+      "search": 27,
+      "filter": 62,
+      "detail": 94,
+      "save": 121,
+      "firstDetail": 6551,
+      "initialBytes": 151412,
+      "refreshBytes": 21942
+    },
+    {
+      "n": 10000,
+      "version": "0.6.0",
+      "cold": 961,
+      "search": 28,
+      "filter": 57,
+      "detail": 98,
+      "save": 122,
+      "firstDetail": 6532,
+      "initialBytes": 295605,
+      "refreshBytes": 21863
+    },
+    {
+      "n": 10000,
+      "version": "0.7.0",
+      "cold": 940,
+      "search": 42,
+      "filter": 58,
+      "detail": 97,
+      "save": 123,
+      "firstDetail": 6551,
+      "initialBytes": 295631,
+      "refreshBytes": 21958
+    }
+  ],
+  "attribution": {
+    "events": 30000,
+    "unique": 10000,
+    "paid": 2500,
+    "net": 3950000,
+    "runsMs": [
+      39.42,
+      41.04,
+      41.28,
+      41.57,
+      42.34
+    ],
+    "medianMs": 41.28
+  },
+  "publicChecks": {
+    "version": "0.7.0",
+    "system": "Darwin",
+    "python": "3.14.6",
+    "channels": [
+      {
+        "source": "V2EX",
+        "cutoff": "2026-12-30T08:42:01+08:00",
+        "hours": 24,
+        "status": "未覆盖",
+        "read": 0,
+        "outside": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "found": 0,
+        "message": "地址未通过公网校验，已停止访问"
+      },
+      {
+        "source": "电鸭",
+        "cutoff": "2026-12-30T08:42:01+08:00",
+        "hours": 24,
+        "status": "未覆盖",
+        "read": 0,
+        "outside": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "found": 0,
+        "message": "地址未通过公网校验，已停止访问"
+      },
+      {
+        "source": "猪八戒",
+        "cutoff": "2026-12-30T08:42:01+08:00",
+        "hours": 24,
+        "status": "未覆盖",
+        "read": 0,
+        "outside": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "found": 0,
+        "message": "地址未通过公网校验，已停止访问"
+      },
+      {
+        "source": "GitHub",
+        "cutoff": "2026-12-30T08:42:01+08:00",
+        "hours": 24,
+        "status": "未覆盖",
+        "read": 0,
+        "outside": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "found": 0,
+        "message": "地址未通过公网校验，已停止访问"
+      }
+    ],
+    "ollama": null,
+    "offline": "local"
+  }
+}

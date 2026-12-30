@@ -1,0 +1,40 @@
+{
+  "kind": "solo-radar",
+  "version": 1,
+  "services": [
+    {
+      "name": "表格自动化专项",
+      "words": [
+        "对账",
+        "Excel",
+        "数据清洗"
+      ],
+      "support": [
+        "合并",
+        "流水"
+      ],
+      "production": 5,
+      "rework": 1,
+      "cost": 20,
+      "priority": 8
+    }
+  ],
+  "plans": [
+    {
+      "name": "表格自动化委托",
+      "include": [
+        "对账",
+        "Excel",
+        "数据清洗"
+      ],
+      "exclude": [
+        "求职",
+        "全职",
+        "已结单"
+      ],
+      "hours": 72,
+      "mode": "any",
+      "language": "zh"
+    }
+  ]
+}

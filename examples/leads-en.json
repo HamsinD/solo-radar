@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Reconcile supplier invoices",
+    "text": "We need an Excel script to reconcile three spreadsheets with invoice totals. Project budget CNY 1,200 to 1,800. Could you deliver by Friday?",
+    "source": "Fictional sample"
+  },
+  {
+    "title": "Check captions",
+    "text": "We need someone to proofread English subtitles. We can pay RMB 200 per video. The number of videos is still open.",
+    "source": "Fictional sample"
+  },
+  {
+    "title": "Inventory report",
+    "text": "Please help automate the weekly inventory report. The total project budget is USD 1,900.",
+    "source": "Fictional sample"
+  }
+]

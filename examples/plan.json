@@ -1,0 +1,27 @@
+{
+  "v": 0,
+  "op": "plan",
+  "value": {
+    "name": "远程表格整理",
+    "hours": 72,
+    "include": [
+      "对账",
+      "合表",
+      "Excel"
+    ],
+    "mode": "any",
+    "exclude": [
+      "全职",
+      "长期驻场"
+    ],
+    "language": "zh",
+    "regions": [
+      "远程",
+      "线上"
+    ],
+    "priced": true,
+    "minimum": 1200,
+    "maximum": 0,
+    "query": ""
+  }
+}

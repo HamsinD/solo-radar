@@ -1,0 +1,40 @@
+{
+  "kind": "solo-radar",
+  "version": 1,
+  "services": [
+    {
+      "name": "短视频剪辑专项",
+      "words": [
+        "口播剪辑",
+        "粗剪",
+        "短视频"
+      ],
+      "support": [
+        "配音",
+        "字幕"
+      ],
+      "production": 6,
+      "rework": 1.5,
+      "cost": 40,
+      "priority": 8
+    }
+  ],
+  "plans": [
+    {
+      "name": "短视频剪辑委托",
+      "include": [
+        "口播剪辑",
+        "粗剪",
+        "短视频"
+      ],
+      "exclude": [
+        "求职",
+        "全职",
+        "已结单"
+      ],
+      "hours": 72,
+      "mode": "any",
+      "language": "zh"
+    }
+  ]
+}

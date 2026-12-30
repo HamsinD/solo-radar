@@ -1,0 +1,321 @@
+/* Trial inputs remain in one form. The shared results span the two columns. */
+.trial-layout,
+.trial-controls,
+.quote-core,
+#estimate,
+.compare-prices {
+  min-width: 0;
+}
+.compare-prices,
+#scenarios,
+.quote-core {
+  container: trial / inline-size;
+}
+@media (min-width: 1191px) {
+  @supports (grid-template-rows: subgrid) {
+    #plan .trial-layout {
+      grid-template-rows: auto auto auto;
+      gap: var(--space-4) var(--space-6);
+    }
+    #plan .trial-controls {
+      grid-area: 1 / 1;
+      position: relative;
+      z-index: 1;
+    }
+    #plan #estimate {
+      display: grid;
+      grid-area: 1 / 1 / 4 / 3;
+      grid-template-columns: subgrid;
+      grid-template-rows: subgrid;
+      align-self: stretch;
+      align-items: start;
+    }
+    .quote-core {
+      grid-area: 1 / 2;
+    }
+    #estimate .compare-prices {
+      grid-row: 2;
+    }
+    #estimate #scenarios {
+      grid-row: 3;
+    }
+    #estimate .compare-prices,
+    #estimate #scenarios {
+      grid-column: 1 / -1;
+      margin: 0;
+    }
+  }
+}
+#plan .work-slider {
+  padding: var(--space-2) var(--space-3);
+  background: var(--ground);
+  border: none;
+  border-radius: var(--r-md);
+  margin: var(--space-2) 0 var(--space-3);
+}
+#plan .work-slider summary {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--sub);
+}
+.work-slider [data-hours-display] {
+  font-size: var(--fs-label);
+  color: var(--accent);
+  margin-inline-start: var(--space-2, 8px);
+  font-variant-numeric: tabular-nums;
+}
+#plan .work-slider input[type="range"] {
+  display: block;
+  padding: 0;
+  margin: 0;
+  height: 44px;
+  border: none;
+  background: none;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  accent-color: var(--accent);
+}
+#slider-guide {
+  display: block;
+  font-size: var(--fs-sm);
+  color: var(--sub);
+}
+#estimate-summary strong,
+.price-grid,
+#scenarios {
+  font-variant-numeric: tabular-nums;
+}
+#plan[data-result="waiting"] #estimate-summary {
+  filter: grayscale(1);
+}
+#plan[data-result="waiting"] #estimate-summary strong {
+  color: var(--sub);
+}
+#plan[data-result="waiting"] #estimate-status {
+  inset: auto 0 0 auto;
+  font-size: var(--fs-sm);
+  background: var(--surface, var(--paper));
+  color: var(--sub);
+  box-shadow: inset 0 -2px var(--line);
+}
+#plan[data-result="waiting"] #estimate-status::before {
+  content: "";
+  position: absolute;
+  height: 2px;
+  inset: auto auto 0 0;
+  width: 40%;
+  background: var(--accent);
+}
+#plan:not([data-result="valid"]) #estimate .metric strong {
+  color: var(--sub);
+}
+#estimate .compare-prices .bar {
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+}
+#estimate .compare-prices h4 {
+  color: var(--ink);
+  font-size: var(--fs-section);
+}
+#estimate .compare-prices > .meta {
+  color: var(--sub);
+  margin: var(--space-1) 0 var(--space-3);
+}
+#estimate .price-grid {
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+  font-size: var(--fs-label);
+  line-height: 1.4;
+}
+.price-grid thead {
+  display: table-header-group;
+}
+.price-grid tbody {
+  display: table-row-group;
+}
+#estimate .price-grid tr {
+  display: table-row;
+  border-bottom: 1px solid var(--line);
+  margin: 0;
+}
+#estimate .price-grid th,
+#estimate .price-grid td {
+  display: table-cell;
+  padding: var(--space-3) var(--space-2);
+  text-align: right;
+  overflow-wrap: anywhere;
+  border: 0;
+}
+#estimate .price-grid th:first-child {
+  text-align: left;
+  width: 24%;
+}
+#estimate .price-grid th:last-child {
+  width: 12%;
+}
+#estimate .price-grid thead th {
+  font-size: var(--fs-sm);
+  color: var(--sub);
+  background: var(--ground);
+}
+#estimate .price-grid tbody th {
+  font-size: var(--fs-label);
+  color: var(--ink);
+  background: transparent;
+}
+#estimate .price-grid td::before {
+  display: none;
+}
+#estimate .price-grid .offer-row b {
+  font-size: var(--fs-body);
+  font-weight: 600;
+}
+#estimate .price-grid .offer-row small {
+  font-size: var(--fs-sm);
+  margin-top: var(--space-1);
+  font-weight: 400;
+}
+.price-grid .offer-row[data-option="quote"] {
+  background: color-mix(
+    in srgb,
+    var(--accent) 5%,
+    var(--surface, var(--paper))
+  );
+}
+#estimate .price-grid .offer-row .offer-watch {
+  color: var(--warn);
+}
+#estimate
+  .price-grid
+  .price-risk
+  :is(.offer-reason, .offer-rate, .offer-reason small) {
+  color: var(--danger);
+}
+#estimate .price-grid .offer-action .link {
+  min-width: 44px;
+  min-height: 44px;
+}
+#estimate #scenarios .line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(92px, auto);
+  gap: var(--space-2) var(--space-4);
+  align-items: center;
+}
+#scenarios .line > :last-child {
+  justify-self: end;
+}
+@container trial (max-width:640px) {
+  #estimate .price-grid,
+  #estimate .price-grid tbody {
+    display: block;
+  }
+  #estimate .price-grid thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  #estimate .price-grid tr.offer-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: var(--space-3) var(--space-1);
+    gap: var(--space-2);
+    align-items: start;
+  }
+  #estimate .price-grid .offer-row > * {
+    display: block;
+    width: auto;
+    padding: 0;
+    text-align: left;
+    min-width: 0;
+  }
+  #estimate .price-grid tr.offer-row > th:first-child {
+    grid-column: 1 / 3;
+    width: auto;
+  }
+  #estimate .price-grid .offer-row > .offer-action {
+    grid-area: 1 / 3;
+    justify-self: end;
+    align-self: center;
+  }
+  #estimate .price-grid .offer-row > .offer-reason {
+    grid-column: 1/-1;
+    display: flex;
+    gap: var(--space-2);
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+  #estimate .price-grid .offer-row > .offer-reason small {
+    margin: 0;
+  }
+  #estimate .price-grid td:not(.offer-action, .offer-reason)::before {
+    content: attr(data-label);
+    display: block;
+    font-size: var(--fs-sm);
+    color: var(--sub);
+    font-weight: 400;
+    margin-bottom: var(--space-1);
+  }
+  #estimate #scenarios .line {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  #scenarios .line > span {
+    grid-column: 1/-1;
+  }
+}
+@container trial (max-width:340px) {
+  #estimate .price-grid tr.offer-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #estimate .price-grid tr.offer-row > th:first-child {
+    grid-column: 1 / -1;
+  }
+  #estimate .price-grid .offer-row > .offer-action {
+    grid-area: 4 / 2;
+  }
+  #estimate .price-grid .offer-row > .offer-reason {
+    grid-column: 1 / 2;
+    display: block;
+  }
+  #estimate .price-grid .offer-row > .offer-rate {
+    grid-row: 3;
+    grid-column: 2;
+  }
+  #estimate .price-grid .offer-row > .offer-net {
+    grid-area: 3 / 1;
+  }
+  #estimate .price-grid .offer-row > .offer-amount {
+    grid-column: 1/-1;
+  }
+  #estimate .price-grid tr.offer-row > .offer-amount::before {
+    display: inline;
+    margin-inline-end: var(--space-2, 8px);
+  }
+  #estimate .price-grid .offer-row > .offer-amount b {
+    display: inline;
+  }
+  #estimate .choices {
+    flex-wrap: wrap;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #plan[data-result="waiting"] #estimate-status::before {
+    animation: trial-progress 0.65s ease-in-out infinite alternate;
+  }
+  #plan[data-result="valid"] #estimate-summary strong {
+    animation: trial-ready 0.16s ease-out;
+  }
+}
+@keyframes trial-progress {
+  to {
+    transform: translateX(150%);
+  }
+}
+@keyframes trial-ready {
+  from {
+    opacity: 0.72;
+    transform: translateY(1px);
+  }
+}

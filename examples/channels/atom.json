@@ -1,0 +1,7 @@
+{
+  "kind": "solo-radar-channel",
+  "version": 1,
+  "format": "atom",
+  "url": "https://www.v2ex.com/feed/outsourcing.xml",
+  "fields": {}
+}

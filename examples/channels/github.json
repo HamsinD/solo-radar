@@ -1,0 +1,16 @@
+{
+  "kind": "solo-radar-channel",
+  "version": 1,
+  "format": "json",
+  "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22%E6%9C%89%E5%81%BF%22+in%3Atitle&sort=created&order=desc&per_page=30",
+  "fields": {
+    "items": "items",
+    "title": "title",
+    "url": "html_url",
+    "published": "created_at",
+    "text": "body",
+    "budget": "",
+    "region": "",
+    "language": ""
+  }
+}

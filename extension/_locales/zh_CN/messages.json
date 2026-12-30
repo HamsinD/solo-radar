@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "SoloRadar · 收藏商机"
+  },
+  "description": {
+    "message": "仅在点击时把选区、标题与去除参数的链接保存到自己的本机工作台。"
+  },
+  "title": {
+    "message": "收藏当前网页到 SoloRadar"
+  }
+}

@@ -1,0 +1,1718 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'"
+    />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light" />
+    <title>SoloRadar · 随身报价</title>
+    <style>
+      :root {
+        font:
+          16px/1.5 -apple-system,
+          BlinkMacSystemFont,
+          "PingFang SC",
+          "Microsoft YaHei",
+          sans-serif;
+        --ink: #18253d;
+        --sub: #51627b;
+        --blue: #354ac8;
+        --line: #d9e1ef;
+        --soft: #f5f7fc;
+        --risk: #9e351e;
+        --warn: #885011;
+        --paper: #fff;
+        --green: #096951;
+        color: var(--ink);
+        background: #f1f4fa;
+        font-variant-numeric: tabular-nums;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body[data-opening] > :is(header, main, footer),
+      html[lang="en"] #before-input [lang="zh-CN"],
+      html[lang="zh-CN"] #before-input [lang="en"],
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        max-width: 1080px;
+        margin: auto;
+        padding: 0 max(28px, env(safe-area-inset-left))
+          max(32px, env(safe-area-inset-bottom));
+        overflow-wrap: anywhere;
+      }
+      #before-input {
+        max-width: 32rem;
+        margin: 10vh auto;
+        padding: 24px;
+        border-radius: 16px;
+        background: var(--paper);
+      }
+      #before-input h1 {
+        margin: 8px 0 12px;
+      }
+      #before-input p + p {
+        margin-top: 12px;
+        color: var(--sub);
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      dl,
+      dd,
+      fieldset {
+        margin: 0;
+      }
+      h1,
+      h2,
+      legend {
+        font-weight: 650;
+      }
+      h1 {
+        font-size: 23px;
+      }
+      h2,
+      legend {
+        font-size: 17px;
+      }
+      button,
+      input {
+        font: inherit;
+        color: inherit;
+      }
+      button,
+      summary,
+      input[type="checkbox"] {
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+      button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 44px;
+        font-size: 14px;
+        font-weight: 550;
+        color: var(--blue);
+        border: 1px solid transparent;
+        border-radius: 10px;
+        padding: 6px 12px;
+        background: transparent;
+      }
+      button svg {
+        width: 17px;
+        flex-shrink: 0;
+      }
+      button:hover {
+        background: #e8edff;
+      }
+      button:active {
+        background: #dbe4ff;
+      }
+      :is(button, summary, input):focus-visible {
+        outline: 3px solid #182c96;
+        outline-offset: 3px;
+      }
+      header,
+      .brand,
+      .tools,
+      .hgroup,
+      .head,
+      .mini {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      header {
+        min-height: 88px;
+        justify-content: space-between;
+      }
+      .brand {
+        font-weight: 650;
+        font-size: 21px;
+        letter-spacing: -0.7px;
+      }
+      .brand svg {
+        width: 38px;
+        flex-shrink: 0;
+      }
+      .brand small {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--green);
+        background: #e0f2ed;
+        padding: 3px 9px;
+        border-radius: 16px;
+        letter-spacing: 0;
+      }
+      .tools {
+        gap: 4px;
+      }
+      #demo {
+        background: white;
+        border-color: #c3cee2;
+      }
+      #demo:hover {
+        border-color: var(--blue);
+      }
+      #clear {
+        color: var(--sub);
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+        gap: 20px;
+        align-items: start;
+      }
+      .card {
+        border-radius: 20px;
+        background: white;
+        padding: 24px;
+        min-width: 0;
+      }
+      .outputs {
+        display: contents;
+      }
+      .result {
+        grid-column: 1;
+        grid-row: 1;
+        background: linear-gradient(114deg, #273695, #354fc6 75%);
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+      }
+      .hgroup {
+        justify-content: space-between;
+        gap: 8px;
+      }
+      #label {
+        font-size: 13px;
+        color: #edffed;
+        border: 1px solid #93afed;
+        padding: 3px 10px;
+        border-radius: 20px;
+      }
+      .summary {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(104px, 28%);
+        align-items: center;
+        gap: 8px;
+        margin: 14px 0;
+      }
+      .summary b {
+        display: block;
+        font-size: clamp(34px, 4vw, 48px);
+        letter-spacing: -0.024em;
+        line-height: 1.25;
+      }
+      .summary p,
+      .summary small {
+        font-size: 14px;
+        color: #edf1ff;
+      }
+      .summary small {
+        display: block;
+      }
+      #ring {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      #percent {
+        font-size: 19px;
+        font-weight: 650;
+        fill: #fff;
+      }
+      #arcText {
+        font-size: 12px;
+        fill: #edf1ff;
+      }
+      .result dl {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        border-top: 1px solid #ffffff57;
+        padding-top: 14px;
+      }
+      dt {
+        font-size: 14px;
+        color: #edf1ff;
+      }
+      dd {
+        font-size: clamp(20px, 2.55vw, 27px);
+        font-weight: 650;
+      }
+      dd small {
+        font-size: 13px;
+        font-weight: 450;
+      }
+      #basis {
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 1.65;
+        margin-bottom: 10px;
+      }
+      #status {
+        font-size: 14px;
+        margin-top: 16px;
+        padding: 11px 13px;
+        border-radius: 12px;
+        color: #20336f;
+        background: #eef2ff;
+      }
+      #status[data-tone="bad"] {
+        color: var(--risk);
+        background: #ffebe7;
+      }
+      #status[data-tone="warn"] {
+        color: var(--warn);
+        background: #fff2dc;
+      }
+      #status[data-tone="good"] {
+        color: #095b46;
+        background: #e0f7ea;
+      }
+      .comparison {
+        grid-column: 1;
+        grid-row: 2;
+        align-self: stretch;
+      }
+      .head {
+        justify-content: space-between;
+        gap: 8px;
+        align-items: baseline;
+        flex-wrap: wrap;
+      }
+      .hint,
+      .head small,
+      .rates small,
+      footer {
+        color: var(--sub);
+        font-size: 13px;
+      }
+      .hint {
+        margin: 8px 0;
+      }
+      .rates {
+        margin-top: 14px;
+      }
+      .price-row {
+        display: grid;
+        width: 100%;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        text-align: right;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 12px;
+      }
+      .price-row:first-child {
+        font-size: 13px;
+        color: var(--sub);
+        padding-block: 4px 8px;
+      }
+      .price-row > :first-child {
+        text-align: left;
+      }
+      .price-row small {
+        display: block;
+      }
+      button.price-row {
+        color: var(--ink);
+        font-size: 16px;
+        line-height: 1.45;
+        border-radius: 12px;
+        border-bottom-color: var(--line);
+      }
+      button.price-row[aria-pressed="true"] {
+        background: #eef2ff;
+        border-color: #7a8bd8;
+        color: #243baf;
+      }
+      button.price-row[aria-pressed="true"] small {
+        color: #314ada;
+      }
+      .price-row[data-alert="true"] strong {
+        color: var(--risk);
+      }
+      #breakdown {
+        margin-top: 14px;
+        background: var(--soft);
+        border-radius: 10px;
+        font-size: 14px;
+        padding: 12px;
+        color: #344765;
+      }
+      #editor {
+        grid-column: 2;
+        grid-row: 1/3;
+        display: grid;
+        gap: 20px;
+      }
+      fieldset {
+        padding: 0;
+        border: 0;
+        min-width: 0;
+      }
+      legend {
+        width: 100%;
+        padding: 0;
+        margin-bottom: 12px;
+      }
+      legend small {
+        font-size: 13px;
+        color: var(--sub);
+        font-weight: 400;
+        margin-left: 8px;
+      }
+      .seg {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        padding: 4px;
+        background: var(--soft);
+        border-radius: 14px;
+        gap: 3px;
+        margin-bottom: 12px;
+      }
+      .seg button {
+        padding: 6px 3px;
+        font-size: 14px;
+        color: var(--sub);
+      }
+      .seg button[aria-pressed="true"] {
+        background: var(--blue);
+        color: white;
+      }
+      #strictRow[hidden] + label {
+        display: block;
+        margin-top: 12px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .full {
+        grid-column: 1/-1;
+      }
+      label {
+        font-size: 14px;
+        font-weight: 550;
+        min-width: 0;
+      }
+      label small {
+        font-weight: 400;
+        color: var(--sub);
+        font-size: 13px;
+      }
+      input[type="text"] {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        min-height: 46px;
+        margin-top: 6px;
+        border: 1px solid #8998b5;
+        border-radius: 10px;
+        font-size: 18px;
+        padding: 8px 12px;
+        line-height: 1.4;
+        background: white;
+      }
+      input[type="text"]::placeholder {
+        font-size: 14px;
+        color: #62728c;
+        font-weight: 400;
+      }
+      input[aria-invalid="true"] {
+        border-color: var(--risk);
+        background: #fff5f2;
+      }
+      input[type="checkbox"] {
+        width: 19px;
+        height: 19px;
+        accent-color: var(--blue);
+        margin: 0;
+      }
+      #strictRow {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 44px;
+        font-size: 14px;
+      }
+      #editor fieldset + fieldset {
+        padding-top: 4px;
+      }
+      #editor fieldset + fieldset legend {
+        border-top: 1px solid var(--line);
+        padding-top: 18px;
+      }
+      #hours {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      #hours .time-box {
+        background: var(--soft);
+        border-radius: 10px;
+        padding: 10px;
+        align-self: end;
+        grid-column: span 1;
+      }
+      .time-box small {
+        display: block;
+        color: var(--sub);
+        font-size: 13px;
+      }
+      .time-box b {
+        font-size: 15px;
+        color: #253a9c;
+      }
+      #reset-assumptions {
+        width: 100%;
+        background: var(--soft);
+        margin-top: 12px;
+      }
+      #editor .footnote {
+        font-size: 13px;
+        color: var(--sub);
+      }
+      details {
+        margin-top: 14px;
+        font-size: 14px;
+        color: var(--sub);
+      }
+      summary {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        font-weight: 600;
+        color: var(--blue);
+      }
+      summary:before {
+        content: "＋";
+        font-size: 18px;
+        padding-right: 6px;
+      }
+      details[open] summary:before {
+        content: "−";
+      }
+      details p + p {
+        margin-top: 8px;
+      }
+      footer {
+        margin: 20px auto 0;
+        text-align: center;
+      }
+      .mini {
+        display: none;
+      }
+      @media (max-width: 900px) {
+        body {
+          padding-inline: 18px;
+        }
+        main {
+          gap: 14px;
+        }
+        .card {
+          padding: 18px;
+        }
+        .price-row {
+          padding-inline: 7px;
+        }
+        #hours {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .summary b {
+          font-size: 34px;
+        }
+      }
+      @media (max-width: 760px) {
+        body {
+          max-width: 590px;
+          padding-inline: max(14px, env(safe-area-inset-left));
+        }
+        header {
+          min-height: 72px;
+        }
+        .brand {
+          font-size: 18px;
+          gap: 8px;
+        }
+        .brand svg {
+          width: 32px;
+        }
+        .brand small {
+          display: none;
+        }
+        .tools button {
+          font-size: 14px;
+          padding: 5px 8px;
+          min-width: 44px;
+        }
+        main {
+          display: flex;
+          flex-direction: column;
+          align-items: stretch;
+        }
+        .result {
+          order: 1;
+        }
+        .mini {
+          order: 2;
+        }
+        .comparison {
+          order: 4;
+        }
+        #editor {
+          order: 3;
+        }
+        #editor {
+          gap: 18px;
+        }
+        .mini {
+          position: sticky;
+          top: max(4px, env(safe-area-inset-top));
+          display: flex;
+          justify-content: space-between;
+          z-index: 2;
+          flex-wrap: wrap;
+          background: #25358f;
+          color: white;
+          gap: 6px;
+          padding: 10px 14px;
+          border-radius: 12px;
+          font-size: 13px;
+        }
+        .mini[hidden] {
+          display: none !important;
+        }
+        .mini b {
+          font-size: 15px;
+        }
+        #short-message:not(:empty) {
+          font-size: 13px;
+          color: #fff2bd;
+          width: 100%;
+        }
+        html {
+          scroll-padding-top: 90px;
+        }
+        .result dl {
+          gap: 8px;
+        }
+        .card {
+          border-radius: 16px;
+        }
+        .summary {
+          grid-template-columns: minmax(0, 1fr) 106px;
+          margin: 12px 0;
+        }
+        .summary b {
+          font-size: 36px;
+        }
+        .price-row {
+          padding-inline: 8px;
+        }
+        .price-row:first-child,
+        .rates small {
+          font-size: 13px;
+        }
+      }
+      @media (max-width: 389px) {
+        .tools svg {
+          display: none;
+        }
+        body {
+          padding-inline: 10px;
+        }
+        header {
+          gap: 4px;
+        }
+        .brand {
+          font-size: 16px;
+        }
+        .brand svg {
+          width: 29px;
+        }
+        .tools button {
+          padding: 5px 7px;
+          font-size: 13px;
+        }
+        .summary {
+          grid-template-columns: minmax(0, 1fr) 92px;
+        }
+        .summary b {
+          font-size: 32px;
+        }
+        .card {
+          padding: 16px;
+        }
+        .price-row {
+          padding-inline: 4px;
+          gap: 4px;
+        }
+        button.price-row {
+          font-size: 15px;
+        }
+        .seg {
+          gap: 1px;
+        }
+        .seg button {
+          font-size: 13px;
+        }
+        .grid {
+          gap: 12px;
+        }
+        .result dd {
+          font-size: 19px;
+        }
+        h1 {
+          font-size: 20px;
+        }
+        .summary p,
+        .summary small {
+          font-size: 13px;
+        }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        #arc {
+          transition: stroke-dasharray 180ms ease-out;
+        }
+      }
+      #language {
+        min-width: 44px;
+        min-height: 44px;
+        color: #354ac8;
+      }
+      html[lang="en"] .seg button {
+        padding-inline: 3px;
+        font-size: 14px;
+      }
+      html[lang="en"] .head,
+      html[lang="en"] .hgroup {
+        flex-wrap: wrap;
+        gap: 4px 12px;
+      }
+      html[lang="en"] #arcText {
+        letter-spacing: normal;
+      }
+      html[lang="en"] .brand {
+        letter-spacing: normal;
+      }
+      @media (max-width: 640px) {
+        header .brand small,
+        .tools svg {
+          display: none;
+        }
+        header {
+          gap: 4px;
+        }
+        .brand {
+          gap: 6px;
+          font-size: 17px;
+        }
+        .tools button {
+          padding-inline: 8px;
+          font-size: 14px;
+        }
+        html[lang="en"] .seg button {
+          font-size: 13px;
+          min-width: 0;
+        }
+        html[lang="en"] .seg {
+          grid-template-columns: 1fr 1fr 0.8fr 0.9fr 1.45fr;
+        }
+      }
+      @media (max-width: 370px) {
+        header .brand {
+          font-size: 15px;
+        }
+        header .brand svg {
+          width: 22px;
+        }
+        header .tools button {
+          padding-inline: 4px;
+          font-size: 13px;
+        }
+        header .tools {
+          gap: 2px;
+        }
+        html[lang="en"] .seg button {
+          font-size: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body data-opening>
+    <section id="before-input">
+      <strong>SoloRadar</strong>
+      <div lang="en">
+        <h1>Quick estimate</h1>
+        <p>
+          Open this offline file in a browser with JavaScript and BigInt enabled
+          to edit amounts and hours.
+        </p>
+        <p>
+          Example in CNY · A ¥2,000 project leaves ¥1,780 after a 10% fee and
+          ¥20 in costs. With 9h 45m including the buffer, that works out to
+          <strong>¥182.56/h</strong>. The minimum for ¥200/h is ¥2,189.
+        </p>
+      </div>
+      <div lang="zh-CN">
+        <h1>随身报价</h1>
+        <p>
+          请在启用 JavaScript 并支持 BigInt
+          的浏览器中打开这个离线文件，即可修改金额和工时。
+        </p>
+        <p>
+          人民币示例 · 报价 ¥2,000，扣费 10%，直接成本 ¥20，预计净额
+          ¥1,780。含预留共 9 小时 45 分，预计净时薪
+          <strong>¥182.56</strong>。要达到每小时 ¥200，至少需报 ¥2,189。
+        </p>
+      </div>
+    </section>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect width="48" height="48" fill="#354AC8" rx="14" />
+          <g stroke="#fff" stroke-width="2.6" stroke-linecap="round">
+            <path d="M23 8A16 16 0 1 0 40 25" opacity=".72" />
+            <path d="M23 15a9 9 0 1 0 10 10M24 24 36 12" />
+          </g>
+          <circle cx="24" cy="24" r="3.6" fill="#fff" />
+          <circle cx="36" cy="12" r="4.1" fill="#D0FFBC" /></svg
+        >SoloRadar <small>离线试算</small>
+      </div>
+      <div class="tools">
+        <button type="button" id="language">EN</button>
+        <button type="button" id="demo">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+          >
+            <rect x="2" y="3" width="16" height="14" rx="3" />
+            <path d="M6 7h8M6 10h5M6 13h7" /></svg
+          >四价示例
+        </button>
+        <button type="button" id="clear">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+          >
+            <path d="M2 5h16M7 5V2h6v3M4 5l1 13h10l1-13M8 9v5m4-5v5" /></svg
+          >清空
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="result card" id="summary">
+        <div class="hgroup">
+          <h1>随身报价</h1>
+          <span id="label">离线试算</span>
+        </div>
+        <div class="summary">
+          <div>
+            <p>含预留报价底线</p>
+            <b id="floor">—</b><small id="minimum">填写工时和费用后计算</small>
+          </div>
+          <svg
+            id="ring"
+            viewBox="0 0 120 120"
+            role="img"
+            aria-label="预留后时薪与目标之比"
+          >
+            <circle
+              cx="60"
+              cy="60"
+              r="58"
+              fill="none"
+              stroke="#ffffff49"
+              stroke-width="3"
+              stroke-dasharray=".6 5.474"
+            />
+            <circle
+              cx="60"
+              cy="60"
+              r="50"
+              fill="none"
+              stroke="#ffffff40"
+              stroke-width="6"
+            />
+            <circle
+              id="arc"
+              cx="60"
+              cy="60"
+              r="50"
+              pathLength="100"
+              stroke-dasharray="0 100"
+              stroke-linecap="round"
+              transform="rotate(-90 60 60)"
+              stroke="#d0ffbc"
+              fill="none"
+              stroke-width="6"
+            />
+            <text id="percent" x="60" y="59" text-anchor="middle">—</text>
+            <text id="arcText" x="60" y="78" text-anchor="middle">
+              目标达成率
+            </text>
+          </svg>
+        </div>
+        <p id="basis">当前模拟价待填写</p>
+        <dl>
+          <div>
+            <dt>预留后净时薪</dt>
+            <dd id="rate">—</dd>
+          </div>
+          <div>
+            <dt id="space-label">工时余量</dt>
+            <dd id="space">—</dd>
+          </div>
+        </dl>
+        <p id="status" role="status" aria-live="polite"></p>
+      </section>
+      <div id="mini" class="mini" aria-hidden="true" hidden>
+        <span>含预留底线 <b id="short-floor">—</b></span
+        ><span>预留后时薪 <b id="short-rate">—</b></span
+        ><span id="short-message"></span>
+      </div>
+      <form
+        class="card"
+        id="editor"
+        autocomplete="off"
+        spellcheck="false"
+        novalidate
+      >
+        <fieldset>
+          <legend>整单预算 <small>人民币</small></legend>
+          <div class="seg" role="group" aria-label="买方预算类型">
+            <button type="button" data-mode="fixed">定额</button
+            ><button type="button" data-mode="range">区间</button
+            ><button type="button" data-mode="cap">上限</button
+            ><button type="button" data-mode="lower">下限</button
+            ><button type="button" data-mode="unknown">未知</button>
+          </div>
+          <div class="grid">
+            <label id="lowRow"
+              ><span id="lowLabel">预算下界</span
+              ><input id="low" type="text" inputmode="decimal" maxlength="18"
+            /></label>
+            <label id="highRow"
+              >预算上限<input
+                id="high"
+                type="text"
+                inputmode="decimal"
+                maxlength="18"
+            /></label>
+          </div>
+          <label id="strictRow"
+            ><input id="strict" type="checkbox" /> 上限不含该金额</label
+          >
+          <label
+            >个人拟价 <small>可留空</small
+            ><input
+              id="quote"
+              placeholder="填写后优先按拟价试算"
+              type="text"
+              inputmode="decimal"
+              maxlength="18"
+          /></label>
+        </fieldset>
+        <fieldset>
+          <legend>工时分配 <small>按小时填，0.5 即 30 分钟</small></legend>
+          <div class="grid" id="hours">
+            <label
+              >制作<input
+                id="production"
+                type="text"
+                inputmode="decimal"
+                maxlength="18"
+            /></label>
+            <label
+              >返工<input
+                id="rework"
+                type="text"
+                inputmode="decimal"
+                maxlength="18"
+            /></label>
+            <label
+              >沟通验收<input
+                id="meeting"
+                type="text"
+                inputmode="decimal"
+                maxlength="18"
+            /></label>
+            <label
+              >项目获客<input
+                id="acquisition"
+                type="text"
+                inputmode="decimal"
+                maxlength="18"
+            /></label>
+            <label
+              >额外预留<input
+                id="reserve"
+                type="text"
+                inputmode="decimal"
+                maxlength="18"
+            /></label>
+            <div class="time-box">
+              <small>含预留共计</small><b id="total">—</b>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>收益假设 <small>按实际情况调整</small></legend>
+          <div class="grid">
+            <label class="full"
+              >目标净时薪 <small>元 / 小时</small
+              ><input
+                id="target"
+                type="text"
+                inputmode="decimal"
+                maxlength="18"
+            /></label>
+            <label
+              >扣费率 <small>%</small
+              ><input id="fee" type="text" inputmode="decimal" maxlength="18"
+            /></label>
+            <label
+              >直接成本 <small>元</small
+              ><input id="cost" type="text" inputmode="decimal" maxlength="18"
+            /></label>
+          </div>
+          <button id="reset-assumptions" type="button" hidden>
+            填入常用假设
+          </button>
+        </fieldset>
+        <p class="footnote">
+          仅在浏览器内计算，不保存、不联网。所有金额均为试算，不代表报价已发出或已收款。
+        </p>
+      </form>
+      <section
+        class="card comparison"
+        id="compare"
+        aria-labelledby="compare-title"
+      >
+        <div class="head">
+          <h2 id="compare-title">价格对照</h2>
+          <small>含预留 · 元 / 小时</small>
+        </div>
+        <p class="hint">点击价格行查看测算，不会改写拟价。</p>
+        <div
+          class="rates"
+          id="rates"
+          role="group"
+          aria-label="按价格查看预留后净时薪"
+        >
+          <div class="price-row">
+            <span>模拟价格</span><span>预计净额</span><span>净时薪</span>
+          </div>
+        </div>
+        <p id="breakdown"></p>
+        <details>
+          <summary>底线与时薪怎么算</summary>
+          <p>
+            净额 = 价格 ×（1 − 扣费率）− 直接成本。预留后净时薪 = 净额
+            ÷（四类工时之和 + 预留）。达标按未舍入值判断。
+          </p>
+          <p>
+            报价底线覆盖目标时薪、预留和成本。默认向上取整到元。若整元会超过上限，但精确到分仍能覆盖目标，则向上取到分。
+          </p>
+          <p>
+            整百参考从底线与预算下界中较高的一项向上取整至百元，仅在买方区间可行时展示。只有上限时，只模拟最多能投入的时间。
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>SoloRadar · 离线单文件 · 不连接工作台</footer>
+    <script>
+      "use strict";
+      let english =
+        (new URLSearchParams(location.search).get("lang") ||
+          document.documentElement.dataset.start) === "en";
+      const word = (zh, en) => (english ? en : zh);
+      // Capture only built-in copy before handling input. No user value is translated or stored.
+      const labels = {
+        离线试算: "Offline estimate",
+        四价示例: "Example",
+        清空: "Clear",
+        随身报价: "Quick estimate",
+        含预留报价底线: "Minimum with buffer",
+        填写工时和费用后计算: "Enter your hours and costs first",
+        目标达成率: "of target",
+        当前模拟价待填写: "Enter a price",
+        预留后净时薪: "Net rate with buffer",
+        工时余量: "Time left",
+        含预留底线: "Minimum",
+        预留后时薪: "Net/h",
+        整单预算: "Project budget",
+        人民币: "CNY",
+        定额: "Fixed",
+        区间: "Range",
+        上限: "Cap",
+        下限: "Floor",
+        未知: "Unknown",
+        预算下界: "Low end",
+        预算上限: "High end",
+        上限不含该金额: "Exclude this exact cap",
+        个人拟价: "Your price",
+        可留空: "Optional",
+        工时分配: "Time",
+        "按小时填，0.5 即 30 分钟": "Hours · 0.5 means 30 min",
+        制作: "Production",
+        返工: "Rework",
+        沟通验收: "Client review",
+        项目获客: "Acquisition",
+        额外预留: "Buffer",
+        含预留共计: "Total incl. buffer",
+        收益假设: "Rate & costs",
+        按实际情况调整: "Adjust as needed",
+        目标净时薪: "Target net rate",
+        "元 / 小时": "CNY/h",
+        扣费率: "Fee",
+        直接成本: "Direct costs",
+        元: "CNY",
+        填入常用假设: "Use common assumptions",
+        "仅在浏览器内计算，不保存、不联网。所有金额均为试算，不代表报价已发出或已收款。":
+          "Calculated in this tab only. No storage or network. Values are estimates. No quote is sent or payment recorded.",
+        价格对照: "Price options",
+        "含预留 · 元 / 小时": "Incl. buffer · CNY/h",
+        "点击价格行查看测算，不会改写拟价。":
+          "Choose a row to compare. Your price stays as entered.",
+        模拟价格: "Price",
+        预计净额: "Net",
+        净时薪: "Net/hour",
+        底线与时薪怎么算: "How the minimum and net rate work",
+        "净额 = 价格 ×（1 − 扣费率）− 直接成本。预留后净时薪 = 净额 ÷（四类工时之和 + 预留）。达标按未舍入值判断。":
+          "Net = price × (1 − fee rate) − direct costs. Divide by all four time categories plus the buffer. Targets use unrounded figures.",
+        "报价底线覆盖目标时薪、预留和成本。默认向上取整到元。若整元会超过上限，但精确到分仍能覆盖目标，则向上取到分。":
+          "The minimum covers your target, buffer and costs. It rounds up to whole yuan, or to cents when a whole yuan would exceed the cap and cents can still meet your target.",
+        "整百参考从底线与预算下界中较高的一项向上取整至百元，仅在买方区间可行时展示。只有上限时，只模拟最多能投入的时间。":
+          "The rounded option takes the higher of the minimum and the budget floor up to the next hundred, if feasible. A cap alone shows available time. Confirm the price with your client.",
+        "SoloRadar · 离线单文件 · 不连接工作台":
+          "SoloRadar · Standalone offline file · No connection to your workspace",
+        预留后时薪与目标之比: "Buffered rate as a share of target",
+        买方预算类型: "Budget type",
+        填写后优先按拟价试算: "Used first when entered",
+        按价格查看预留后净时薪: "Compare net rates including buffer",
+      };
+      const changes = [];
+      const walker = document.createTreeWalker(
+        document.body,
+        NodeFilter.SHOW_TEXT,
+      );
+      for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+        if (node.parentNode.closest("script,style,noscript")) continue;
+        const original = node.nodeValue,
+          key = original.trim().replace(/\s+/g, " ");
+        if (Object.hasOwn(labels, key))
+          changes.push(
+            () =>
+              (node.nodeValue = word(
+                original,
+                original.replace(original.trim(), labels[key]),
+              )),
+          );
+      }
+      for (const el of document.querySelectorAll(
+        "[aria-label],[placeholder]",
+      )) {
+        for (const attr of ["aria-label", "placeholder"]) {
+          const key = el.getAttribute(attr);
+          if (Object.hasOwn(labels, key))
+            changes.push(() => el.setAttribute(attr, word(key, labels[key])));
+        }
+      }
+      function applyLanguage() {
+        document.documentElement.lang = word("zh-CN", "en");
+        document.title = word(
+          "SoloRadar · 随身报价",
+          "SoloRadar · Quick estimate",
+        );
+        const b = document.getElementById("language");
+        b.textContent = word("EN", "中文");
+        b.lang = word("en", "zh-CN");
+        b.setAttribute("aria-label", word("切换为英文", "Switch to Chinese"));
+        for (const apply of changes) apply();
+      }
+
+      const get = (id) => document.getElementById(id),
+        show = (id, v) => {
+          get(id).textContent = v;
+        };
+      const cents = (n) => {
+        if (n === null) return "—";
+        const abs = n < 0n ? -n : n;
+        return (
+          (n < 0n ? "−" : "") +
+          "¥" +
+          (abs / 100n).toLocaleString("zh-CN") +
+          (abs % 100n ? "." + String(abs % 100n).padStart(2, "0") : "")
+        );
+      };
+      const ceil = (a, b) => (a + b - 1n) / b;
+      const round = (a, b) => (a < 0n ? -round(-a, b) : (a + b / 2n) / b);
+      const max = (a, b) => (a > b ? a : b);
+      const time = (seconds) => {
+        if (!seconds) return word("0分", "0m");
+        const h = seconds / 3600n,
+          m = (seconds % 3600n) / 60n,
+          s = seconds % 60n;
+        return (
+          (h ? h + word("时", "h ") : "") +
+          (m ? m + word("分", "m ") : "") +
+          (s ? s + word("秒", "s") : "")
+        ).trim();
+      };
+      function fieldSpec() {
+        return {
+          low: [word("预算下界", "Budget floor"), 1, 1000000000],
+          high: [word("预算上限", "Budget cap"), 1, 1000000000],
+          quote: [word("个人拟价", "Your price"), 1, 1000000000],
+          production: [word("制作工时", "Production"), 1, 1000000],
+          rework: [word("返工工时", "Rework"), 0, 1000000],
+          meeting: [word("沟通工时", "Client review"), 0, 1000000],
+          acquisition: [word("获客工时", "Acquisition"), 0, 1000000],
+          reserve: [word("预留工时", "Buffer"), 0, 100000],
+          target: [word("目标时薪", "Target rate"), 100, 10000000],
+          fee: [word("扣费率", "Fee"), 0, 9999],
+          cost: [word("直接成本", "Direct costs"), 0, 1000000000],
+        };
+      }
+      let fields = fieldSpec();
+      const assumptions = {
+        target: 200,
+        fee: 10,
+        cost: 0,
+        reserve: 1,
+        meeting: 0.5,
+        acquisition: 0.5,
+        rework: 0,
+      };
+      const example = {
+        ...assumptions,
+        low: 2000,
+        high: 2600,
+        cost: 20,
+        production: 7,
+        rework: 0.75,
+      };
+      let mode = "range",
+        exampleMode = false,
+        exampleValues = false,
+        focusKey = "";
+      const toggle = (next) => {
+        mode = next;
+        for (const b of document.querySelectorAll("[data-mode]"))
+          b.setAttribute("aria-pressed", String(b.dataset.mode === next));
+        get("lowRow").hidden = next === "unknown" || next === "cap";
+        get("highRow").hidden = next !== "range" && next !== "cap";
+        get("strictRow").hidden = next !== "cap";
+        get("lowRow").classList.toggle("full", next !== "range");
+        get("highRow").classList.toggle("full", next === "cap");
+        fields.low[0] =
+          next === "fixed"
+            ? word("整单定额", "Fixed price")
+            : word("预算下界", "Budget floor");
+        show("lowLabel", fields.low[0]);
+      };
+      function parse(raw) {
+        const s = raw.normalize("NFKC").trim();
+        if (!/^(?:\d+(?:\.\d{1,2})?|\.\d{1,2})$/.test(s)) return null;
+        const [a, b = ""] = s.split(".");
+        return BigInt(a || 0) * 100n + BigInt(b.padEnd(2, "0"));
+      }
+      function read() {
+        const values = {},
+          missing = [],
+          bad = [];
+        function invalid(k, err) {
+          get(k).setAttribute("aria-invalid", "true");
+          get(k).setAttribute("aria-describedby", "status");
+          bad.push(err);
+        }
+        for (const [k, [label, min, maxValue]] of Object.entries(fields)) {
+          const el = get(k),
+            raw = el.value.trim();
+          el.removeAttribute("aria-invalid");
+          el.removeAttribute("aria-describedby");
+          if (el.parentElement.hidden || (!raw && k === "quote")) continue;
+          if (!raw) {
+            missing.push(label);
+            continue;
+          }
+          const n = parse(raw);
+          if (n === null || n < BigInt(min) || n > BigInt(maxValue)) {
+            invalid(
+              k,
+              label +
+                word("需在 ", " must be ") +
+                min / 100 +
+                word(" 至 ", " to ") +
+                maxValue / 100 +
+                word(" 之间，最多两位小数。", " with up to two decimals."),
+            );
+            continue;
+          }
+          values[k] = n;
+        }
+        if (mode === "fixed") values.high = values.low;
+        if (values.high && !get("strictRow").hidden && get("strict").checked)
+          values.high -= 1n;
+        if (values.high === 0n)
+          invalid(
+            "high",
+            word(
+              "不含上限时，最高可用价格需至少为 0.01 元。",
+              "The highest price below the cap must be at least CNY 0.01.",
+            ),
+          );
+        else if (values.low && values.high && values.low > values.high)
+          invalid(
+            "high",
+            word(
+              "预算上界不能低于下界。请核对金额和是否包含上限。",
+              "Check both bounds. The usable cap cannot be below the floor.",
+            ),
+          );
+        if (bad.length) return { error: bad[0], tone: "bad" };
+        if (missing.length)
+          return {
+            error:
+              word("还需填写", "Still needed · ") +
+              missing.slice(0, 2).join(word("、", ", ")) +
+              (missing.length > 2
+                ? word("等 ", " · ") +
+                  missing.length +
+                  word(" 项", " fields in total")
+                : "") +
+              word("。", ". "),
+            tone: "warn",
+          };
+        return { values };
+      }
+      // Hours use hundredths. Currency inputs use cents, fees use basis points.
+      // Keep net in millionths of a yuan until each display value is rounded.
+      function calculate(a) {
+        const hours = a.production + a.rework + a.meeting + a.acquisition,
+          total = hours + a.reserve;
+        const keep = 10000n - a.fee,
+          cap = a.high,
+          target = a.target;
+        const over = (value) => cap != null && value > cap;
+        function floor(h) {
+          const needs = target * h * 100n + a.cost * 10000n;
+          const whole = ceil(needs, 100n * keep) * 100n;
+          const exact = ceil(needs, keep);
+          return over(whole) && !over(exact) ? exact : whole;
+        }
+        const minimum = floor(hours),
+          threshold = floor(total);
+        const rounded = a.low
+          ? ceil(max(a.low, threshold), 10000n) * 10000n
+          : null;
+        const scale = target * 10000n;
+        const rows = [];
+        function add(key, label, price) {
+          if (!price) return;
+          const net = price * keep - a.cost * 10000n;
+          const capacity = max(0n, net);
+          const balance = capacity * 3600n - total * 36n * scale;
+          const below = a.low != null && price < a.low;
+          rows.push({
+            key,
+            label,
+            price,
+            fee: round(price * a.fee, 10000n),
+            net: round(net, 10000n),
+            hourly: round(net, hours * 100n),
+            safe: round(net, total * 100n),
+            robust: net >= target * total * 100n,
+            ratio:
+              net < target * total * 100n
+                ? (max(0n, net) * 1000n) / (target * total * 100n)
+                : round(net * 1000n, target * total * 100n),
+            minutes: (capacity * 60n) / scale,
+            available: max(
+              0n,
+              ((capacity - target * a.reserve * 100n) * 60n) / scale,
+            ),
+            balance,
+            remaining: max(0n, balance) / (scale * 60n),
+            gap: ceil(max(0n, -balance), scale * 60n),
+            over: over(price),
+            below,
+          });
+        }
+        add(
+          "budget",
+          mode === "fixed"
+            ? word("整单定额", "Fixed price")
+            : word("预算下界", "Budget floor"),
+          a.low,
+        );
+        add("floor", word("含预留底线", "Buffered minimum"), threshold);
+        if (rounded && !over(rounded) && rounded <= 1000000000n)
+          add("rounded", word("整百参考", "Rounded price"), rounded);
+        if (cap !== a.low)
+          add(
+            "cap",
+            mode === "cap"
+              ? word("预算上限", "Budget cap")
+              : word("预算上界", "High end"),
+            cap,
+          );
+        add("quote", word("个人拟价", "Your price"), a.quote);
+        const chosen = rows.find(
+          (x) =>
+            x.key ===
+            (focusKey || (a.quote ? "quote" : a.low ? "budget" : "cap")),
+        );
+        return {
+          minimum,
+          threshold,
+          rows,
+          chosen,
+          over: over(threshold),
+          hours,
+          total,
+        };
+      }
+      const rowButtons = {};
+      for (const key of ["budget", "floor", "rounded", "cap", "quote"]) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "price-row";
+        b.dataset.key = key;
+        b.innerHTML =
+          "<span><small></small><span></span></span><span></span><strong></strong>";
+        b.addEventListener("click", () => {
+          focusKey = key;
+          render();
+        });
+        get("rates").append(b);
+        rowButtons[key] = b;
+      }
+      function compare(rows, current) {
+        for (const el of Object.values(rowButtons))
+          el.hidden = !rows.some((r) => r.key === el.dataset.key);
+        for (const r of rows) {
+          const el = rowButtons[r.key];
+          el.setAttribute("aria-pressed", String(r.key === current?.key));
+          el.dataset.alert = String(r.over || !r.robust);
+          el.children[0].children[0].textContent = r.label;
+          el.children[0].children[1].textContent = cents(r.price);
+          el.children[1].textContent = cents(r.net);
+          el.children[2].textContent = cents(r.safe);
+          el.setAttribute(
+            "aria-label",
+            r.label +
+              " " +
+              cents(r.price) +
+              word("，预计净额 ", ", estimated net ") +
+              cents(r.net) +
+              word("，预留后净时薪 ", ", net rate with buffer ") +
+              cents(r.safe) +
+              (r.over
+                ? word("，超上限", ", over cap")
+                : !r.robust
+                  ? word("，低于目标", ", below target")
+                  : ""),
+          );
+        }
+      }
+      function signal(message, tone) {
+        get("status").dataset.tone = tone;
+        show("short-message", tone === "bad" || tone === "warn" ? message : "");
+        if (get("status").textContent !== message) show("status", message);
+      }
+      function risk(a, c, r) {
+        const warnings = [];
+        if (a.high && a.quote > a.high)
+          warnings.push(
+            word("个人拟价超出预算上限", "Your price exceeds the cap"),
+          );
+        if (c.over)
+          warnings.push(
+            word(
+              "上限不足以覆盖含预留底线",
+              "The cap is below your buffered minimum",
+            ),
+          );
+        if (a.high && r.over && !c.over && r.key !== "quote")
+          warnings.push(
+            word("所选价格超过上限", "Selected price exceeds the cap"),
+          );
+        if (!r.robust)
+          warnings.push(
+            word("预留后低于目标 ", "Net rate with buffer falls below ") +
+              cents(a.target) +
+              word("/时", "/h"),
+          );
+        if (a.low && a.quote && a.quote < a.low)
+          warnings.push(
+            word("拟价低于预算下界", "Your price is below the budget floor"),
+          );
+        const limit =
+          mode === "cap"
+            ? word(
+                "上限只用于测算，需确认成交价。",
+                "The cap is a planning limit. Confirm the actual price.",
+              )
+            : mode === "unknown"
+              ? word(
+                  "买方预算未知，仅供试算。",
+                  "Client budget unknown. Estimate only.",
+                )
+              : r.key === "cap"
+                ? word(
+                    "按上界试算，仍需确认整单价格。",
+                    "Using the high end. Confirm the project total.",
+                  )
+                : "";
+        if (warnings.length)
+          return signal(
+            warnings.join(word("，", ". ")) + word("。", ". ") + limit,
+            "bad",
+          );
+        if (limit) return signal(limit, "warn");
+        if (r.below)
+          return signal(
+            word(
+              "此价格低于预算下界，仅用于核算所需成本。",
+              "Below the budget floor. Use this amount to check costs only.",
+            ),
+            "warn",
+          );
+        if (r.key === "floor" || r.key === "rounded")
+          return signal(
+            word(
+              "该参考价可覆盖预留，实际价格由你与买方商定。",
+              "This option covers the buffer. Agree on the actual price with your client.",
+            ),
+            "info",
+          );
+        signal(
+          word("按", "") +
+            r.label +
+            word(
+              "试算可覆盖预留，仍需与买方确认范围。",
+              " covers your buffer. Confirm the scope with your client.",
+            ),
+          "good",
+        );
+      }
+      function draw(r, valid) {
+        const ratio = r?.ratio;
+        const text =
+          r == null
+            ? "—"
+            : ratio > 9999n
+              ? "999%+"
+              : String(Number(ratio) / 10) + "%";
+        show("percent", text);
+        get("arc").setAttribute(
+          "stroke-dasharray",
+          (ratio === undefined ? 0 : ratio > 1000n ? 100 : Number(ratio) / 10) +
+            " 100",
+        );
+        get("arc").setAttribute(
+          "stroke",
+          !r?.robust
+            ? "#ffb598"
+            : mode === "unknown" || mode === "cap" || r.over
+              ? "#fdd48d"
+              : "#d0ffbc",
+        );
+        get("ring").setAttribute(
+          "aria-label",
+          word("目标净时薪达成率 ", "Target rate reached · ") + text,
+        );
+        show("rate", r ? cents(r.safe) : "—");
+        show("short-rate", get("rate").textContent);
+        show(
+          "space-label",
+          r?.gap
+            ? word("工时缺口", "Time shortfall")
+            : word("工时余量", "Time left"),
+        );
+        show(
+          "space",
+          !r
+            ? "—"
+            : r.gap
+              ? time(r.gap * 60n)
+              : r.balance > 0n && !r.remaining
+                ? word("不足 1 分", "<1 min")
+                : time(r.remaining * 60n),
+        );
+        show(
+          "basis",
+          r
+            ? r.label +
+                " " +
+                cents(r.price) +
+                word(" · 常规净时薪 ", " · Before buffer ") +
+                cents(r.hourly)
+            : valid
+              ? word("预算未知 · 尚未填写个人拟价", "No budget or price yet")
+              : word("填写后自动计算", "Enter details to calculate"),
+        );
+      }
+      function render() {
+        const { values: a, error, tone } = read();
+        show(
+          "label",
+          exampleMode
+            ? word("门店对账 · 示例", "Reconciliation · Demo")
+            : exampleValues
+              ? word("示例已修改", "Edited example")
+              : word("离线试算", "Offline estimate"),
+        );
+        if (error) {
+          for (const k of ["total", "floor", "short-floor", "minimum"])
+            show(k, "—");
+          signal(error, tone);
+          get("compare").querySelector(".hint").hidden = true;
+          draw(null, false);
+          compare([], null);
+          get("rates").hidden = true;
+          show(
+            "breakdown",
+            word(
+              "数据不完整，暂不显示金额。",
+              "Complete the inputs to see the figures.",
+            ),
+          );
+          return;
+        }
+        const c = calculate(a),
+          r = c.chosen;
+        show("total", time(c.total * 36n));
+        show("floor", cents(c.threshold));
+        show("short-floor", cents(c.threshold));
+        show("minimum", word("未含预留 ", "Before buffer ") + cents(c.minimum));
+        draw(r, true);
+        get("rates").hidden = !r;
+        compare(r ? c.rows : [], r);
+        get("compare").querySelector(".hint").hidden = !r;
+        if (!r) {
+          signal(
+            word(
+              "买方预算未知。可先看底线，填写个人拟价后再试算时薪。",
+              "Budget unknown. Check your minimum, then enter a price to estimate your hourly rate.",
+            ),
+            "warn",
+          );
+          show(
+            "breakdown",
+            word(
+              "仅展示含预留底线，尚无买方金额。",
+              "Minimum with buffer only. No price to compare.",
+            ),
+          );
+          return;
+        }
+        risk(a, c, r);
+        show(
+          "breakdown",
+          r.label +
+            word("扣费 ", " · Fee ") +
+            cents(r.fee) +
+            word("，成本 ", ", costs ") +
+            cents(a.cost) +
+            word("。按目标时薪最多可投入 ", ". Maximum time at target ") +
+            time(r.minutes * 60n) +
+            word("，扣除预留后可安排 ", ", available after buffer ") +
+            time(r.available * 60n) +
+            word("。", ". "),
+        );
+      }
+      function fill(data, force) {
+        for (const [k, v] of Object.entries(data))
+          if (force || !get(k).value) get(k).value = String(v);
+      }
+      function reset(sample) {
+        for (const key of Object.keys(fields)) get(key).value = "";
+        get("strict").checked = false;
+        focusKey = "";
+        exampleMode = sample;
+        exampleValues = sample;
+        get("reset-assumptions").hidden = sample;
+        toggle(sample ? "range" : "unknown");
+        if (sample) fill(example, true);
+        render();
+      }
+      get("editor").addEventListener("submit", (e) => e.preventDefault());
+      get("editor").addEventListener("input", () => {
+        exampleMode = false;
+        focusKey = "";
+        render();
+      });
+      for (const b of document.querySelectorAll("[data-mode]"))
+        b.addEventListener("click", () => {
+          if (mode === b.dataset.mode) return;
+          if (b.dataset.mode !== "cap") get("strict").checked = false;
+          exampleMode = false;
+          focusKey = "";
+          toggle(b.dataset.mode);
+          render();
+        });
+      get("clear").addEventListener("click", () => reset(false));
+      get("demo").addEventListener("click", () => {
+        if (
+          !exampleMode &&
+          Object.keys(fields).some((k) => get(k).value) &&
+          !confirm(
+            word(
+              "示例将替换本页输入。确定载入四价示例？",
+              "Load the four-price example and replace all your inputs?",
+            ),
+          )
+        )
+          return;
+        reset(true);
+      });
+      get("reset-assumptions").addEventListener("click", () => {
+        fill(assumptions, false);
+        get("reset-assumptions").hidden = true;
+        focusKey = "";
+        render();
+      });
+      get("language").addEventListener("click", () => {
+        english = !english;
+        applyLanguage();
+        fields = fieldSpec();
+        toggle(mode);
+        render();
+        // File URLs may not allow history updates. The calculator remains usable.
+        try {
+          history.replaceState(null, "", english ? "?lang=en" : "?lang=zh");
+        } catch {}
+      });
+      applyLanguage();
+      reset(true);
+      get("before-input").remove();
+      delete document.body.dataset.opening;
+      if ("IntersectionObserver" in window)
+        new IntersectionObserver((entries) => {
+          get("mini").hidden = entries[0].boundingClientRect.bottom > 0;
+        }).observe(get("summary"));
+    </script>
+  </body>
+</html>

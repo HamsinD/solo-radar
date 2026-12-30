@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "SoloRadar · Save a lead"
+  },
+  "description": {
+    "message": "Save selected text, a title and a clean link to your local SoloRadar workspace only when you click."
+  },
+  "title": {
+    "message": "Save this page to SoloRadar"
+  }
+}

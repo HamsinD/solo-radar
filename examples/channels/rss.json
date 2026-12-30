@@ -1,0 +1,7 @@
+{
+  "kind": "solo-radar-channel",
+  "version": 1,
+  "format": "rss",
+  "url": "https://eleduck.com/feed/latest.xml",
+  "fields": {}
+}

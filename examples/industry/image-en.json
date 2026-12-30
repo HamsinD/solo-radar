@@ -1,0 +1,40 @@
+{
+  "kind": "solo-radar",
+  "version": 1,
+  "services": [
+    {
+      "name": "Product images requests",
+      "words": [
+        "product photos",
+        "image resize",
+        "background removal"
+      ],
+      "support": [
+        "batch",
+        "retouch"
+      ],
+      "production": 4,
+      "rework": 1,
+      "cost": 35,
+      "priority": 8
+    }
+  ],
+  "plans": [
+    {
+      "name": "Product images briefs",
+      "include": [
+        "product photos",
+        "image resize",
+        "background removal"
+      ],
+      "exclude": [
+        "job",
+        "employment",
+        "closed"
+      ],
+      "hours": 72,
+      "mode": "any",
+      "language": "en"
+    }
+  ]
+}

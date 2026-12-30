@@ -1,0 +1,92 @@
+.intake-review,
+#privacy-review {
+  display: grid;
+  gap: var(--space-2);
+  overflow-wrap: anywhere;
+}
+.intake-review {
+  background: var(--ground);
+  margin-block: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--r-md);
+}
+.intake-review .bar {
+  margin: 0;
+  flex-wrap: wrap;
+}
+.intake-review .bar b {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.intake-review .bar b svg {
+  color: var(--accent);
+}
+.intake-review #intake-title {
+  flex: 1 1 10em;
+  font-size: var(--fs-section);
+}
+.intake-review details {
+  min-width: 0;
+}
+.intake-review summary {
+  font-size: var(--fs-label);
+  color: var(--sub);
+  line-height: 1.5;
+}
+.intake-review details p {
+  white-space: pre-wrap;
+  padding: var(--space-3);
+  background: var(--surface);
+  font-size: var(--fs-label);
+  max-height: 30vh;
+  overflow: auto;
+  margin: 0;
+}
+.intake-review mark {
+  white-space: nowrap;
+  color: var(--warn);
+  background: var(--warn-bg);
+}
+.privacy-rows {
+  overflow: auto;
+  max-height: 46vh;
+  min-width: 0;
+}
+.privacy-rows > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+  border-block-start: 1px solid var(--line);
+  font-size: var(--fs-label);
+}
+.privacy-rows > div > div {
+  flex: 1 1 12em;
+}
+.privacy-rows > div p {
+  margin: var(--space-1) 0;
+}
+.intake-review button,
+#privacy-review button,
+.intake-review summary {
+  min-height: 44px;
+}
+.intake-review summary {
+  padding-block: var(--space-3);
+}
+.intake-failure {
+  display: flex;
+  align-items: start;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  margin-block: var(--space-3);
+  border-radius: var(--r-md);
+  color: var(--warn);
+  background: var(--warn-bg);
+  font-size: var(--fs-label);
+}
+.intake-failure svg {
+  flex-shrink: 0;
+}

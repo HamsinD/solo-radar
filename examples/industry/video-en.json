@@ -1,0 +1,40 @@
+{
+  "kind": "solo-radar",
+  "version": 1,
+  "services": [
+    {
+      "name": "Video editing requests",
+      "words": [
+        "video editing",
+        "short clips",
+        "reels"
+      ],
+      "support": [
+        "captions",
+        "footage"
+      ],
+      "production": 6,
+      "rework": 1.5,
+      "cost": 40,
+      "priority": 8
+    }
+  ],
+  "plans": [
+    {
+      "name": "Video editing briefs",
+      "include": [
+        "video editing",
+        "short clips",
+        "reels"
+      ],
+      "exclude": [
+        "job",
+        "employment",
+        "closed"
+      ],
+      "hours": 72,
+      "mode": "any",
+      "language": "en"
+    }
+  ]
+}

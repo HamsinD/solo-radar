@@ -1,0 +1,21 @@
+{
+  "v": 0,
+  "target": 200,
+  "fee": 10,
+  "reserve": 1,
+  "meeting": 0.5,
+  "acquisition": 0.5,
+  "auto": true,
+  "skills": {
+    "sheets": {
+      "tools": "Python，Excel",
+      "sample": "",
+      "status": "可尝试"
+    },
+    "report": {
+      "tools": "数据图表工具",
+      "sample": "",
+      "status": "可尝试"
+    }
+  }
+}

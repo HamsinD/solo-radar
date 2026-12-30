@@ -1,0 +1,143 @@
+/* A language choice never changes pricing or the reporting time zone. */
+#header .language {
+  padding-inline: 8px;
+  font-variant-numeric: normal;
+  white-space: nowrap;
+  color: var(--accent);
+}
+:lang(en) :is(button, label, .meta, .tag, .note) {
+  letter-spacing: normal;
+}
+html[lang="en"] body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+html[lang="en"] .tabs button {
+  white-space: nowrap;
+}
+html[lang="en"] .lane-status {
+  white-space: nowrap;
+}
+html[lang="en"] :is(.page, .workspace, dialog) {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+html[lang="en"] .credit-sample {
+  margin-inline-start: 4px;
+}
+html[lang="en"] kbd {
+  letter-spacing: initial;
+}
+html[lang="en"] .unit-context {
+  font-size: 12px;
+  color: var(--sub);
+  white-space: nowrap;
+}
+@media (max-width: 800px) {
+  #header .language {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  #header .wrap .language {
+    border: 0;
+    background: transparent;
+  }
+  #header .wrap .language:focus-visible {
+    outline-offset: -2px;
+  }
+}
+@media (min-width: 801px) and (max-width: 1100px) {
+  .wrap nav svg,
+  .wrap [data-act="add"] kbd {
+    display: none;
+  }
+  .wrap .row {
+    gap: 4px;
+  }
+  .wrap nav {
+    gap: 4px;
+  }
+}
+@media (max-width: 366px) {
+  #header .wrap {
+    padding-inline: 4px;
+  }
+  #header .logo {
+    font-size: 14px;
+    gap: 2px;
+  }
+  #header .logo img {
+    width: 19px;
+    height: 19px;
+  }
+}
+html[lang="en"] #detail .benchmark .delta {
+  position: static;
+  white-space: normal;
+}
+html[lang="en"] #detail .benchmark .lead-metrics {
+  grid-template-columns: 1.16fr 1.1fr 0.84fr;
+  gap: 8px;
+}
+html[lang="en"] .lead-metrics small {
+  text-wrap: balance;
+}
+html[lang="en"] #detail .project-context {
+  flex-wrap: wrap;
+}
+html[lang="en"] #detail .project-context .source-meta {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+html[lang="en"] #detail .project-context .fast {
+  margin-left: auto;
+}
+html[lang="en"] .project-context .tag {
+  white-space: normal;
+}
+@media (max-width: 800px) {
+  html[lang="en"] .lead-metrics > div > small:first-child {
+    min-height: 2.8em;
+    line-height: 1.4;
+    display: flex;
+    align-items: flex-end;
+  }
+  html[lang="en"] .lead-metrics > div:last-child > small:first-child {
+    justify-content: flex-end;
+  }
+  html[lang="en"] #detail .project-context .fast {
+    flex-shrink: 0;
+  }
+}
+@media (max-width: 550px) {
+  html[lang="en"] #detail .project-context .tag {
+    max-width: 104px;
+    padding: 4px 6px;
+    line-height: 1.25;
+    text-align: center;
+  }
+  html[lang="en"] #detail .project-context .project-stage {
+    max-width: 74px;
+    white-space: normal;
+  }
+  html[lang="en"] #detail .benchmark .lead-metrics strong {
+    font-size: clamp(16px, 4.75vw, 22px);
+  }
+  html[lang="en"] .lead-metrics small.delta {
+    line-height: 1.35;
+  }
+  html[lang="en"] #detail .benchmark .money-head {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 369px) {
+  html[lang="en"] #detail .heading .project-context .tag {
+    max-width: 72px;
+    font-size: 12px;
+  }
+  html[lang="en"] #detail .heading .project-context .project-stage {
+    max-width: 48px;
+  }
+  html[lang="en"] #detail .heading button[data-act="back"] {
+    min-width: 44px;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "v": 0,
+  "value": {
+    "kind": "json",
+    "name": "合成项目列表",
+    "url": "https://jobs.example.test/api/briefs",
+    "postHost": "work.example.test",
+    "fields": {
+      "items": "data.jobs",
+      "title": "headline",
+      "text": "body",
+      "url": "link",
+      "published": "published_at",
+      "region": "location",
+      "language": "lang",
+      "budget": "total_cny"
+    }
+  },
+  "sample": "{\"data\":{\"jobs\":[{\"headline\":\"有偿找人合并 Excel 订单\",\"body\":\"线上交付，每周对账\",\"link\":\"/jobs/sample-45\",\"published_at\":\"2026-01-01T09:00:00+08:00\",\"location\":\"远程\",\"lang\":\"zh-CN\",\"total_cny\":1800}]}}"
+}

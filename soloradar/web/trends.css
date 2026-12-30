@@ -1,0 +1,572 @@
+.trend-panel .trend-heading,
+.daily-net figcaption,
+.daily-axis,
+.trend-panel .trend-follow {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-4);
+  align-items: center;
+  flex-wrap: wrap;
+}
+.trend-panel .trend-heading h2,
+.trend-panel dl,
+.trend-panel dd,
+.trend-panel figure,
+.trend-panel ul {
+  margin: 0;
+}
+.trend-panel small,
+.daily-net figcaption,
+.daily-axis {
+  color: var(--sub);
+  font-size: var(--fs-sm);
+}
+.trend-panel .trend-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: var(--space-5) 0 var(--space-4);
+}
+.trend-stats dt {
+  font-size: var(--fs-label);
+  color: var(--sub);
+}
+.trend-stats dd small {
+  display: block;
+  font-weight: 400;
+}
+.trend-stats dd {
+  font-size: clamp(var(--fs-module), 2.4vw, var(--fs-title));
+  line-height: 1.5;
+  font-weight: 700;
+}
+.trend-panel .trend-body,
+.trend-panel .trend-groups {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--space-6);
+}
+.trend-panel .trend-body {
+  border-block: 1px solid var(--line);
+  padding: var(--space-4) 0;
+}
+.trend-panel .trend-read {
+  border-radius: var(--r-md);
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface);
+}
+.trend-read strong {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-label);
+}
+.trend-read strong svg {
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.trend-panel .trend-read p {
+  margin: var(--space-1) 0;
+  color: var(--ink);
+}
+.trend-panel .daily-net {
+  align-self: center;
+}
+.daily-net svg {
+  display: block;
+  width: 100%;
+  height: 88px;
+}
+.trend-panel .trend-follow {
+  margin-top: var(--space-3);
+}
+.trend-panel .trend-follow button {
+  padding: 0 var(--space-1);
+  min-height: 44px;
+}
+.trend-panel .trend-groups h3,
+.trend-panel #trend-details h3 {
+  margin-top: var(--space-4);
+}
+.trend-panel ul {
+  padding: 0;
+  list-style: none;
+}
+.trend-panel li {
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-label);
+}
+.trend-panel li small {
+  display: block;
+}
+.trend-groups li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-1);
+}
+.trend-groups li > div:nth-child(2) {
+  text-align: right;
+}
+.trend-groups li > small {
+  grid-column: 1/-1;
+}
+.trend-days {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 0 var(--space-4);
+}
+@media (max-width: 800px) {
+  .trend-panel .trend-body,
+  .trend-panel .trend-groups {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+  .trend-panel .trend-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+  .trend-panel .trend-read {
+    padding: var(--space-3);
+  }
+  .trend-panel .trend-follow button {
+    margin-left: auto;
+  }
+}
+@media (max-width: 360px) {
+  .trend-panel .trend-stats {
+    gap: var(--space-2);
+  }
+  .trend-panel .trend-stats dd {
+    font-size: var(--fs-section);
+  }
+  .trend-panel .trend-stats small {
+    font-size: var(--fs-tag);
+  }
+  .trend-panel .daily-net figcaption {
+    font-size: var(--fs-tag);
+  }
+}
+.trend-panel,
+.claim-list {
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.trend-panel .trend-switches,
+.trend-switches [role="group"],
+.claims-nav,
+.claim-head,
+.trend-only,
+.trend-day-amount {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+.trend-switches [role="group"] {
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border-radius: var(--r-md);
+  background: var(--surface);
+}
+.trend-panel button,
+.claim-list button,
+.trend-return,
+.trend-panel .trend-only {
+  min-height: 44px;
+  touch-action: manipulation;
+}
+.trend-switches [role="group"] button {
+  background: transparent;
+  border: 0;
+  padding-inline: var(--space-3);
+  font-size: var(--fs-label);
+}
+.trend-switches button:is([aria-pressed="true"], :hover) {
+  background: var(--paper);
+  color: var(--accent);
+}
+.trend-alert:empty {
+  margin: 0;
+}
+.trend-panel .trend-alert:not(:empty),
+.credit-status:not(:empty) {
+  font-size: var(--fs-sm);
+  color: var(--sub);
+}
+.trend-empty {
+  padding-block: var(--space-5);
+}
+.trend-panel .trend-body {
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+}
+.trend-panel .trend-read {
+  display: grid;
+  gap: var(--space-2);
+  align-content: center;
+  padding: var(--space-4);
+}
+.trend-read p {
+  line-height: 1.65;
+}
+.trend-panel .trend-only {
+  cursor: pointer;
+  color: var(--ink);
+  margin: 0;
+  font-size: var(--fs-sm);
+  flex-direction: row;
+}
+.trend-only input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+  margin: 0;
+}
+.daily-net figcaption strong {
+  color: var(--ink);
+  font-size: var(--fs-label);
+}
+.trend-slider {
+  cursor: crosshair;
+  border-radius: var(--r-sm);
+  touch-action: manipulation;
+}
+.trend-slider:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.trend-slider svg {
+  height: 100px;
+  pointer-events: none;
+}
+.daily-net .trend-full svg {
+  height: 12px;
+}
+.trend-full {
+  text-align: center;
+}
+.trend-scrub {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-3) 0 var(--space-2);
+}
+.trend-scrub button[data-step] {
+  font-size: var(--fs-module);
+  width: 44px;
+  padding: 0;
+}
+.trend-scrub button[aria-disabled="true"] {
+  color: var(--sub);
+  border-color: var(--line);
+  cursor: default;
+}
+.trend-day-amount {
+  justify-content: center;
+}
+.trend-scrub button[data-trend-focus] {
+  display: block;
+  text-align: center;
+  padding: var(--space-2);
+  border: 1px solid transparent;
+  background: var(--surface);
+  color: var(--ink);
+  line-height: 1.6;
+  white-space: normal;
+}
+.trend-scrub button[data-trend-focus]:hover {
+  border-color: var(--accent);
+}
+.trend-scrub button small {
+  font-weight: 400;
+  display: block;
+}
+.trend-scrub button b {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+.trend-scrub button strong {
+  font-size: var(--fs-section);
+}
+.trend-days button {
+  white-space: normal;
+  padding: var(--space-1) 0;
+  justify-content: start;
+  text-align: left;
+}
+.claim-list {
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+.claim-list .claim-head {
+  justify-content: space-between;
+}
+.claim-list .claim-head h3 {
+  margin: 0;
+  scroll-margin-block: 84px;
+  font-size: var(--fs-section);
+}
+.claim-list .claim-item {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-label);
+}
+.claim-list small {
+  display: block;
+}
+.claims-nav {
+  justify-content: center;
+  margin: var(--space-2) 0;
+}
+@media (max-width: 800px) {
+  .trend-panel .trend-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .claim-list .claim-item {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .claim-item > div:first-child {
+    grid-column: 1 / -1;
+  }
+  .claim-item button {
+    grid-column: 1 / -1;
+    justify-self: end;
+  }
+}
+@media (max-width: 550px) {
+  .trend-switches [role="group"] button {
+    padding-inline: var(--space-2);
+  }
+  .trend-panel .trend-switches {
+    gap: var(--space-1);
+  }
+  .trend-panel .trend-stats {
+    margin-block: var(--space-3);
+  }
+  .trend-panel .trend-read {
+    padding: var(--space-3);
+  }
+  .trend-scrub {
+    gap: var(--space-1);
+  }
+  .trend-scrub button[data-trend-focus] {
+    padding: var(--space-2) var(--space-1);
+  }
+  .trend-day-amount {
+    gap: 0;
+    flex-direction: column;
+  }
+  .trend-panel small {
+    font-size: var(--fs-sm);
+  }
+}
+
+/* Keep adjacent review sections on a single surface. */
+:is(.review-page, .capability-page) .paper {
+  border: 0;
+  border-radius: var(--r-md);
+  padding: var(--space-6);
+}
+.review-page > .paper {
+  margin-bottom: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+}
+.review-page > .trend-panel {
+  border-radius: var(--r-md) var(--r-md) 0 0;
+}
+.review-page > .paper:last-child {
+  border-radius: 0 0 var(--r-md) var(--r-md);
+  border-bottom: 0;
+}
+:is(.review-page, .capability-page) :is(h1, h2, h3, strong, b),
+.review-page :is(.trend-stats, .metrics) dd {
+  font-weight: 600;
+}
+:is(.review-page, .capability-page) .paper h2 {
+  font-size: 18px;
+}
+.review-page .review-title {
+  align-items: center;
+}
+.review-page .review-title .row {
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.review-page .review-title .link {
+  padding-inline: var(--space-2);
+}
+.estimate-finding {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  background: var(--action-paper);
+  padding: var(--space-4) var(--space-5);
+  margin-top: var(--space-4);
+  border-radius: var(--r-action);
+}
+.estimate-finding strong {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-4);
+  margin-top: var(--space-1);
+  font-size: var(--fs-module);
+}
+.estimate-finding strong span {
+  font-size: var(--fs-section);
+  font-weight: 500;
+}
+.estimate-finding p {
+  color: var(--ink);
+  margin: var(--space-1) 0;
+}
+.estimate-finding [data-trend-service] {
+  background: var(--paper);
+  border-color: var(--selected-edge);
+  margin: 0;
+  padding: var(--space-2) var(--space-4);
+}
+.estimate-finding [data-trend-service]:hover {
+  border-color: var(--accent);
+}
+.trend-groups [data-trend-service] {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding-inline: 0;
+  text-align: left;
+  white-space: normal;
+}
+.review-page .trend-panel .trend-read {
+  background: transparent;
+  padding-inline: 0;
+}
+.review-page .trend-panel .trend-body {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.review-page .trend-slider:focus-visible {
+  outline-width: 3px;
+}
+
+/* Capability rows: local sample, latest actual effort and aggregate results
+   are different evidence. Each is labelled on narrow screens, too. */
+.capability-page .matrix .ability {
+  grid-template-columns:
+    minmax(0, 1.3fr) minmax(0, 1.2fr) minmax(0, 1fr)
+    minmax(0, 1.3fr) minmax(0, 1fr);
+  overflow-wrap: anywhere;
+}
+.matrix .ability small,
+.matrix details {
+  font-size: var(--fs-sm);
+  color: var(--sub);
+}
+.matrix .ability details {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+.matrix .ability details p {
+  white-space: pre-wrap;
+}
+.matrix .ability summary,
+.matrix .matrix-note summary {
+  color: var(--accent);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  padding-block: var(--space-2);
+}
+.matrix .matrix-note {
+  border-top: 1px solid var(--line);
+}
+.capability-page .matrix .ability .link {
+  display: flex;
+  flex-wrap: wrap;
+  white-space: normal;
+  width: fit-content;
+  min-height: 38px;
+  margin: 0;
+  justify-content: start;
+  font-weight: 500;
+}
+.matrix .ability [data-act="view-saved"] {
+  color: var(--accent);
+  font-size: var(--fs-body);
+}
+.matrix .ability progress {
+  height: 4px;
+  margin-bottom: var(--space-2);
+}
+.matrix .ability progress::-webkit-progress-value {
+  background: var(--accent);
+}
+.matrix .ability progress::-moz-progress-bar {
+  background: var(--accent);
+}
+@media (max-width: 800px) {
+  :is(.review-page, .capability-page) .paper {
+    padding: var(--space-4);
+  }
+  .capability-page .matrix .ability:not(.labels) {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: var(--space-3);
+    align-items: start;
+  }
+  .capability-page .matrix .ability > div:nth-child(4) {
+    grid-column: 1 / -1;
+  }
+  .capability-page .matrix .ability > div:nth-child(3)::before,
+  .capability-page .matrix .ability > div:nth-child(4)::before {
+    content: none;
+  }
+  .capability-page .matrix .ability div:first-child small {
+    display: block;
+    margin: 0;
+  }
+  .matrix .ability progress {
+    display: inline-block;
+    vertical-align: middle;
+    width: 38%;
+    margin: 0 0 0 var(--space-2);
+  }
+  .matrix .ability > div:last-child {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-size: var(--fs-label);
+  }
+  .estimate-finding {
+    padding: var(--space-3);
+    gap: var(--space-2);
+  }
+  .estimate-finding strong {
+    font-size: 18px;
+  }
+  .estimate-finding [data-trend-service] {
+    min-width: 100%;
+  }
+  .review-page .review-title .row {
+    gap: var(--space-1);
+  }
+  .review-page .review-title .link {
+    padding-inline: var(--space-1);
+  }
+}
+@media (max-width: 800px), (pointer: coarse) {
+  .capability-page .matrix .ability .link,
+  :is(.capability-page, .review-page) :is(button, summary) {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+}

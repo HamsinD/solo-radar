@@ -1,0 +1,4 @@
+interface:
+  display_name: "SoloRadar 接单雷达"
+  short_description: "Check freelance briefs and net rates locally · 本机研判委托与报价时薪"
+  default_prompt: "用 $solo-radar 分析这条委托并列出报价前应向买方确认的事项。"
