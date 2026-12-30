@@ -59,6 +59,7 @@ def english_page(raw):
         ('aria-label="放大当前实屏"', 'aria-label="Enlarge the screenshot"'),
         ('alt="接单判断与首问"', 'alt="Lead decision and first question"'),
         ('href="pocket.html"', 'href="pocket-en.html"'),
+        ('href="pocket.html#', 'href="pocket-en.html#'),
     ):
         if zh not in page:
             raise ValueError("missing introduction element")
@@ -71,7 +72,7 @@ def english_page(raw):
     return page.encode("utf8")
 
 
-def content(files, folder):
+def bilingual(files, download_panel):
     # Never copy an arbitrary working folder, local data, or all of dist.
     entries = {
         name.removeprefix("docs/"): data
@@ -80,17 +81,6 @@ def content(files, folder):
     }
     if entries["index.html"].count(MARKER) != 1:
         raise ValueError("missing or duplicate download location")
-    entries["LICENSE"] = files["LICENSE"]
-    for name in (*pack.groups(files), "SHA256SUMS"):
-        src = folder / name
-        if src.resolve() != src or not src.is_file() or src.stat().st_nlink != 1:
-            raise ValueError("unexpected download file")
-        entries["download/" + name] = src.read_bytes()
-    download_panel = DOWNLOADS
-    for kind in ("source", "extension"):
-        package = entries[f"download/solo-radar-{kind}.zip"]
-        digest = hashlib.sha256(package).hexdigest()
-        download_panel = download_panel.replace(f"@@{kind}@@".encode(), digest.encode())
     entries["index.html"] = entries["index.html"].replace(MARKER, download_panel)
     # File links opened from Finder do not carry a query. Keep both entry
     # points on the same markup and put the initial language in the document.
@@ -103,6 +93,23 @@ def content(files, folder):
     entries["pocket-en.html"] = entries["pocket-en.html"].replace(
         "SoloRadar · 随身报价</title>".encode(), "SoloRadar · Quick estimate</title>".encode()
     )
+    return entries
+
+
+def content(files, folder):
+    entries = {}
+    entries["LICENSE"] = files["LICENSE"]
+    for name in (*pack.groups(files), "SHA256SUMS"):
+        src = folder / name
+        if src.resolve() != src or not src.is_file() or src.stat().st_nlink != 1:
+            raise ValueError("unexpected download file")
+        entries["download/" + name] = src.read_bytes()
+    download_panel = DOWNLOADS
+    for kind in ("source", "extension"):
+        package = entries[f"download/solo-radar-{kind}.zip"]
+        digest = hashlib.sha256(package).hexdigest()
+        download_panel = download_panel.replace(f"@@{kind}@@".encode(), digest.encode())
+    entries.update(bilingual(files, download_panel))
     pack.checks.check_links(entries)
     return entries
 

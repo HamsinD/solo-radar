@@ -1,43 +1,60 @@
 # <img src="docs/intro/logo.svg" width="38" height="38" align="absmiddle" alt=""> SoloRadar 接单雷达 · v0.9.1
 
-**[在线体验](https://hamsind.github.io/solo-radar/)** · [English](README.en.md) · [下载 v0.9.1](https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1) · [离线主页包](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-site.zip) · [60 秒演示](docs/intro/tour.mp4) · [图文上手](docs/tour.md) · [使用手册](docs/manual.md) · [更新记录](CHANGELOG.md)
+**[在线试算](https://hamsind.github.io/solo-radar/)** · [下载工作台源码](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-source.zip) · [使用手册](docs/manual.md) · [English](README.en.md)
 
-**一笔两千元的委托，值得接吗？** SoloRadar 帮自由职业者读懂中英文委托，算出留足返工时间后的报价底线，再用实际回款和工时检验自己的判断。
+**两千元的委托，值得接吗？** SoloRadar 帮自由职业者在接单前算出报价底线，交付后用真实工时和回款复盘。可在本机离线使用，无需账号或 API Key。
 
-**默认简体中文，可切英文。** 使用带 SQLite 的 Python 3.11+ 和浏览器在本机运行，无需账号或模型密钥。按人民币计价，统计使用北京时间（UTC+8）。
+客户要核对 12 份表格，预算 ¥2,000–2,600。按下界 ¥2,000 试报，目标净时薪 ¥200。两种交付范围，哪一种值得接？
 
-**无需安装即可试算。** 打开[交互演示](https://hamsind.github.io/solo-radar/#try)，把制作工时从 4 小时调到 7 小时，看看净时薪还能否达到 ¥200。也可以在[随身试算](https://hamsind.github.io/solo-radar/pocket.html)中输入自己的报价和成本。输入只在当前页面计算。要保存和跟进项目，请启动本机工作台。
+| 交付范围与制作时间 | 预留后净时薪 | 报价底线 | 时间余缺 |
+| --- | ---: | ---: | ---: |
+| [一次对账 · 4 小时](https://hamsind.github.io/solo-radar/pocket.html#once) | **¥263.70** | ¥1,523 | 余 2 小时 9 分 |
+| [复用模板 · 7 小时](https://hamsind.github.io/solo-radar/pocket.html#template) | **¥182.56** | ¥2,189 | 缺 51 分钟 |
 
-## 先试一单
+**先问一句**　“这次只需要核对这 12 份表，还是需要下周也能复用的模板？” 如果要做 7 小时，守住目标至少要多报 ¥189，或协商减少 51 分钟的工作量。
 
-解压源码，在同时包含 `README.md` 和 `soloradar/` 的目录里运行。Windows 把 `python3` 换成 `py -3`。
+[用自己的数字试算](https://hamsind.github.io/solo-radar/pocket.html#blank) · [查看计算过程](docs/tour.md) · [60 秒演示](docs/intro/tour.mp4)
+
+<details>
+<summary>示例里还计入了哪些成本？</summary>
+
+假设扣费 10%、工具成本 ¥20，扣除后剩 ¥1,780。另计找单和沟通各 30 分钟、返工 45 分钟与 1 小时预留。含预留总时长分别为 6 小时 45 分和 9 小时 45 分。试算不代表确认报价或实收。
+
+</details>
+
+![合成演示中的对账委托、首问与工时尺](docs/intro/decision.png)
+
+## 在本机体验完整流程
+
+在线试算无需安装，不保存项目。想走完问询、报价和结算流程，先用本机演示库里的 12 个合成项目。需要带 SQLite 的 Python 3.11+ 和浏览器。默认简体中文，可切换英文。金额按人民币计算，日期按北京时间（UTC+8）统计。
+
+解压源码，进入同时含有 `README.md` 和 `soloradar/` 的目录。Windows 将 `python3` 换为 `py -3`。
 
 ```sh
 python3 -m soloradar demo --open
 ```
 
-也可双击 macOS 的 `demo.command`、Windows 的 `demo.cmd`，或在 Linux 运行 `sh demo.sh`。演示有 12 个合成项目，关闭标签页后服务仍在运行。回到原终端按 Ctrl+C 正常停止，演示记录随之清除。
+也可双击 macOS 的 `demo.command`、Windows 的 `demo.cmd`，或在 Linux 运行 `sh demo.sh`。打开「连锁门店订单对账」试一遍。关闭标签页后服务仍在运行，回到原终端按 Ctrl+C 正常停止并清除演示记录。
 
-## 4 小时和 7 小时，差多少？
-
-选择「连锁门店订单对账」，把制作工时从 4 改为 7。按整单预算下界 ¥2,000 试算，扣费 10%、成本 ¥20 后剩 ¥1,780。另计找单和沟通各 30 分钟、返工 45 分钟、预留 1 小时。目标为 ¥200/小时。
-
-| 制作时间 | 含预留总时间 | 预留后净时薪 | 报价底线 | 可用时间余缺 |
-| --- | ---: | ---: | ---: | ---: |
-| 4 小时 | 6 小时 45 分 | ¥263.70 | ¥1,523 | 多 2 小时 9 分 |
-| 7 小时 | 9 小时 45 分 | ¥182.56 | ¥2,189 | 少 51 分钟 |
-
-**先问客户**「这次只需要核对这 12 份表，还是需要下周也能复用的模板？」范围决定工时。预算上限不等于成交价，预估也不算实收。[计算过程与边界](docs/tour.md)
-
-![合成演示中的对账委托、首问与工时尺](docs/intro/decision.png)
+[图文上手](docs/tour.md) · [版本下载](https://github.com/HamsinD/solo-radar/releases/tag/v0.9.1) · [更新记录](CHANGELOG.md)
 
 ## 选择适合的入口
 
-- **离线主页**　解压 [solo-radar-site.zip](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-site.zip) 后打开 `site/index.html`，无需 Python 就能试算、看视频。源码目录里对应 [docs/index.html](docs/index.html)，代码托管页可能只展示 HTML 源码。
+- **离线主页**　解压 [solo-radar-site.zip](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-site.zip) 后打开 `site/index.html`，无需 Python 就能试算、看视频。下载包保留发版时的页面与演示，上方链接指向新版。当前源码目录里对应 [docs/index.html](docs/index.html)，代码托管页可能只展示 HTML 源码。
 - **完整工作台**　解压 [solo-radar-source.zip](https://github.com/HamsinD/solo-radar/releases/download/v0.9.1/solo-radar-source.zip) 或使用完整源码目录，按上方命令启动。主页包的 `site/download/` 也有源码和可选的浏览器扩展。
-- **手机试算**　把[随身试算](docs/pocket.html)单文件传到手机，用支持本地 HTML 的浏览器打开。静态主页和试算器都不会读写个人库。
+- **手机试算**　直接打开[随身试算](https://hamsind.github.io/solo-radar/pocket.html)，或将离线包中的 `site/pocket.html` 传到手机，用支持本地 HTML 的浏览器打开。静态主页和试算器都不会读写个人库。
 
 首次运行前可按[下载校验说明](docs/release-checklist.md#核对下载文件)核对 ZIP。已有数据时，请先看[升级与回退](docs/release-0.9.md)。
+
+## 从报价到回款
+
+假设客户选择可复用模板，协商到 **¥2,200**，含预留的预计净时薪为 **¥201.03**。接着看这笔合成委托如何结算。
+
+| [客户看到的报价单](docs/intro/quote.png) | [自己看的收益复盘](docs/intro/review.png) |
+| --- | --- |
+| 周五交付模板，逐店核对订单笔数和退款合计，结果与样表一致。含一轮调整，验收后支付 ¥2,200。 | 实收 ¥2,200，扣费和成本后剩 ¥1,960。制作 7.5 小时、返工 1 小时、找单和沟通共 1 小时。实际 9.5 小时，**净时薪 ¥206.32**。 |
+
+客户稿隐藏内部时薪、成本和个人备忘。复盘图里有 4 笔回款，选中的日期只含这笔对账委托。额外找单时间另计，已分配给项目的时间只记一次。
 
 ## 从委托到结算
 
@@ -70,11 +87,21 @@ python3 -m soloradar serve --open
 
 ## 参与开发
 
+从一条合成样例开始。请勿提交真实委托、联系方式、私人订阅或密钥。在源码根目录运行对应的检查。
+
+| 想改什么 | 从哪里开始 | 本地自测 |
+| --- | --- | --- |
+| 补一条识别反例 | [合成样例](tests/business.jsonl) | `python3 -B tools/evaluate.py .` |
+| 增加公开数据源映射 | [JSON 模板](examples/channels/json.json) · [渠道反馈](.github/ISSUE_TEMPLATE/channel.md) | `python3 -B -m unittest discover -s tests -p test_templates.py` |
+| 校对英文文案 | [界面词条](soloradar/web/en-common.js) · [英文手册](docs/manual.en.md) | `python3 -B -m unittest discover -s tests -p test_english.py` |
+
+### 完整复验
+
 ```sh
 python3 -B tools/verify.py
 ```
 
-上面的命令在本机检查打包、运行测试并回放合成样例。浏览器回归另需开发依赖。可从[服务目录](soloradar/services.json)、[渠道适配](docs/plugins.md)或识别反例入手。请只提交合成数据。
+上面的命令在本机检查打包、运行测试并回放合成样例。浏览器回归另需开发依赖。另见[服务目录](soloradar/services.json)和[渠道适配](docs/plugins.md)。
 
 - 开发参考　[架构与扩展点](docs/architecture.md) · [插件示例](examples/source_plugin.py) · [设计规范](DESIGN.md)
 - 测试与发布　[复验](docs/ci.md) · [版本复核](docs/review-0.9.md) · [发布检查](docs/release-checklist.md)

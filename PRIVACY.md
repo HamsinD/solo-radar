@@ -2,6 +2,12 @@
 
 工作台只监听 127.0.0.1。默认个人数据文件在项目下的 `.local/solo.sqlite3`，属于未加密的个人资料，包含跟进、财务、证据、能力样件描述与历史修订。当前版本适用于自己控制的单人电脑。不要将端口暴露到公网，不要分享个人数据库、备份、浏览器资料或工作目录的完整压缩包。
 
+## 官网与随身试算
+
+在官网调节工时，或在随身试算里输入自己的金额，计算都在当前页面完成。本站没有接入统计脚本，试算内容不会写入网址、Cookie 或浏览器本地存储。沿用示例时，链接末尾的标识只选择预设案例。浏览器自身的历史记录、恢复标签页功能和扩展由你管理。
+
+打开在线页面需要从 GitHub Pages 加载文件。[托管平台会为安全目的记录访客 IP](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)。如需离线使用，先解压发布包，在本地打开 `site/pocket.html` 或源码中的 `docs/pocket.html`。外部链接只在主动打开时访问。
+
 ## 数据如何流动
 
 - 粘贴后点分析只在本机预览。点保存、文件导入、拉取或扩展收藏才形成项目记录。应用尝试遮盖常见联系方式、令牌和链接参数，无法保证识别全部敏感信息。请在输入前脱敏。修订保留历史，覆盖字段无法删除旧版本。
@@ -65,6 +71,12 @@
 - 从本地文件打开介绍页，图片、静音演示、试算逻辑和可选下载均来自同一份解压目录。没有统计脚本、在线字体、第三方播放器、模型请求或工作台数据接口。只有点击复制时才申请写入固定演示命令，失败时只选中该命令。不会读取剪贴板。
 - 浏览器自身可能保存下载、历史或播放记录。若将来把介绍页放在托管平台，取回静态文件的网络请求仍由该托管方处理。个人数据库、备份、计时和客户材料不得放入静态站目录。
 - 打包只使用经审查的清单。审核当前内容和可达历史，见[核验说明](docs/ci.md)。自动检查不能确定图中可见的名字是否属于真实客户，也不能判断素材权属。请逐项确认。
+
+## The website and quick estimate
+
+The calculators run in the current tab. There are no analytics scripts. SoloRadar does not put your entries in links, cookies or browser storage. Public example links select a fixed preset by ID. Your browser may separately keep history or restore tabs.
+
+Loading the online site requests files from GitHub Pages, which [logs visitor IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection). For offline use, open `site/pocket-en.html` in the extracted site bundle or switch to English in `docs/pocket.html` in the source.
 
 ## Privacy in the English workspace
 

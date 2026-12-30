@@ -67,3 +67,9 @@ node tools/screens.cjs --en
 ```
 
 These shell examples use the browser prerequisites above. The performance test uses synthetic projects and logs its browser version. Timings depend on the machine. Inspect each screenshot manually. For the packaged English homepage test, point `SITE_ROOT` at the extracted site directory containing `en.html`. The site and pocket calculator are local files, independent of the running workspace.
+
+## 官网本地构建 · Public site preview
+
+在仓库根目录运行 `python3 -B tools/pages.py pages-preview`。目标目录必须尚不存在。打开生成目录中的 `docs/index.html`、`docs/en.html` 和两份随身试算页。命令只生成静态文件，不联网、不上传，也不修改 Git 分支。自定义发布时同步核对 `SITE`、`REPOSITORY`、`TAG` 和真实发布包的校验值。不要用本地文档重建包的摘要替换已有版本的下载校验值。
+
+Run `python3 -B tools/pages.py pages-preview` in a clean copy. The new directory contains the bilingual public pages under `docs/` and the license. It excludes local data and unpublished ZIP files. The command never deploys. Check the site URL, repository, release tag and published hashes before deploying a fork. For the separate offline bundle with embedded downloads, use `python3 -B tools/showcase.py`.

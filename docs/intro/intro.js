@@ -46,7 +46,7 @@
   // Display a linear 0–500 scale with
   // a 200 marker, leaving room for the one-hour result at the right edge.
   function position(p, r) {
-    return [230 - Math.cos(Math.PI * p) * r, 207 - Math.sin(Math.PI * p) * r];
+    return [216 - Math.cos(Math.PI * p) * r, 196 - Math.sin(Math.PI * p) * r];
   }
   function drawScale() {
     for (let i = 0; i <= 50; i++) {
@@ -64,7 +64,7 @@
     const target = $(".goal");
     target.setAttribute(
       "d",
-      "M" + position(0.4, 201).join(" ") + " L" + position(0.4, 158).join(" "),
+      "M" + position(0.4, 205).join(" ") + " L" + position(0.4, 158).join(" "),
     );
   }
   const currency = (amount) =>
@@ -80,6 +80,15 @@
       .filter(Boolean)
       .join(" ");
   }
+  // Only this public, fixed set of synthetic examples can cross pages.
+  // Never include a form value, a custom price or project text in a URL.
+  const samples =
+    "a b c d e f once h i j k l template n o p q r s t u v w".split(" ");
+  const calculator = () =>
+    tr(
+      "pocket.html",
+      $(".downloads") ? "pocket-en.html" : "pocket.html?lang=en",
+    );
   const hours = $("#hours");
   function estimate() {
     const work = Number(hours.value);
@@ -91,7 +100,7 @@
     const low = remaining < 0;
     const minPrice = Math.ceil(((200 * total + 20 * 60) * 10) / (60 * 9));
     const p = cents / 50000;
-    const [cx, cy] = position(p, 188);
+    const [cx, cy] = position(p, 190);
     $("#dot").setAttribute("cx", cx);
     $("#dot").setAttribute("cy", cy);
     $("#arc").setAttribute("stroke-dasharray", p * 100 + " 100");
@@ -115,41 +124,74 @@
       ),
     );
     text("#floor", "¥" + minPrice.toLocaleString("en-US"));
-    text(
-      "#swap",
-      work < 7
-        ? tr("试试 7 小时", "Try 7 hours")
-        : tr("回到 4 小时", "Back to 4h"),
+    choose("hours", String(work));
+    $("#continue").setAttribute(
+      "href",
+      calculator() + "#" + samples[2 * (work - 1)],
     );
-    $("#verdict").classList.toggle("risk", low);
+    $("#sign").setAttribute("d", low ? "M12 7v6m0 3v.5" : "M7.5 12l3 3 6-6");
+    const increase = "¥" + (minPrice - 2000).toLocaleString("en-US");
     text(
-      "#verdict",
+      "#decision",
       low
         ? tr(
-            "按 ¥2,000 报价会低于目标。可以缩小交付范围，或按底线重新谈价。",
-            "Below target at ¥2,000. Narrow the scope or negotiate a higher price.",
+            "至少加价 " + increase + "，或缩小范围",
+            "Ask for at least " + increase + " more.",
+          )
+        : tr("时薪达标，先确认交付范围", "On target. Check the scope first."),
+    );
+    text(
+      "#next",
+      low
+        ? tr(
+            "若维持原价，需协商减少 " + duration(-remaining) + "的工作量。",
+            "Or agree to cut " + duration(-remaining) + " of work at ¥2,000.",
           )
         : tr(
-            "还有余量。先问清交付一次对账结果，还是可复用的模板。",
-            "Time remains. First confirm whether the client needs a report or a reusable template.",
+            "“您只需要这次的对账结果，还是希望下周也能用这份模板？”",
+            "“Do you need a single report or a template you can reuse next week?”",
           ),
+    );
+    text(
+      "#math",
+      "¥1,780 ÷ " +
+        duration(total) +
+        " ≈ " +
+        currency(cents / 100) +
+        tr("/小时，已含预留。", "/h including the buffer."),
     );
   }
   function announce() {
     text(
       "#status",
-      ["#duration", "#net", "#gap", "#floor", "#balance"]
-        .map((s) => $(s).textContent)
-        .join(" · "),
+      [
+        $("#duration").textContent,
+        tr("预留后净时薪 ", "Net hourly with buffer ") + $("#net").textContent,
+        $("#gap").textContent,
+        tr("报价底线 ", "Price floor ") + $("#floor").textContent,
+        $("#balance").textContent,
+        $("#decision").textContent,
+      ].join(" · "),
     );
   }
   hours.addEventListener("input", estimate);
   hours.addEventListener("change", announce);
-  $("#swap").addEventListener("click", () => {
-    hours.value = Number(hours.value) < 7 ? 7 : 4;
-    estimate();
-    announce();
+  for (const button of all("[data-hours]")) {
+    button.addEventListener("click", () => {
+      hours.value = button.dataset.hours;
+      estimate();
+      announce();
+    });
+  }
+  function revealGuide() {
+    if (location.hash === "#personal-guide") $("#personal-guide").open = true;
+  }
+  $("#keep").addEventListener("click", () => {
+    $("#personal-guide").open = true;
+    $("#personal-guide summary").focus({ preventScroll: true });
   });
+  window.addEventListener("hashchange", revealGuide);
+  revealGuide();
   function screen() {
     choose("step", step);
     const title = $('.rail button[aria-pressed="true"] b').textContent;
@@ -305,13 +347,9 @@
       video.setAttribute("src", movie);
       video.load();
     }
-    $("#pocket-link").setAttribute(
-      "href",
-      tr(
-        "pocket.html",
-        $(".downloads") ? "pocket-en.html" : "pocket.html?lang=en",
-      ),
-    );
+    for (const link of all("#pocket-link, [data-pocket]")) {
+      link.setAttribute("href", calculator() + link.hash);
+    }
     $("#phone-link").setAttribute(
       "href",
       tr("intro/phone.png", "intro/phone-en.png"),
@@ -327,11 +365,16 @@
       history.replaceState(
         null,
         "",
-        (english ? "?lang=en" : "?lang=zh") + location.hash,
+        (document.documentElement.hasAttribute("data-hosted")
+          ? tr("index.html", "en.html")
+          : english
+            ? "?lang=en"
+            : "?lang=zh") + location.hash,
       );
     } catch {}
   });
   drawScale();
+  window.addEventListener("pageshow", estimate);
   applyLanguage(
     (new URLSearchParams(location.search).get("lang") ||
       document.documentElement.dataset.start) === "en",

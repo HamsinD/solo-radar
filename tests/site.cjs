@@ -143,8 +143,23 @@ async function checkPage(b) {
   await p.goto(url);
   await p.waitForSelector("#ticks line", { state: "attached" });
   verify((await txt("#net")) === "¥263.70", "four hour baseline");
+  const sample = (hours) => $('[data-hours="' + hours + '"]');
+  const links = [];
   for (const [h, rate, floor, minutes] of reference()) {
     await $("#hours").fill(String(h));
+    const selected = $("[data-hours][aria-pressed=true]");
+    verify(
+      [4, 7].includes(Number(h))
+        ? (await selected.getAttribute("data-hours")) === String(h)
+        : (await selected.count()) === 0,
+      "only the matching workload is selected " + h,
+    );
+    const preset = await $("#continue").getAttribute("href");
+    verify(
+      /^pocket\.html#[a-z]+$/.test(preset),
+      "only the public example ID travels",
+    );
+    links.push({ h, rate, floor, preset });
     const span = [
       Math.floor(Math.abs(minutes) / 60) + " 小时",
       (Math.abs(minutes) % 60) + " 分",
@@ -169,10 +184,30 @@ async function checkPage(b) {
       "risk at " + h,
     );
   }
-  await $("#swap").click();
+  const calc = await b.newPage();
+  await calc.route(/^https?:/i, (r) => r.abort());
+  for (const { h, rate, floor, preset } of links) {
+    await calc.goto(local + preset);
+    verify(
+      Number(await calc.locator("#production").inputValue()) === Number(h) &&
+        (await calc.locator("#rate").textContent()) ===
+          "¥" + Number(rate).toFixed(2) &&
+        (await calc.locator("#floor").textContent()) ===
+          "¥" + Number(floor).toLocaleString("en-US"),
+      "calculator and homepage agree at " + h,
+    );
+    await calc.goto("about:blank");
+  }
+  await calc.goto(local + "pocket.html#price=8888");
+  verify(
+    (await calc.locator("#rate").textContent()) === "¥182.56",
+    "unknown input cannot override the sample",
+  );
+  await calc.close();
+  await sample(4).click();
   await $("#hours").press("ArrowRight");
   verify((await txt("#duration")) === "4 小时 30 分", "keyboard step");
-  await $("#swap").click();
+  await sample(7).press("Enter");
   verify(
     (await txt("#gap")) === "低于目标 ¥17.44" &&
       (await txt("#floor")) === "¥2,189",
@@ -191,7 +226,8 @@ async function checkPage(b) {
   );
   verify(
     (await $("#pocket-link").getAttribute("href")) ===
-      (process.env.SITE_ROOT ? "pocket-en.html" : "pocket.html?lang=en"),
+      (process.env.SITE_ROOT ? "pocket-en.html" : "pocket.html?lang=en") +
+        "#blank",
     "English offline calculator",
   );
   verify(
@@ -244,7 +280,7 @@ async function checkPage(b) {
   );
   await $("#close").click();
   await $("#lang").click();
-  await $("#swap").click();
+  await sample(4).click();
   await audit(p, "Chinese desktop");
   for (const [width, height] of [
     [1440, 900],
@@ -253,6 +289,8 @@ async function checkPage(b) {
     [781, 860],
     [768, 1024],
     [390, 844],
+    [375, 667],
+    [320, 640],
     [320, 700],
   ]) {
     await p.setViewportSize({ width, height });
@@ -260,13 +298,13 @@ async function checkPage(b) {
       if ((await $("html").getAttribute("lang")) !== lang)
         await $("#lang").click();
       for (const alt of [false, true]) {
-        if (alt) await $("#swap").click();
+        if (alt) await sample(7).click();
         const geometry = await p.evaluate(() => {
           const box = (sel) =>
             document.querySelector(sel).getBoundingClientRect();
           const clips = [
             ...document.querySelectorAll(
-              "header,.instrument,.time,.actions,.oses,.command,.downloads,footer",
+              "header,.instrument,.control,.options,.below,.oses,.command,.downloads,footer",
             ),
           ]
             .filter((x) => x.scrollWidth > x.clientWidth + 1)
@@ -295,7 +333,7 @@ async function checkPage(b) {
           geometry.page && !geometry.clips.length && geometry.separate,
           lang + " " + width + " " + JSON.stringify(geometry),
         );
-        if (width === 1280 && height === 720)
+        if (width === 1280 || width <= 430)
           verify(
             geometry.summaryBottom <= height,
             lang + " first summary below fold " + geometry.summaryBottom,
@@ -307,7 +345,7 @@ async function checkPage(b) {
             !geometry.small.length,
             lang + " " + width + " short controls " + geometry.small,
           );
-        if (alt) await $("#swap").click();
+        if (alt) await sample(4).click();
       }
       if (width === 390) await audit(p, lang + " phone");
     }
@@ -453,7 +491,44 @@ async function checkPage(b) {
       (await $(".downloads").count()) === 0,
       "no broken download links in source",
     );
-  await $(".outline").click();
+  await $("#keep").click();
+  verify(
+    await $("#personal-guide").evaluate((el) => el.open),
+    "personal instructions open at the link",
+  );
+  await sample(4).click();
+  await $("#continue").click();
+  await p.waitForURL(local + "pocket.html#once");
+  verify((await txt("#rate")) === "¥263.70", "four hour continuation");
+  await $("#production").fill("3.25");
+  await $("#language").click();
+  verify(
+    (await $("#production").inputValue()) === "3.25" &&
+      !p.url().includes("3.25"),
+    "private input stays in the form",
+  );
+  await p.goto(url);
+  await $("#pocket-link").click();
+  await p.waitForURL(local + "pocket.html#blank");
+  verify(
+    (await $("#editor input:not([type=checkbox])").evaluateAll(
+      (inputs) => inputs.length > 0 && inputs.every((i) => !i.value),
+    )) && (await txt("#rate")) === "—",
+    "blank calculator has no assumptions",
+  );
+  await $("#production").fill("4.25");
+  await $("#quote").fill("2200");
+  await $("#fee").fill("8");
+  await $("#reset-assumptions").press("Enter");
+  verify(
+    (await $("#production").inputValue()) === "4.25" &&
+      (await $("#fee").inputValue()) === "8" &&
+      (await $("#target").inputValue()) === "200" &&
+      (await $("#quote").inputValue()) === "2200" &&
+      !p.url().includes("2200"),
+    "defaults fill blanks only and preserve private edits",
+  );
+  await p.goto(local + "pocket.html");
   await p.waitForURL(local + "pocket.html");
   verify((await txt("#floor")) === "¥2,189", "portable calculator");
   await p.goto(process.env.SITE_ROOT ? local + "en.html" : url + "?lang=en");
@@ -530,14 +605,21 @@ async function checkPage(b) {
       await basic.close();
     }
   }
-  await $("#pocket-link").click();
+  await sample(7).click();
+  verify(
+    (await txt("#decision")).includes("¥189"),
+    "minimum increase stated in English",
+  );
+  await $("#continue").click();
   await p.waitForURL(
-    local + (process.env.SITE_ROOT ? "pocket-en.html" : "pocket.html?lang=en"),
+    local +
+      (process.env.SITE_ROOT ? "pocket-en.html" : "pocket.html?lang=en") +
+      "#template",
   );
   verify(
     (await $("html").getAttribute("lang")) === "en" &&
       (await txt("#rate")) === "¥182.56",
-    "English link preserves locale",
+    "English link preserves locale and chosen scenario",
   );
   if (process.env.SITE_ROOT) {
     await p.goto(local + "pocket-en.html");

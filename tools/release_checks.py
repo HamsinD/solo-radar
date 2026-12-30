@@ -16,15 +16,23 @@ LICENSE_DIGEST = "182dc496a340308091525a49eba53a1832526b24a7c043124d35d5496f03e7
 MOVIE = "docs/intro/tour.mp4"
 EN_MOVIE = "docs/intro/tour-en.mp4"
 MOVIES = {
-    MOVIE: "a1500627630fce78a58cdd8d36507114dd67914e9a3d9fc5fadb80fe99eedfc8",
-    EN_MOVIE: "932a319a68a6f08c368735982b23c215f3d520b6eded5a0039bf7eb1a90b7893",
+    MOVIE: "19a48a21238c109c2d30d63fc3f0a695ccd249c665cc71b0f619d0658c2802fd",
+    EN_MOVIE: "1fd66cf3ae2c5892e8ad8a29e95434ef959476fe62c2e38298ab310186c7f461",
 }
-LEGACY_DIGEST = "0e63894c586e75c2493580867ed7dbfddd61e372819d002d10934407f1b27d32"
+# Reviewed predecessors are valid only at their language-specific paths in
+# Git history. The current checkout and all new bundles must use MOVIES.
+HISTORICAL_MOVIES = {
+    MOVIE: {
+        "a1500627630fce78a58cdd8d36507114dd67914e9a3d9fc5fadb80fe99eedfc8",
+        "0e63894c586e75c2493580867ed7dbfddd61e372819d002d10934407f1b27d32",
+    },
+    EN_MOVIE: {"932a319a68a6f08c368735982b23c215f3d520b6eded5a0039bf7eb1a90b7893"},
+}
 
 
 def check_movie(data, name=MOVIE, *, historical=False):
     digest = hashlib.sha256(data).hexdigest()
-    if historical and name == MOVIE and digest == LEGACY_DIGEST:
+    if historical and digest in HISTORICAL_MOVIES.get(name, ()):
         return
     if digest != MOVIES.get(name):
         raise ValueError("unreviewed video")

@@ -21,6 +21,7 @@ demo-en.sh
 demo.cmd
 demo.command
 demo.sh
+docs/apple-touch-icon.png
 docs/architecture.md
 docs/assistant.png
 docs/attribution.md
@@ -40,6 +41,7 @@ docs/coverage.png
 docs/decisions.md
 docs/desktop.md
 docs/evaluation-0.3.1.md
+docs/favicon-32.png
 docs/guide-0.3.md
 docs/index.html
 docs/integrations-0.5.md
@@ -58,6 +60,8 @@ docs/intro/reply-en.png
 docs/intro/reply.png
 docs/intro/review-en.png
 docs/intro/review.png
+docs/intro/share-en.png
+docs/intro/share-zh.png
 docs/intro/tour-en.mp4
 docs/intro/tour.mp4
 docs/local-model.png
@@ -341,6 +345,7 @@ tools/evaluate.py
 tools/launch.cmd
 tools/launch.sh
 tools/pack.py
+tools/pages.py
 tools/release-files.txt
 tools/release_checks.py
 tools/screens.cjs

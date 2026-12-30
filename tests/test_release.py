@@ -12,7 +12,7 @@ import zipfile
 from pathlib import Path
 
 from soloradar import __version__
-from tools import pack, release_checks, showcase, verify
+from tools import pack, pages, release_checks, showcase, verify
 
 
 class Release(unittest.TestCase):
@@ -115,6 +115,58 @@ class Release(unittest.TestCase):
                         pack.build(files, root)
                     self.assertFalse((root / "keep").exists())
                     (root / name).unlink()
+
+    def test_public_pages_have_only_static_assets_and_published_downloads(self):
+        files = pack.collect()
+        tree = pages.content(files)
+        self.assertEqual(
+            set(tree),
+            {
+                "LICENSE",
+                "docs/index.html",
+                "docs/en.html",
+                "docs/pocket.html",
+                "docs/pocket-en.html",
+                "docs/favicon-32.png",
+                "docs/apple-touch-icon.png",
+                "docs/intro/intro.js",
+                "docs/intro/intro.css",
+                "docs/intro/logo.svg",
+                "docs/intro/tour.mp4",
+                "docs/intro/tour-en.mp4",
+                "docs/intro/share-en.png",
+                "docs/intro/share-zh.png",
+                *(
+                    f"docs/intro/{step}{lang}.png"
+                    for step in ("decision", "change", "phone", "reply", "quote", "review")
+                    for lang in ("", "-en")
+                ),
+            },
+        )
+        for name in ("index.html", "en.html", "pocket.html", "pocket-en.html"):
+            html = tree["docs/" + name].decode()
+            en = name in ("en.html", "pocket-en.html")
+            self.assertIn('lang="en"' if en else 'lang="zh-CN"', html)
+            self.assertIn("connect-src 'none'", html)
+            self.assertIn("share-en.png" if en else "share-zh.png", html)
+            self.assertEqual(html.count('rel="canonical"'), 1)
+            self.assertEqual(html.count('rel="alternate"'), 3)
+            self.assertNotRegex(html, r'<(?:script|img|video|iframe)[^>]+src="https?:')
+            if not name.startswith("pocket"):
+                for digest in pages.DOWNLOADS.values():
+                    self.assertIn(digest, html)
+                pocket = "pocket-en.html" if en else "pocket.html"
+                for entry in ("blank", "once"):
+                    self.assertIn(f'href="{pocket}#{entry}"', html)
+                self.assertIn("intro/intro.css?v=", html)
+                self.assertIn("intro/intro.js?v=", html)
+                self.assertIn("¥206.32", html)
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp) / "public"
+            pages.write(tree, dest)
+            with self.assertRaises(FileExistsError):
+                pages.write(tree, dest)
+            self.assertEqual(len([p for p in dest.rglob("*") if p.is_file()]), len(tree))
 
     def test_bundled_site(self):
         files = pack.collect()
